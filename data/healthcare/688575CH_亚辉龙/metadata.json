@@ -1,0 +1,10 @@
+{
+  "ticker": "688575CH",
+  "market": "cn",
+  "company_cn": "亚辉龙",
+  "company_en": "Yahuilong",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

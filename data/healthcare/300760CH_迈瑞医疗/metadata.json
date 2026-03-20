@@ -1,0 +1,10 @@
+{
+  "ticker": "300760CH",
+  "market": "cn",
+  "company_cn": "迈瑞医疗",
+  "company_en": "Mindray Medical",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}
