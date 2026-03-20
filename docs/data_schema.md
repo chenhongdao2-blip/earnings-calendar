@@ -393,10 +393,14 @@ Detailed DCF (Discounted Cash Flow) model data.
 
 Data is organized by sector in `data/{sector}/`:
 
-- **healthcare/** - Pharma, biotech, medical devices, healthcare IT
-- **consumer/** - Food & beverage, retail, restaurants, home appliances
-- **automotive/** - Auto OEMs, parts, autonomous driving
-- **others/** - A-share stocks and unclassified companies
+- **healthcare/** - Pharma, biotech, medical devices, healthcare IT (6 companies)
+- **consumer/** - Food & beverage, retail, apparel, home appliances (3 companies)
+- **financials/** - Banking and financial services (1 company)
+- **energy/** - Coal, oil & gas, energy resources (1 company)
+- **industrials/** - Solar, shipping, manufacturing (2 companies)
+- **real_estate/** - Property management and development (1 company)
+- **automotive/** - Auto OEMs, parts, autonomous driving (0 companies, reserved)
+- **others/** - A-share stocks and unclassified companies (7 companies)
 
 ---
 

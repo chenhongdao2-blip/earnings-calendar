@@ -11,9 +11,10 @@ This directory contains documentation for key workflows in the CMSI earnings-out
 Non-Deal Roadshow (NDR) calendars are sector-specific HTML calendars showing upcoming investor events.
 
 **Sectors:**
-- Healthcare NDR - See `healthcare_ndr/README.md`
-- Consumer NDR - See `consumer_ndr/README.md`
-- Automotive NDR - See `automotive_ndr/README.md`
+- Healthcare NDR - See `healthcare_ndr/README.md` (6 companies)
+- Consumer NDR - See `consumer_ndr/README.md` (3 companies)
+- Automotive NDR - See `automotive_ndr/README.md` (0 companies, reserved)
+- Other sectors: Financials (1), Energy (1), Industrials (2), Real Estate (1) may share calendars
 
 **Common workflow:**
 1. Update JSON data file with event details (date, company, location, event type)

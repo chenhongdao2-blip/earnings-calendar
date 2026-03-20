@@ -24,10 +24,14 @@ automotive_ndr/          # Automotive NDR calendar and data
 ### Data Organization
 ```
 data/
-├── healthcare/          # VEEV, HCM, LLY, NVS, ISRG
-├── consumer/            # 0300HK, 0968HK, 1088HK, etc. (9 HK stocks)
+├── healthcare/          # VEEV, HCM, LLY, NVS, ISRG, 1801HK (6 companies)
+├── consumer/            # 0300HK, 3998HK, 6690HK (3 HK stocks)
+├── financials/          # 3968HK (1 HK stock)
+├── energy/              # 1088HK (1 HK stock)
+├── industrials/         # 0968HK, 1919HK (2 HK stocks)
+├── real_estate/         # 1209HK (1 HK stock)
 ├── automotive/          # (empty, ready for additions)
-└── others/              # A-share and unclassified stocks
+└── others/              # A-share and unclassified stocks (7 companies)
 ```
 
 **Backward compatibility:** Symlinks `data_TICKER/` point to new sector locations.
@@ -140,12 +144,28 @@ See [`workflows/README.md`](./workflows/README.md) for detailed documentation.
 
 ### Healthcare
 Pharma, biotech, medical devices, healthcare IT
-- VEEV (Veeva Systems), HCM (Hutchmed), LLY (Eli Lilly), NVS (Novartis), ISRG (Intuitive Surgical)
+- **US**: VEEV (Veeva Systems), HCM (Hutchmed), LLY (Eli Lilly), NVS (Novartis), ISRG (Intuitive Surgical)
+- **HK**: 1801HK (Innovent Biologics - 信达生物)
 
 ### Consumer
-Food & beverage, retail, restaurants, home appliances
-- 0300HK (Budweiser APAC), 0968HK (Youran Dairy), 1088HK (Shenzhou), 1209HK (Ausnutria)
-- 1801HK (CIFI), 1919HK (COSCO SHIP), 3968HK (CM Bank), 3998HK (BOSIDENG), 6690HK (Haier)
+Food & beverage, retail, apparel, home appliances
+- **HK**: 0300HK (Midea Group - 美的集团), 3998HK (Bosideng - 波司登), 6690HK (Haier Smarthome - 海尔智家)
+
+### Financials
+Banking and financial services
+- **HK**: 3968HK (CM Bank - 招商银行)
+
+### Energy
+Coal, oil & gas, energy resources
+- **HK**: 1088HK (China Shenhua - 中国神华)
+
+### Industrials
+Solar, shipping, manufacturing
+- **HK**: 0968HK (Xinyi Solar - 信义光能), 1919HK (COSCO Ship Hold - 中远海控)
+
+### Real Estate
+Property management and development
+- **HK**: 1209HK (China Resources Mixc - 华润万象生活)
 
 ### Automotive
 Auto OEMs, parts, autonomous driving
@@ -153,7 +173,7 @@ Auto OEMs, parts, autonomous driving
 
 ### Others
 A-share stocks and unclassified companies
-- 0013, 1177, 1801, 2005, 2256, 3692, VEEV1
+- **A-share**: 0013, 1177, 1801, 2005, 2256, 3692, VEEV1
 
 ---
 
