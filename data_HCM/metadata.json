@@ -1,0 +1,11 @@
+{
+  "ticker": "HCM",
+  "market": "us",
+  "collected_at": "2026-03-06T16:29:37.309439",
+  "sources": {
+    "quote": true,
+    "fundamentals": true,
+    "kline": true,
+    "shareholders": true
+  }
+}

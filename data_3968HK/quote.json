@@ -1,0 +1,13 @@
+{
+  "price": 48.96,
+  "currency": "HKD",
+  "market_cap": 1234763644928,
+  "volume": 16236030,
+  "high_52w": 56.75,
+  "low_52w": 39.85,
+  "pe_ratio": 7.661972,
+  "pb_ratio": 0.9957548,
+  "dividend_yield": 6.71,
+  "name": "CM BANK",
+  "source": "yfinance"
+}

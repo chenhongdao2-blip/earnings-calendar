@@ -1,0 +1,48 @@
+{
+  "company_name": "Intuitive Surgical, Inc.",
+  "sector": "Healthcare",
+  "industry": "Medical Instruments & Supplies",
+  "market_cap": 176648896512,
+  "enterprise_value": 171002576896,
+  "high_52w": 603.88,
+  "low_52w": 425.0,
+  "avg_volume": 1908360,
+  "avg_volume_10d": 1621440,
+  "pe_trailing": 63.28,
+  "pe_forward": 43.48,
+  "eps_trailing": 7.86,
+  "eps_forward": 11.44,
+  "dividend_yield": null,
+  "beta": 1.68,
+  "gross_margins": 0.660,
+  "operating_margins": 0.302,
+  "profit_margins": 0.284,
+  "roe": 0.167,
+  "currency": "USD",
+  "source": "yfinance + research",
+  "revenue": [
+    {"period": "Q1 2024", "revenue": 1890},
+    {"period": "Q2 2024", "revenue": 2008},
+    {"period": "Q3 2024", "revenue": 2039},
+    {"period": "Q4 2024", "revenue": 2381},
+    {"period": "Q1 2025", "revenue": 2245},
+    {"period": "Q2 2025", "revenue": 2469},
+    {"period": "Q3 2025", "revenue": 2480},
+    {"period": "Q4 2025", "revenue": 2870}
+  ],
+  "eps": [
+    {"period": "Q1 2024", "eps": 1.19},
+    {"period": "Q2 2024", "eps": 1.51},
+    {"period": "Q3 2024", "eps": 1.48},
+    {"period": "Q4 2024", "eps": 2.23},
+    {"period": "Q1 2025", "eps": 1.84},
+    {"period": "Q2 2025", "eps": 2.20},
+    {"period": "Q3 2025", "eps": 2.36},
+    {"period": "Q4 2025", "eps": 2.53}
+  ],
+  "revenue_breakdown": [
+    {"segment": "Instruments & Accessories", "amount": 1579, "pct": 55.0},
+    {"segment": "Systems", "amount": 693, "pct": 24.1},
+    {"segment": "Services", "amount": 598, "pct": 20.8}
+  ]
+}

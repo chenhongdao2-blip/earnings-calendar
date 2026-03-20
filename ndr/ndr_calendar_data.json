@@ -1,0 +1,90 @@
+[
+  {
+    "ticker": "667 HK",
+    "company_cn": "东方教育",
+    "company_en": "China East Education",
+    "market": "hk",
+    "date_range": {
+      "start": "2026-03-19",
+      "end": "2026-03-21"
+    },
+    "contact_role": "IRD"
+  },
+  {
+    "ticker": "BILI US",
+    "company_cn": "哔哩哔哩",
+    "company_en": "Bilibili",
+    "market": "us",
+    "date_range": {
+      "start": "2026-03-19",
+      "end": "2026-03-23"
+    },
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "TME US",
+    "company_cn": "腾讯音乐",
+    "company_en": "Tencent Music Entertainment",
+    "market": "us",
+    "date_range": {
+      "start": "2026-03-19",
+      "end": "2026-03-23"
+    },
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "BZ US",
+    "company_cn": "BOSS直聘",
+    "company_en": "Kanzhun",
+    "market": "us",
+    "date_range": {
+      "start": "2026-03-19",
+      "end": "2026-03-23"
+    },
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "HUYA US",
+    "company_cn": "虎牙",
+    "company_en": "Huya",
+    "market": "us",
+    "date_range": {
+      "start": "2026-03-19",
+      "end": "2026-03-23"
+    },
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "3978 HK",
+    "company_cn": "卓越教育",
+    "company_en": "Best Study",
+    "market": "hk",
+    "date_range": {
+      "start": "2026-03-23",
+      "end": "2026-03-25"
+    },
+    "contact_role": "CFO/IR"
+  },
+  {
+    "ticker": "1024 HK",
+    "company_cn": "快手",
+    "company_en": "Kuaishou",
+    "market": "hk",
+    "date_range": {
+      "start": "2026-03-27",
+      "end": "2026-03-31"
+    },
+    "contact_role": "IRD"
+  },
+  {
+    "ticker": "9911 HK",
+    "company_cn": "赤子城",
+    "company_en": "Newborn Town",
+    "market": "hk",
+    "date_range": {
+      "start": "2026-03-27",
+      "end": "2026-03-31"
+    },
+    "contact_role": "IRD"
+  }
+]

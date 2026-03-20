@@ -1,0 +1,240 @@
+{
+  "company_name_cn": "翰森制药",
+  "company_name_en": "Hansoh Pharmaceutical",
+  "ticker": "3692 HK",
+  "rating": "Buy",
+  "target_price": "HKD 47.5",
+  "industry": "Healthcare / Innovative Pharma",
+  "source": "biotech",
+  "cms_vs_market_cn": "我们认为这份年报的核心不是单纯的 beat，而是翰森已经从“高质量中国 pharma”切换到“创新药占比接近 pure-play biotech、但现金流仍像成熟 pharma”的新阶段。FY2024收入/净利润分别较一致预期高6.6%/15.1%，创新药及合作收入占比升至77.3%，毛利率升至91.0%，说明增长质量在同步改善。市场目前更多把翰森定价为阿美乐单品驱动，但我们认为下一阶段重估来自两点：一是创新药收入在FY2025有望突破100亿元人民币，二是GLP-1 outbound BD 已经验证其早研平台的全球可交易性，这部分option value 仍未被充分反映。 CMS 观点: 我们认为市场低估了翰森创新药转型的完成度。77.3%的创新药+合作收入占比，已经不是“在转型”，而是“转型基本完成”。; 我们认为市场也低估了GLP-1 BD 的估值外溢效应。MSD 和Regeneron 连续出手，不只是一次性财务利好，而是对公司平台研发能力的背书。; 我们认为未来12个月最关键的swing factor 不只是阿美乐销售，而是创新药收入占比能否站稳80%附近，以及后续ADC/RET/代谢资产能否继续释放外部验证。 市场共识: 市场主流看法仍将翰森视为一家执行优秀、阿美乐驱动的中国创新药公司。; 共识承认FY2024业绩强劲，但更倾向把估值锚定在现有商业化产品，而不是早研平台的全球变现能力。; 部分投资者担心当前37x TTM P/E 已经透支增长，后续需要更多临床或BD 催化剂支撑。 预期差来源: 第一，创新药收入结构改善快于市场预期，驱动毛利率与利润率同步抬升。; 第二，市场对GLP-1管线的理解仍偏“可选项”，而我们认为已进入可量化的全球资产价值重估阶段。; 第三，仿制药资源收缩被市场视为低增长拖累，但我们认为这是资本效率优化，有助于提升长期估值质量。",
+  "cms_vs_market_en": "We believe the key takeaway from FY2024 is not just another beat, but that Hansoh has moved into a new phase where it looks increasingly like an innovation-led biotech on mix, while still generating mature-pharma-like cash flow. FY2024 revenue and net profit beat consensus by 6.6% and 15.1%, innovative drug + collaboration revenue mix rose to 77.3%, and gross margin expanded to 91.0%, suggesting improving quality of growth. The Street still largely values Hansoh around Ameile, but we think the next leg of re-rating should come from (1) innovative drug revenue exceeding RMB 10bn in FY2025, and (2) outbound GLP-1 BD validating the global monetization value of its early pipeline, which remains underappreciated in the stock. CMS 观点: 我们认为市场低估了翰森创新药转型的完成度。77.3%的创新药+合作收入占比，已经不是“在转型”，而是“转型基本完成”。; 我们认为市场也低估了GLP-1 BD 的估值外溢效应。MSD 和Regeneron 连续出手，不只是一次性财务利好，而是对公司平台研发能力的背书。; 我们认为未来12个月最关键的swing factor 不只是阿美乐销售，而是创新药收入占比能否站稳80%附近，以及后续ADC/RET/代谢资产能否继续释放外部验证。 市场共识: 市场主流看法仍将翰森视为一家执行优秀、阿美乐驱动的中国创新药公司。; 共识承认FY2024业绩强劲，但更倾向把估值锚定在现有商业化产品，而不是早研平台的全球变现能力。; 部分投资者担心当前37x TTM P/E 已经透支增长，后续需要更多临床或BD 催化剂支撑。 预期差来源: 第一，创新药收入结构改善快于市场预期，驱动毛利率与利润率同步抬升。; 第二，市场对GLP-1管线的理解仍偏“可选项”，而我们认为已进入可量化的全球资产价值重估阶段。; 第三，仿制药资源收缩被市场视为低增长拖累，但我们认为这是资本效率优化，有助于提升长期估值质量。",
+  "headline_cn": {
+    "headers": [
+      "指标",
+      "实际值",
+      "一致预期",
+      "差异",
+      "评价"
+    ],
+    "rows": [
+      [
+        "营业收入",
+        "122.61亿元",
+        "~115亿元",
+        "+6.6%",
+        "超预期"
+      ],
+      [
+        "净利润",
+        "43.72亿元",
+        "~38亿元",
+        "+15.1%",
+        "超预期"
+      ],
+      [
+        "基本EPS",
+        "0.74元",
+        "~0.64元",
+        "+15.6%",
+        "超预期"
+      ],
+      [
+        "毛利率",
+        "91.0%",
+        "~89.5%",
+        "+1.5pp",
+        "超预期"
+      ],
+      [
+        "研发开支",
+        "27.02亿元",
+        "—",
+        "同比+28.8%",
+        "符合高投入预期"
+      ],
+      [
+        "创新药+合作收入占比",
+        "77.3%",
+        "—",
+        "同比+9.4pp",
+        "结构性超预期"
+      ]
+    ]
+  },
+  "headline_en": {
+    "headers": [
+      "Metric",
+      "Actual",
+      "Consensus",
+      "Variance",
+      "Assessment"
+    ],
+    "rows": [
+      [
+        "Revenue",
+        "RMB 12.261bn",
+        "~RMB 11.5bn",
+        "+6.6%",
+        "Beat"
+      ],
+      [
+        "Net profit",
+        "RMB 4.372bn",
+        "~RMB 3.8bn",
+        "+15.1%",
+        "Beat"
+      ],
+      [
+        "Basic EPS",
+        "RMB 0.74",
+        "~RMB 0.64",
+        "+15.6%",
+        "Beat"
+      ],
+      [
+        "Gross margin",
+        "91.0%",
+        "~89.5%",
+        "+1.5pp",
+        "Beat"
+      ],
+      [
+        "R&D expense",
+        "RMB 2.702bn",
+        "—",
+        "+28.8% YoY",
+        "In line with investment cycle"
+      ],
+      [
+        "Innovative drug + collaboration mix",
+        "77.3%",
+        "—",
+        "+9.4pp YoY",
+        "Structurally ahead"
+      ]
+    ]
+  },
+  "segment_analysis_cn": [
+    "创新药及合作收入94.77亿元，同比+38%，占总收入77.3%，较FY2023的67.9%进一步抬升。我们认为这说明公司转型已进入收获期，而不是单纯靠某一个大单品拉动。",
+    "抗肿瘤业务收入81.22亿元，占比66.2%，仍是绝对核心引擎。阿美乐在一线NSCLC纳入医保后持续放量，FY2024销售同比+29%，管理层将FY2025销售目标上修至60亿元，peak sales 上修至80亿元。",
+    "仿制药收入约27.8亿元，同比-13%，占比降至22.7%。这不是坏消息，而是管理层主动放弃低增长、低战略价值业务，把资源集中到创新药和BD 上。",
+    "其他领域中，抗感染/CNS/代谢分别实现14.64亿/13.79亿/12.96亿元收入，提供一定底盘，但真正决定估值弹性的仍是肿瘤和代谢早研资产。"
+  ],
+  "segment_analysis_en": [
+    "Innovative drug + collaboration revenue reached RMB 9.477bn, up 38% YoY and accounting for 77.3% of total revenue, versus 67.9% in FY2023. We see this as evidence that Hansoh’s transformation is now broad-based rather than driven by a single product.",
+    "Oncology revenue was RMB 8.122bn, or 66.2% of total, and remained the key growth engine. Ameile continued to scale after first-line NSCLC NRDL inclusion, with FY2024 sales up 29% YoY; management raised the FY2025 sales target to RMB 6bn and peak sales to RMB 8bn.",
+    "Generic revenue declined ~13% YoY to ~RMB 2.78bn, reducing mix to 22.7%. We view this as strategically positive, as management is deliberately reallocating resources away from low-growth products toward innovative assets and BD monetization.",
+    "Anti-infective/CNS/metabolism contributed RMB 1.464bn/1.379bn/1.296bn, respectively, providing a stable base, but valuation upside still hinges mainly on oncology execution and metabolism pipeline optionality."
+  ],
+  "margin_analysis_cn": [
+    "毛利率91.0%，同比提升1.2pp，显著高于市场预期。核心驱动是创新药收入占比提升，以及仿制药占比下行带来的 mix upgrade。",
+    "净利率35.7%（43.72亿/122.61亿），较FY2023的32.4%提升约3.3pp，说明收入增长并未被研发扩张全部吞噬，反而释放了经营杠杆。",
+    "研发费用27.02亿元，同比+28.8%，研发费率约22.0%，依然维持高投入。但在这个投入强度下公司仍实现33.4%的净利润增长，我们认为这证明其 innovation model 已经过了“只花钱不兑现”的阶段。",
+    "经营现金流38.62亿元，期末现金226.22亿元，意味着翰森既可以支撑60+临床试验推进，也有能力继续进行对外BD或license-in，不需要依赖外部融资。"
+  ],
+  "margin_analysis_en": [
+    "Gross margin expanded to 91.0%, up 1.2pp YoY and ahead of expectations. The key driver was richer innovative drug mix alongside lower generic contribution.",
+    "Net margin reached 35.7% (RMB 4.372bn / RMB 12.261bn), up about 3.3pp from 32.4% in FY2023, suggesting revenue growth is now translating into meaningful operating leverage even with heavier R&D spending.",
+    "R&D expense increased 28.8% YoY to RMB 2.702bn, implying an R&D ratio of ~22.0%. Despite this elevated investment intensity, net profit still grew 33.4%, which in our view shows Hansoh has moved beyond the “spend-first, monetize-later” stage.",
+    "Operating cash flow of RMB 3.862bn and end-2024 cash of RMB 22.622bn leave the company well funded for 60+ active trials and further BD activity without balance-sheet pressure."
+  ],
+  "guidance_cn": [
+    "管理层指引FY2025收入维持双位数增长，我们认为隐含公司对核心肿瘤品种放量和BD 收入兑现仍有较强信心。",
+    "创新药产品收入目标明确为100亿元以上，对应同比增速25%+。如果达成，创新药收入占比将进一步抬升至80%附近，估值框架也会继续向创新药龙头靠拢。",
+    "阿美乐FY2025销售目标上修至60亿元，较FY2024实际再增约20%+；同时 peak sales 目标上修至80亿元，反映管理层对医保放量和适应症扩展更乐观。",
+    "仿制药业务未来不再投放新资源，维持20-25亿元水平。我们认为这会继续拉高利润质量和资本回报，而不是拖累增长。",
+    "管理层预计至2025年将有15款以上创新药（含新适应症）上市，意味着近12-18个月催化剂密度会维持高位。"
+  ],
+  "guidance_en": [
+    "Management guided to double-digit top-line growth in FY2025, which we think implies continued confidence in core oncology growth and monetization from pipeline/BD progress.",
+    "Innovative drug revenue is targeted to exceed RMB 10bn, implying 25%+ growth. If achieved, innovative mix should approach 80%, further shifting the valuation framework toward an innovation-led pharma multiple.",
+    "Ameile’s FY2025 sales target was raised to RMB 6bn, implying another 20%+ increase on FY2024, while peak sales guidance was upgraded to RMB 8bn, reflecting stronger confidence in NRDL-driven penetration and indication expansion.",
+    "No new resources will be deployed to generics, with revenue expected to stabilize at RMB 2.0-2.5bn. We view this as supportive of earnings quality and returns rather than a drag on growth.",
+    "Management expects 15+ innovative drugs, including new indications, to be launched by 2025, pointing to a dense 12-18 month catalyst cycle."
+  ],
+  "commentary_cn": [
+    "我们认为管理层这次最强的信号不是“业绩很好”，而是明确把公司未来的估值锚从仿制药+肿瘤现金牛，切到创新药平台+全球BD变现能力。",
+    "HS-10535 授权MSD，首付1.12亿美元、里程碑最高19亿美元；HS-20094 授权Regeneron，首付8,000万美元、里程碑最高19.3亿美元。两笔交易合计潜在总对价超过40亿美元，是对翰森代谢早研能力最直接的外部验证。",
+    "ADC 管线持续推进，HS-20089（B7-H4）和HS-20093（B7-H3）是值得持续追踪的资产。市场对翰森的认知仍偏阿美乐单线，我们认为这低估了其平台化研发宽度。",
+    "HS-10365 的NDA已获NMPA受理，若顺利获批，有望成为国内首个选择性RET抑制剂之一，进一步加强公司在精准肿瘤领域的资产梯队。"
+  ],
+  "commentary_en": [
+    "We think management’s most important message was not simply that earnings were strong, but that Hansoh is consciously repositioning its valuation anchor from a domestic oncology cash compounder to an innovation platform with global BD monetization capability.",
+    "HS-10535 was licensed to MSD for $112m upfront plus up to $1.9bn in milestones, while HS-20094 was licensed to Regeneron for $80m upfront plus up to $1.93bn in milestones. Combined potential value above $4bn is the clearest third-party validation yet of Hansoh’s metabolism R&D engine.",
+    "The ADC pipeline continues to advance, with HS-20089 (B7-H4) and HS-20093 (B7-H3) standing out as assets to watch. Market perception still centers too heavily on Ameile, in our view underestimating the breadth of Hansoh’s platform.",
+    "HS-10365 has entered NDA review at the NMPA and could become one of the first selective RET inhibitors approved in China, further strengthening the company’s precision oncology portfolio."
+  ],
+  "valuation_cn": [
+    "当前股价约HKD 33.72，对应FY2025E/FY2026E P/E约35.9x/31.8x。对一家收入双位数增长、净利润25%+增长、现金充沛且创新药占比接近80%的公司，这个估值我们认为并不贵。",
+    "市场现在愿意给翰森比传统 pharma 更高的倍数，但还没有完全给到“创新药平台型龙头”应有的option premium，尤其是GLP-1 BD 与ADC/RET 等后续催化剂尚未完全计价。",
+    "我们维持Buy，12个月目标价HKD 47.5，对应FY2026E P/E约44.8x，较当前股价仍有约41%上行空间。核心逻辑不是单纯上修今年盈利，而是估值中枢有继续抬升的基础。",
+    "🔍 共识检查：市场共识认为这是一家阿美乐驱动、估值已不便宜的中国创新药公司；我们认为更准确的框架应是“已验证全球BD能力、现金流自给、平台化扩张中的中国创新药龙头”。"
+  ],
+  "valuation_en": [
+    "At ~HKD 33.72, the stock trades on roughly 35.9x FY2025E and 31.8x FY2026E P/E. For a company delivering double-digit revenue growth, 25%+ earnings growth, strong net cash, and ~80% innovative drug mix, we do not view this valuation as demanding.",
+    "The market has awarded Hansoh a premium versus traditional pharma, but not yet the full option value of an innovation-platform leader, particularly with GLP-1 BD validation and follow-on catalysts in ADC and RET still not fully reflected.",
+    "We maintain Buy with a 12-month TP of HKD 47.5, implying ~44.8x FY2026E P/E and ~41% upside. The thesis is not just higher near-term earnings, but a higher sustainable valuation anchor.",
+    "Consensus appears to frame Hansoh as an Ameile-led China innovative pharma name with a full-ish valuation; we think the better framing is a cash-generative innovation platform with validated global BD capability and multiple underappreciated shots on goal."
+  ],
+  "highlights_cn": [
+    "FY2024全面超预期，且 beat 来自收入、利润、毛利率同步改善，不是一次性科目驱动。",
+    "创新药收入占比升至77.3%，叠加两笔GLP-1重磅BD，说明翰森已从单品逻辑走向平台逻辑。",
+    "FY2025指引继续偏强，阿美乐目标上修至60亿元，若创新药收入突破100亿元，市场会进一步重估其估值中枢。"
+  ],
+  "highlights_en": [
+    "FY2024 beat across revenue, earnings, and margin, with quality of growth improving rather than being driven by one-offs.",
+    "Innovative mix reached 77.3%, and two major GLP-1 BD deals reinforce the shift from a single-product story to a platform story.",
+    "FY2025 guidance remains strong; if innovative drug revenue exceeds RMB 10bn, we expect further re-rating of Hansoh’s valuation framework."
+  ],
+  "forecast": {
+    "revenue": {
+      "FY2023": "10,104",
+      "FY2024A": "12,261",
+      "FY2025E": "13,974",
+      "FY2026E": "16,090",
+      "FY2027E": "18,828"
+    },
+    "revenue_growth": {
+      "FY2023": "—",
+      "FY2024A": "21.3",
+      "FY2025E": "14.0",
+      "FY2026E": "15.1",
+      "FY2027E": "17.0"
+    },
+    "net_income": {
+      "FY2023": "3,277",
+      "FY2024A": "4,372",
+      "FY2025E": "5,578",
+      "FY2026E": "6,290",
+      "FY2027E": "7,298"
+    },
+    "eps": {
+      "FY2023": "—",
+      "FY2024A": "0.880",
+      "FY2025E": "0.940",
+      "FY2026E": "1.060",
+      "FY2027E": "1.230"
+    },
+    "pe": {
+      "FY2023": "—",
+      "FY2024A": "38.3",
+      "FY2025E": "35.9",
+      "FY2026E": "31.8",
+      "FY2027E": "27.4"
+    },
+    "roe": {
+      "FY2023": "—",
+      "FY2024A": "16.2",
+      "FY2025E": "16.8",
+      "FY2026E": "17.5",
+      "FY2027E": "18.3"
+    },
+    "div_yield": {
+      "FY2023": "—",
+      "FY2024A": "0.5",
+      "FY2025E": "0.5",
+      "FY2026E": "0.6",
+      "FY2027E": "0.7"
+    }
+  }
+}

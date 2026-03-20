@@ -1,0 +1,58 @@
+{
+  "ticker": "HCM",
+  "market": "us",
+  "date": "2026-03-06",
+  "stock_price": 13.85,
+  "stock_price_fmt": "13.85",
+  "high_52w": 19.5,
+  "low_52w": 11.51,
+  "market_cap": "2501329920",
+  "avg_daily_turnover": 354895.88,
+  "avg_daily_turnover_fmt": "354,896",
+  "performance": {
+    "1m": -3.75,
+    "6m": -6.67,
+    "12m": -13.55
+  },
+  "benchmark": {
+    "name": "XBI",
+    "name_cn": "标普生物科技指数",
+    "name_en": "XBI",
+    "1m": -2.94,
+    "6m": 33.03,
+    "12m": 42.85
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "长江和记实业",
+      "name_en": "CK Hutchison Holdings",
+      "pct": 38.13
+    },
+    {
+      "name_cn": "M&G Plc",
+      "name_en": "M&G Plc",
+      "pct": 4.95
+    },
+    {
+      "name_cn": "凯雷集团",
+      "name_en": "The Carlyle Group",
+      "pct": 3.54
+    },
+    {
+      "name_cn": "兴证全球基金",
+      "name_en": "Aegon-Industrial Fund",
+      "pct": 2.28
+    }
+  ]
+}

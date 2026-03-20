@@ -1,0 +1,13 @@
+{
+  "price": 4.13,
+  "currency": "HKD",
+  "market_cap": 47998496768,
+  "volume": 29354202,
+  "high_52w": 5.37,
+  "low_52w": 3.5,
+  "pe_ratio": 11.8,
+  "pb_ratio": 2.6056998,
+  "dividend_yield": 6.92,
+  "name": "BOSIDENG",
+  "source": "yfinance"
+}

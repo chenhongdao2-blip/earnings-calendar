@@ -1,0 +1,10 @@
+{
+  "ticker": "LLY",
+  "market": "us",
+  "collected_at": "2026-03-03T17:29:26.722938",
+  "sources": {
+    "quote": true,
+    "fundamentals": false,
+    "kline": false
+  }
+}

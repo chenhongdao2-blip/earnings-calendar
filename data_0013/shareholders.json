@@ -1,0 +1,11 @@
+{
+  "holders": [
+    {"name_cn": "长江和记实业", "name_en": "CK Hutchison Holdings", "pct": 38.50},
+    {"name_cn": "M&G Plc", "name_en": "M&G Plc", "pct": 5.00},
+    {"name_cn": "凯雷集团", "name_en": "Carlyle Group (CA Fern Parent)", "pct": 4.50},
+    {"name_cn": "施罗德投资", "name_en": "Schroder Investment Management", "pct": 1.31},
+    {"name_cn": "苏慰国博士 (CEO)", "name_en": "Dr. Weiguo Su (CEO)", "pct": 1.56}
+  ],
+  "source": "web_research+yfinance",
+  "incomplete": false
+}

@@ -1,0 +1,5 @@
+{"t":0,"agent":"a82b784","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"ad627dc","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a77e540","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"aad68e8","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"aad68e8","agent_type":"Explore","event":"agent_stop","success":true,"duration_ms":259}

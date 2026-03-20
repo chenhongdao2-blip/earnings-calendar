@@ -1,0 +1,7 @@
+{
+  "tool_name": "Agent",
+  "tool_input_preview": "{\"description\":\"Explore calendar system structure\",\"prompt\":\"Explore the existing calendar system structure to understand how to create new industry-specific calendars:\\n\\n1. Read `~/earnings-output/h...",
+  "error": "Agent type 'explore' not found. Available agents: general-purpose, statusline-setup, Explore, Plan, claude-code-guide, superpowers:code-reviewer, oh-my-claudecode:analyst, oh-my-claudecode:architect, oh-my-claudecode:code-simplifier, oh-my-claudecode:code-reviewer, oh-my-claudecode:critic, oh-my-claudecode:designer, oh-my-claudecode:document-specialist, oh-my-claudecode:debugger, oh-my-claudecode:executor, oh-my-claudecode:explore, oh-my-claudecode:planner, oh-my-claudecode:git-master, oh-my-cla...",
+  "timestamp": "2026-03-17T08:25:49.899Z",
+  "retry_count": 1
+}

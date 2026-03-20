@@ -1,0 +1,17 @@
+{
+  "agents": [
+    {
+      "agent_id": "aaa7c484d97ebe12d",
+      "agent_type": "scout",
+      "started_at": "2026-03-10T06:10:13.258Z",
+      "parent_mode": "none",
+      "status": "completed",
+      "completed_at": "2026-03-10T06:12:19.632Z",
+      "duration_ms": 126374
+    }
+  ],
+  "total_spawned": 1,
+  "total_completed": 1,
+  "total_failed": 0,
+  "last_updated": "2026-03-10T06:12:19.734Z"
+}

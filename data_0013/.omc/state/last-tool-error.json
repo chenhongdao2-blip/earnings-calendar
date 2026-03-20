@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"~/.claude/skills/earnings-house/.venv/bin/python3 ~/.claude/skills/earnings-house/scripts/cover_data.py --ticker VEEV --market us --data-dir ~/earnings-output/data_VEEV/ --coverage-file ~/...",
+  "error": "Exit code 2\nusage: cover_data.py [-h] --ticker TICKER --market {us,hk,cn}\n                     --data-dir DATA_DIR\ncover_data.py: error: unrecognized arguments: --coverage-file /Users/gcc/.claude/skills/earnings-house/config/pharma_coverage.md",
+  "timestamp": "2026-03-10T06:14:12.239Z",
+  "retry_count": 1
+}

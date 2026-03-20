@@ -1,0 +1,58 @@
+{
+  "ticker": "0300HK",
+  "market": "hk",
+  "date": "2026-03-19",
+  "stock_price": 84.25,
+  "stock_price_fmt": "84.25",
+  "high_52w": 95.0,
+  "low_52w": 59.89,
+  "market_cap": "645552734208",
+  "avg_daily_turnover": 268899000.32,
+  "avg_daily_turnover_fmt": "268.90M",
+  "performance": {
+    "1m": -7.92,
+    "6m": 1.51,
+    "12m": 12.97
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.47,
+    "6m": -3.89,
+    "12m": 2.99
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "美的控股有限公司",
+      "name_en": "Midea Holding Co., Ltd.",
+      "pct": 30.86
+    },
+    {
+      "name_cn": "何享健",
+      "name_en": "He Xiangjian",
+      "pct": 2.18
+    },
+    {
+      "name_cn": "方洪波",
+      "name_en": "Fang Hongbo",
+      "pct": 1.57
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 15.23
+    }
+  ]
+}

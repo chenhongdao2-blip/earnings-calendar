@@ -1,0 +1,58 @@
+[
+  {
+    "ticker": "0175 HK",
+    "company_cn": "吉利汽车",
+    "company_en": "Geely Automobile",
+    "market": "hk",
+    "date": "2026-03-20",
+    "time": "TBC",
+    "event_type": "results_announcement",
+    "rating": "",
+    "target_price": "",
+    "lead_analyst": "",
+    "is_coverage": true,
+    "note": "Confirmed - Automotive team coverage"
+  },
+  {
+    "ticker": "3606 HK",
+    "company_cn": "福耀玻璃",
+    "company_en": "Fuyao Glass",
+    "market": "hk",
+    "date": "2026-03-20",
+    "time": "TBC",
+    "event_type": "results_announcement",
+    "rating": "",
+    "target_price": "",
+    "lead_analyst": "",
+    "is_coverage": true,
+    "note": "Confirmed - Automotive team coverage"
+  },
+  {
+    "ticker": "HSAI HK",
+    "company_cn": "禾赛科技",
+    "company_en": "Hesai",
+    "market": "hk",
+    "date": "2026-04-02",
+    "time": "TBC",
+    "event_type": "results_announcement",
+    "rating": "",
+    "target_price": "",
+    "lead_analyst": "",
+    "is_coverage": true,
+    "note": "Confirmed - Automotive team coverage"
+  },
+  {
+    "ticker": "PONY HK",
+    "company_cn": "小马智行",
+    "company_en": "PONY AI",
+    "market": "hk",
+    "date": "2026-04-06",
+    "time": "TBC",
+    "event_type": "results_announcement",
+    "rating": "",
+    "target_price": "",
+    "lead_analyst": "",
+    "is_coverage": true,
+    "note": "Confirmed - Automotive team coverage"
+  }
+]

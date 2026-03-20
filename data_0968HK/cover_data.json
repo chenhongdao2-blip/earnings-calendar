@@ -1,0 +1,58 @@
+{
+  "ticker": "0968HK",
+  "market": "hk",
+  "date": "2026-03-19",
+  "stock_price": 3.34,
+  "stock_price_fmt": "3.34",
+  "high_52w": 4.1,
+  "low_52w": 2.19,
+  "market_cap": "30551126016",
+  "avg_daily_turnover": 218876006.52,
+  "avg_daily_turnover_fmt": "218.88M",
+  "performance": {
+    "1m": -5.65,
+    "6m": -0.89,
+    "12m": -1.65
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.49,
+    "6m": -3.91,
+    "12m": 2.97
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "李贤义",
+      "name_en": "Li Yin Yee",
+      "pct": 38.52
+    },
+    {
+      "name_cn": "信义玻璃控股",
+      "name_en": "Xinyi Glass Holdings",
+      "pct": 27.42
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 6.12
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 2.85
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "ticker": "6690HK",
+  "market": "hk",
+  "collected_at": "2026-03-19T15:36:15.326888",
+  "sources": {
+    "quote": false,
+    "fundamentals": true,
+    "kline": false,
+    "shareholders": true
+  }
+}

@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CMSI Automotive Earnings Calendar | March - April 2026</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  background: #FFFFFF;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.header {
+  background: linear-gradient(135deg, #EF6C00, #E65100);
+  color: #fff;
+  padding: 20px 30px;
+  text-align: center;
+}
+.header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+.header h2 {
+  font-size: 18px;
+  font-weight: 400;
+  opacity: 0.9;
+}
+.header .subtitle {
+  font-size: 14px;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  padding: 10px 20px;
+  background: #FFF8F0;
+  border-bottom: 1px solid #FFE0B2;
+  flex-wrap: wrap;
+}
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #666;
+}
+.legend-swatch {
+  width: 20px;
+  height: 14px;
+  border-radius: 2px;
+}
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 600;
+  vertical-align: middle;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+table.calendar {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+table.calendar thead th {
+  background: #F57C00;
+  color: #fff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 10px 4px;
+  text-align: center;
+  border: 1px solid #E65100;
+}
+table.calendar td {
+  border: 1px solid #FFE0B2;
+  vertical-align: top;
+  padding: 6px;
+  min-height: 80px;
+  height: auto;
+}
+.day-cell {
+  position: relative;
+}
+.day-cell.out-of-range {
+  background: #F5F5F5;
+  opacity: 0.3;
+  height: 30px;
+  min-height: 30px;
+}
+.day-cell.today {
+  border: 2px solid #EF6C00;
+}
+.day-num {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 4px;
+  padding-left: 3px;
+}
+.cards {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.card {
+  padding: 6px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: transform 0.1s;
+}
+.card:hover {
+  transform: translateX(2px);
+}
+.card-head {
+  font-size: 14px;
+  color: #222;
+  word-wrap: break-word;
+  line-height: 1.4;
+}
+.card-en {
+  font-size: 12px;
+  color: #888;
+  word-wrap: break-word;
+  line-height: 1.3;
+}
+.card-meta {
+  margin-top: 2px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.time {
+  font-size: 12px;
+  color: #666;
+}
+.analyst {
+  font-size: 12px;
+  color: #999;
+  margin-top: 2px;
+}
+.flag {
+  font-size: 11px;
+}
+.status {
+  font-size: 11px;
+  padding: 1px 5px;
+  border-radius: 3px;
+  vertical-align: middle;
+  margin-left: 2px;
+}
+.status.confirmed {
+  color: #2E7D32;
+  background: #E8F5E9;
+  font-weight: 600;
+}
+a.status.confirmed {
+  text-decoration: none;
+  cursor: pointer;
+}
+a.status.confirmed:hover {
+  background: #C8E6C9;
+}
+.status.estimated {
+  color: #E65100;
+  background: #FFF3E0;
+  font-weight: 500;
+}
+.tbc-section {
+  margin-top: 20px;
+  padding: 16px;
+  background: #FFF8F0;
+  border: 1px solid #FFE0B2;
+  border-radius: 6px;
+}
+.tbc-section h3 {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 10px;
+  font-weight: 500;
+}
+.tbc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 10px;
+}
+.footer {
+  text-align: center;
+  padding: 28px;
+  color: #555;
+  font-size: 16px;
+  border-top: 2px solid #F57C00;
+  margin-top: 20px;
+}
+.footer .team-name {
+  font-size: 20px;
+  color: #E65100;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.footer .analyst-line {
+  margin: 4px 0;
+  font-size: 16px;
+}
+.stats {
+  text-align: center;
+  padding: 6px;
+  font-size: 11px;
+  color: #999;
+}
+
+@media print {
+  body { font-size: 11px; }
+  .header { padding: 12px 20px; }
+  .header h1 { font-size: 18px; }
+  .card { box-shadow: none !important; }
+  .card:hover { transform: none; }
+  .container { padding: 8px; max-width: 100%; }
+  table.calendar td { height: auto; min-height: 60px; }
+  @page { size: A3 landscape; margin: 10mm; }
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+  <h1>招商证券国际 &nbsp;|&nbsp; CMSI Automotive Team</h1>
+  <h2>Earnings Calendar: March - April 2026</h2>
+  <div class="subtitle">汽车行业业绩会日历 &nbsp;&bull;&nbsp; 4 Coverage + 0 Non-coverage Companies</div>
+</div>
+
+<div class="legend">
+  <div class="legend-item">
+    <div class="legend-swatch" style="border-left:4px solid #E65100;background:#fff;border:1px solid #ddd;border-left:4px solid #E65100;"></div>
+    CMSI Coverage 覆盖
+  </div>
+  <div class="legend-item">
+    <div class="legend-swatch" style="border-left:2px dashed #808285;background:#F9F9F9;border:1px dashed #aaa;"></div>
+    Non-coverage 非覆盖
+  </div>
+  <div class="legend-item">
+    <span class="badge" style="background:#E65100">Buy</span> 增持
+  </div>
+  <div class="legend-item">
+    <span class="badge" style="background:#232387">Neutral</span> 中性
+  </div>
+  <div class="legend-item">
+    <span class="status confirmed">&#10003;</span> Confirmed 已确认
+  </div>
+  <div class="legend-item">
+    <span class="status estimated">Est.</span> Estimated 预估
+  </div>
+</div>
+
+<div class="container">
+  <table class="calendar">
+    <thead>
+      <tr>
+        <th>Mon<br><span style="font-weight:400;font-size:11px">周一</span></th>
+        <th>Tue<br><span style="font-weight:400;font-size:11px">周二</span></th>
+        <th>Wed<br><span style="font-weight:400;font-size:11px">周三</span></th>
+        <th>Thu<br><span style="font-weight:400;font-size:11px">周四</span></th>
+        <th>Fri<br><span style="font-weight:400;font-size:11px">周五</span></th>
+      </tr>
+    </thead>
+    <tbody>
+<tr><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td></tr>
+<tr><td class="day-cell">
+  <div class="day-num">16</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">17</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">18</div>
+  <div class="cards"></div>
+</td><td class="day-cell today">
+  <div class="day-num">19</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">20</div>
+  <div class="cards"><div class="card" style="border-left:4px solid #E65100;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+  <div class="card-head"><b>0175 HK</b>&nbsp;&nbsp;吉利汽车</div>
+  <div class="card-en">Geely Automobile</div>
+  <div class="card-meta"><span class="status confirmed">&#10003;</span></div>
+  
+</div><div class="card" style="border-left:4px solid #E65100;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+  <div class="card-head"><b>3606 HK</b>&nbsp;&nbsp;福耀玻璃</div>
+  <div class="card-en">Fuyao Glass</div>
+  <div class="card-meta"><span class="status confirmed">&#10003;</span></div>
+  
+</div></div>
+</td></tr>
+<tr><td class="day-cell">
+  <div class="day-num">23</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">24</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">25</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">26</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">27</div>
+  <div class="cards"></div>
+</td></tr>
+<tr><td class="day-cell">
+  <div class="day-num">30</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">31</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">1</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">2</div>
+  <div class="cards"><div class="card" style="border-left:4px solid #E65100;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+  <div class="card-head"><b>HSAI HK</b>&nbsp;&nbsp;禾赛科技</div>
+  <div class="card-en">Hesai</div>
+  <div class="card-meta"><span class="status confirmed">&#10003;</span></div>
+  
+</div></div>
+</td><td class="day-cell">
+  <div class="day-num">3</div>
+  <div class="cards"></div>
+</td></tr>
+<tr><td class="day-cell">
+  <div class="day-num">6</div>
+  <div class="cards"><div class="card" style="border-left:4px solid #E65100;background:#FFFFFF;box-shadow:0 1px 3px rgba(0,0,0,0.08)">
+  <div class="card-head"><b>PONY HK</b>&nbsp;&nbsp;小马智行</div>
+  <div class="card-en">PONY AI</div>
+  <div class="card-meta"><span class="status confirmed">&#10003;</span></div>
+  
+</div></div>
+</td><td class="day-cell">
+  <div class="day-num">7</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">8</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">9</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">10</div>
+  <div class="cards"></div>
+</td></tr>
+<tr><td class="day-cell">
+  <div class="day-num">13</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">14</div>
+  <div class="cards"></div>
+</td><td class="day-cell">
+  <div class="day-num">15</div>
+  <div class="cards"></div>
+</td><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td><td class="day-cell out-of-range">
+  <div class="day-num"></div>
+  <div class="cards"></div>
+</td></tr>
+
+    </tbody>
+  </table>
+
+  <div class="tbc-section">
+  <h3>日期待定 / Date TBC</h3>
+  <div class="tbc-grid"></div>
+</div>
+</div>
+
+<div class="footer">
+  <div class="team-name">CMSI Automotive Team</div>
+  <div class="analyst-line">梁勇活 Liang Yonghuo &nbsp;|&nbsp; +86 755 8290 4571 &nbsp;|&nbsp; liangy6@cmschina.com.cn</div>
+  <div class="analyst-line">殷浩程 Harrison Yin &nbsp;|&nbsp; +86 755 8308 2215 &nbsp;|&nbsp; yinhc@cmschina.com.cn</div>
+  <div style="margin-top:12px;font-size:13px;color:#aaa">
+    Note: Dates are preliminary and subject to change. 日期为初步预估，以公司正式公告为准。<br>
+    Generated: 2026-03-19 &nbsp;|&nbsp; Data source: HKEX, Company IR, Bloomberg
+  </div>
+</div>
+
+</body>
+</html>

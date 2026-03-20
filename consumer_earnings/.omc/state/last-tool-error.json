@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ls -lh consumer_ndr_calendar_2026_03.* consumer_ndr_data.json\",\"description\":\"确认消费 NDR 文件\"}",
+  "error": "Exit code 1\n(eval):1: no matches found: consumer_ndr_calendar_2026_03.*",
+  "timestamp": "2026-03-20T07:35:10.009Z",
+  "retry_count": 1
+}

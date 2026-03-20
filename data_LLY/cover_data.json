@@ -1,0 +1,37 @@
+{
+  "ticker": "LLY",
+  "market": "us",
+  "date": "2026-03-03",
+  "stock_price": 1017.97,
+  "stock_price_fmt": "1,017.97",
+  "high_52w": 1112.27,
+  "low_52w": 991.85,
+  "market_cap": "US$940B",
+  "avg_daily_turnover": 3964055048.16,
+  "avg_daily_turnover_fmt": "3.96B",
+  "performance": {
+    "1m": 0.92,
+    "6m": null,
+    "12m": null
+  },
+  "benchmark": {
+    "name": "S&P 500",
+    "1m": null,
+    "6m": null,
+    "12m": null
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "Eli Lilly and Company",
+  "company_name_cn": "礼来制药",
+  "notes": [
+    "Market cap not available from collected data",
+    "Benchmark (S&P 500) kline data unavailable; performance left as null"
+  ]
+}

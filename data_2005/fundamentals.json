@@ -1,0 +1,59 @@
+{
+  "company_name": "SSY Group Limited",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - Specialty & Generic",
+  "market_cap": 7306093056,
+  "enterprise_value": 10360129536,
+  "high_52w": 3.5,
+  "low_52w": 2.36,
+  "avg_volume": 7918564,
+  "avg_volume_10d": 26030335,
+  "pe_trailing": 11.454545,
+  "pe_forward": 9.69119,
+  "eps_trailing": 0.22,
+  "eps_forward": 0.26003,
+  "dividend_yield": 5.75,
+  "beta": 0.486,
+  "revenue": [
+    {
+      "period": "FY2021",
+      "revenue": 5356763000.0
+    },
+    {
+      "period": "FY2022",
+      "revenue": 6434025000.0
+    },
+    {
+      "period": "FY2023",
+      "revenue": 6463009000.0
+    },
+    {
+      "period": "FY2024",
+      "revenue": 5773251000.0
+    }
+  ],
+  "gross_margins": 0.42675,
+  "operating_margins": 0.17272,
+  "profit_margins": 0.14382,
+  "roe": 0.08809,
+  "currency": "HKD",
+  "source": "yfinance",
+  "eps": [
+    {
+      "period": "FY2021",
+      "eps": 0.2709
+    },
+    {
+      "period": "FY2022",
+      "eps": 0.3873
+    },
+    {
+      "period": "FY2023",
+      "eps": 0.4548
+    },
+    {
+      "period": "FY2024",
+      "eps": 0.366
+    }
+  ]
+}

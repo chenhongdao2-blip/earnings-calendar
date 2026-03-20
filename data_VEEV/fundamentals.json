@@ -1,0 +1,59 @@
+{
+  "company_name": "Veeva Systems Inc.",
+  "sector": "Healthcare",
+  "industry": "Health Information Services",
+  "market_cap": 29404626944,
+  "enterprise_value": 22932721664,
+  "high_52w": 310.5,
+  "low_52w": 168.14,
+  "avg_volume": 2076952,
+  "avg_volume_10d": 2439000,
+  "pe_trailing": 32.882355,
+  "pe_forward": 18.089792,
+  "eps_trailing": 5.44,
+  "eps_forward": 9.88845,
+  "dividend_yield": null,
+  "beta": 1.122,
+  "revenue": [
+    {
+      "period": "FY2022",
+      "revenue": 1850777000.0
+    },
+    {
+      "period": "FY2023",
+      "revenue": 2155060000.0
+    },
+    {
+      "period": "FY2024",
+      "revenue": 2363673000.0
+    },
+    {
+      "period": "FY2025",
+      "revenue": 2746619000.0
+    }
+  ],
+  "gross_margins": 0.75526,
+  "operating_margins": 0.29413,
+  "profit_margins": 0.28445,
+  "roe": 0.13933,
+  "currency": "USD",
+  "source": "yfinance",
+  "eps": [
+    {
+      "period": "FY2022",
+      "eps": 2.6
+    },
+    {
+      "period": "FY2023",
+      "eps": 2.9669
+    },
+    {
+      "period": "FY2024",
+      "eps": 3.1981
+    },
+    {
+      "period": "FY2025",
+      "eps": 4.3444
+    }
+  ]
+}

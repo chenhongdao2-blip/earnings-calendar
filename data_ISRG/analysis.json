@@ -1,0 +1,118 @@
+{
+  "company_name_cn": "直觉外科",
+  "company_name_en": "Intuitive Surgical",
+  "rating": "Buy",
+  "target_price": "USD 613.0",
+  "industry": "Medical Devices",
+
+  "cms_vs_market_cn": "我们认为市场过度聚焦于da Vinci 5系统毛利率短期压力，低估了其驱动的手术量增长和耗材收入加速效应。FY2025手术量+18%超指引上限，Ion平台+51%打开第二增长曲线。2026年毛利率修复至67-68%将释放利润弹性。",
+  "cms_vs_market_en": "We believe the market is overly focused on near-term gross margin pressure from da Vinci 5 placements, underestimating procedure volume acceleration and instrument/accessory pull-through. FY2025 procedure growth of +18% exceeded guidance; Ion at +51% opens a second growth curve. Gross margin recovery to 67-68% in 2026 will unlock earnings leverage.",
+
+  "forecast": {
+    "revenue":        {"2023": "7,124", "2024": "8,318", "2025": "10,065", "2026E": "11,600", "2027E": "13,200"},
+    "revenue_growth":  {"2023": "14.0", "2024": "16.8", "2025": "21.0", "2026E": "15.3", "2027E": "13.8"},
+    "net_income":      {"2023": "1,797", "2024": "2,311", "2025": "3,189", "2026E": "3,370", "2027E": "3,910"},
+    "eps":             {"2023": "5.031", "2024": "6.416", "2025": "8.930", "2026E": "9.283", "2027E": "10.776"},
+    "pe":              {"2023": "99.5", "2024": "77.5", "2025": "55.7", "2026E": "53.6", "2027E": "46.1"},
+    "roe":             {"2023": "13.5", "2024": "14.8", "2025": "16.7", "2026E": "17.5", "2027E": "18.8"},
+    "div_yield":       {"2023": "—", "2024": "—", "2025": "—", "2026E": "—", "2027E": "—"}
+  },
+
+  "headline_cn": {
+    "headers": ["指标", "实际值", "一致预期", "差异"],
+    "rows": [
+      ["营业收入（Q4）", "$28.70亿", "$28.00亿", "+2.5% 超预期"],
+      ["Non-GAAP每股盈利（Q4）", "$2.53", "$2.25", "+12.4% 超预期"],
+      ["全年营业收入", "$100.65亿", "$99.1亿", "+1.6% 超预期"],
+      ["全年Pro Forma EPS", "$8.93", "—", "+22% 同比"],
+      ["da Vinci手术量增长", "+18%", "指引13-16%", "超指引上限"]
+    ]
+  },
+  "headline_en": {
+    "headers": ["Metric", "Actual", "Consensus", "Variance"],
+    "rows": [
+      ["Revenue (Q4)", "$2.87B", "$2.80B", "+2.5% beat"],
+      ["Non-GAAP EPS (Q4)", "$2.53", "$2.25", "+12.4% beat"],
+      ["Full Year Revenue", "$10.065B", "$9.91B", "+1.6% beat"],
+      ["Full Year Pro Forma EPS", "$8.93", "—", "+22% YoY"],
+      ["da Vinci Procedure Growth", "+18%", "13-16% guidance", "Above high end"]
+    ]
+  },
+
+  "segment_analysis_cn": [
+    "耗材及配件收入同比增长约19%至15.79亿美元（Q4），占总收入55%，为最大收入来源。da Vinci 5采用8mm器械（较前代12mm缩小），提高更换频率并带动耗材需求增长。多孔吻合器收入环比增长33%，反映新术式快速渗透。全年da Vinci手术量达229万例（+18%），其中普通外科增速最快。",
+    "系统收入约6.93亿美元（Q4），da Vinci系统出货493台（含532台da Vinci 5置换/新增）。da Vinci 5全年部署870台，同比增长140%，安装速度显著快于上一代da Vinci Xi的同期表现。Ion支气管镜系统Q4出货101台，全年新增248台，累计安装基数持续扩大。",
+    "三大平台协同发展：da Vinci手术量+18%（普通外科领先），Ion手术量+51%（肺活检），SP手术量+87%（直肠、泌尿外科）。全球安装基数达11,106台（+12%），其中美国占约60%。Ion已获4年连续翻倍增长，SP获欧盟CE认证（2025年11月）拓展国际市场。",
+    "服务收入约5.98亿美元（Q4），同比增长约17%，受益于安装基数扩大带动的维保合同增长。服务收入具有高度经常性，毛利率稳定在50-55%水平。"
+  ],
+  "segment_analysis_en": [
+    "Instruments & accessories revenue grew ~19% YoY to $1,579M in Q4, representing 55% of total revenue and the largest segment. da Vinci 5's 8mm instruments (down from 12mm) drive higher replacement frequency. Multi-port stapling revenue grew +33% QoQ, reflecting rapid new procedure adoption. Full-year da Vinci procedures reached 2.29M (+18%), led by general surgery.",
+    "Systems revenue was ~$693M in Q4, with 493 da Vinci system placements (including 532 da Vinci 5 units). da Vinci 5 saw 870 placements in FY2025, +140% YoY, tracking well ahead of da Vinci Xi's launch trajectory. Ion bronchoscopy systems placed 101 in Q4 and 248 for the full year, expanding the installed base significantly.",
+    "Three-platform synergy: da Vinci procedures +18% (general surgery leading), Ion +51% (lung biopsy), SP +87% (colorectal, urologic). Global installed base reached 11,106 systems (+12%), with ~60% in the US. Ion achieved its fourth consecutive year of doubling growth; SP received EU CE clearance (Nov 2025) for international expansion.",
+    "Services revenue was ~$598M in Q4, growing ~17% YoY, benefiting from expanding installed base driving maintenance contract growth. Services revenue is highly recurring with stable 50-55% gross margins."
+  ],
+
+  "margin_analysis_cn": [
+    "Q4 2025 GAAP毛利率约66.0%，较Q3 65.4%的低点环比改善60bps。全年毛利率66.0%，较FY2024的67.8%下降180bps，主要受da Vinci 5初期生产成本较高影响。管理层指引2026年毛利率修复至67-68%，随着da Vinci 5制造规模效应释放和学习曲线改善。",
+    "GAAP经营利润率约30.2%，Non-GAAP经营利润率进一步提升。运营杠杆效应显现：收入增长21%显著快于运营费用增速。研发投入约占收入10%，保持在健康水平，支撑持续创新。",
+    "全年自由现金流达25亿美元（+91% YoY），现金转化能力显著增强。公司无债务，截至Q4末现金及投资约89亿美元，为未来产品研发和战略投资提供充裕资金。"
+  ],
+  "margin_analysis_en": [
+    "Q4 2025 GAAP gross margin was ~66.0%, improving 60bps sequentially from Q3's 65.4% trough. Full-year gross margin was 66.0%, down 180bps from FY2024's 67.8%, primarily due to higher initial manufacturing costs for da Vinci 5. Management guided 2026 gross margin recovery to 67-68% as da Vinci 5 manufacturing scales and learning curve effects take hold.",
+    "GAAP operating margin was ~30.2%, with non-GAAP operating margin further expanded. Operating leverage is evident: revenue grew 21%, significantly outpacing operating expense growth. R&D spend at ~10% of revenue remains at healthy levels to support ongoing innovation.",
+    "Full-year free cash flow reached $2.5B (+91% YoY), demonstrating significantly enhanced cash conversion. The company carries zero debt with ~$8.9B in cash and investments at Q4 end, providing ample funding for product development and strategic investments."
+  ],
+
+  "guidance_cn": [
+    "2026年手术量指引：da Vinci手术量增长13-15%（FY2025实际+18%），Ion手术量预计继续保持40%+增速。管理层强调da Vinci 5正在解锁新术式类型（胸外科、头颈外科），扩大可及手术市场（TAM）。",
+    "2026年毛利率指引67-68%（FY2025实际66.0%），修复逻辑清晰：(1) da Vinci 5制造规模效应释放；(2) 零部件成本下降；(3) 高毛利率耗材收入占比提升。管理层对全年毛利率修复至67%以上表示有信心。",
+    "长期战略：三大平台（da Vinci+Ion+SP）覆盖从微创手术到介入诊断的完整术式生态。da Vinci 5的力反馈技术和更小器械设计预计将推动手术渗透率从目前约5%向更高水平提升。全球机器人手术渗透率仍处早期阶段。"
+  ],
+  "guidance_en": [
+    "2026 procedure guidance: da Vinci procedure growth 13-15% (FY2025 actual +18%); Ion procedures expected to sustain 40%+ growth. Management emphasized da Vinci 5 is unlocking new procedure types (thoracic, head & neck), expanding the total addressable market.",
+    "2026 gross margin guided to 67-68% (FY2025 actual 66.0%), with clear recovery drivers: (1) da Vinci 5 manufacturing scale efficiencies; (2) component cost reductions; (3) rising mix of higher-margin instrument/accessory revenue. Management expressed confidence in full-year recovery above 67%.",
+    "Long-term strategy: three platforms (da Vinci + Ion + SP) spanning the full spectrum from minimally invasive surgery to interventional diagnostics. da Vinci 5's force feedback and smaller instrument design are expected to push surgical penetration rates higher from the current ~5% level. Global robotic surgery penetration remains in early stages."
+  ],
+
+  "commentary_cn": [
+    "da Vinci 5部署速度超市场预期：全年870台远快于da Vinci Xi同期约500台的节奏。力反馈技术和8mm器械是关键差异化因素，使复杂术式（如胸外科、头颈外科）变得更加可行，有望推动手术渗透率进一步提升。",
+    "Ion支气管镜平台持续强劲增长：Q4手术量+51%，全年新增248台系统。公司正将Ion从单纯活检工具拓展为治疗平台，长期TAM可观。SP平台获欧盟CE认证，为国际市场扩展奠定基础。",
+    "竞争格局：美敦力Hugo和强生Ottava仍处于早期商业化或临床阶段，ISRG凭借7年以上的技术积累和超过11,000台的安装基数保持显著领先优势。razor-blade商业模式（73%+经常性收入）构建了强大的竞争壁垒。",
+    "资本配置：无债务、89亿美元现金储备。管理层优先投入研发创新（年投入超10亿美元），并保持对战略性并购的开放态度。未来12个月关注：da Vinci 5中国审批进展、Ion治疗适应症拓展、SP美国市场新适应症获批。"
+  ],
+  "commentary_en": [
+    "da Vinci 5 deployment exceeded market expectations: 870 placements in year one, well ahead of da Vinci Xi's ~500 pace at the same stage. Force feedback technology and 8mm instruments are key differentiators, making complex procedures (thoracic, head & neck) more feasible and driving higher surgical penetration.",
+    "Ion bronchoscopy platform sustained strong momentum: Q4 procedure volume +51%, with 248 new systems placed during the year. The company is expanding Ion from a pure biopsy tool into a therapeutic platform, with significant long-term TAM. SP platform received EU CE clearance, laying the foundation for international expansion.",
+    "Competitive landscape: Medtronic Hugo and J&J Ottava remain in early commercialization or clinical stages. ISRG maintains a significant lead with 7+ years of technology advantage and an installed base exceeding 11,000 systems. The razor-blade model (73%+ recurring revenue) creates strong competitive moats.",
+    "Capital allocation: zero debt, $8.9B cash reserves. Management prioritizes R&D innovation (>$1B annual spend) while remaining open to strategic M&A. Key catalysts over the next 12 months: da Vinci 5 China regulatory progress, Ion therapeutic expansion, SP new US indication approvals."
+  ],
+
+  "valuation_cn": [
+    "当前股价497美元，对应2026E P/E约53.6x（基于CMSI EPS预测9.283美元），2027E P/E约46.1x。股价距52周高点604美元回调约18%，过去12个月下跌10.9%，显著跑输标普500（+18%）。",
+    "我们维持增持评级，12个月目标价613美元。基于2026E EPS 9.283美元，给予约66x P/E目标估值。考虑到：(1) 医疗器械行业最高手术量增速（13-18%），razor-blade模式下73%+经常性收入提供高度确定性；(2) da Vinci 5+Ion+SP三平台扩展TAM，全球机器人手术渗透率仍处早期阶段（~5%）；(3) 2026年毛利率修复至67-68%释放利润弹性，FCF持续高增长。主要风险：毛利率修复节奏、中国审批时间、竞品进展。"
+  ],
+  "valuation_en": [
+    "Current price of $497 implies 2026E P/E of ~53.6x (on CMSI EPS estimate of $9.283) and 2027E P/E of ~46.1x. Stock has pulled back ~18% from its 52-week high of $604, down 10.9% over 12 months, significantly underperforming the S&P 500 (+18%).",
+    "We maintain Buy with 12-month TP of $613. Based on 2026E EPS of $9.283 at ~66x target P/E, supported by: (1) highest procedure growth rate in med-tech (13-18%), with 73%+ recurring revenue from the razor-blade model providing high visibility; (2) three-platform expansion (da Vinci 5 + Ion + SP) into a large and underpenetrated TAM (~5% global robotic surgery penetration); (3) 2026 gross margin recovery to 67-68% unlocking earnings leverage with sustained high FCF growth. Key risks: gross margin recovery pace, China regulatory timeline, competitive developments."
+  ],
+
+  "highlights_cn": [
+    "Q4 FY2025双超预期：收入同比+19%至28.70亿美元（超预期2.5%），Non-GAAP EPS 2.53美元（超预期12.4%），da Vinci手术量全年+18%超指引上限",
+    "da Vinci 5部署加速：全年870台（+140% YoY），安装基数达11,106台；Ion手术量+51%打开第二增长曲线，SP获欧盟CE认证",
+    "2026年毛利率修复至67-68%释放利润弹性，自由现金流25亿美元（+91%），目标价613美元维持增持"
+  ],
+  "highlights_en": [
+    "Q4 FY2025 double beat: revenue +19% YoY to $2.87B (+2.5% vs consensus), non-GAAP EPS $2.53 (+12.4% beat); da Vinci procedures +18% above guidance",
+    "da Vinci 5 ramp accelerating: 870 placements in FY2025 (+140% YoY), installed base 11,106; Ion +51% opening second growth curve; SP EU CE cleared",
+    "2026 gross margin recovery to 67-68% to unlock earnings leverage; FCF $2.5B (+91%); TP $613, maintain Buy"
+  ],
+
+  "shareholders": {
+    "management": "1.0",
+    "free_float": "99.0"
+  },
+
+  "benchmark_value": "5,770",
+  "benchmark2_name": "NASDAQ",
+  "benchmark2_value": "17,950"
+}

@@ -1,0 +1,235 @@
+{
+  "company_name_cn": "和黄医药",
+  "company_name_en": "HUTCHMED (China) Limited",
+  "ticker": "HCM",
+  "rating": "Buy / 增持（维持）",
+  "target_price": "USD 40.4（维持）",
+  "industry": "Biotech / Oncology",
+  "source": "biotech",
+  "cms_vs_market_cn": "我们认为FY2025业绩的核心信号是FRUZAQLA全球化成功兑现（海外收入+26%至3.662亿美元，覆盖30+国家），叠加中国肿瘤业务H2环比+23%的拐点确认，证明和黄医药已从中国市场依赖型biotech完成向全球商业化阶段公司的战略转型。市场因一次性SHPL剥离收益（税后4.158亿美元）导致净利润失真而低估了经营层面的真实改善——实际上FY2025为连续第三年核心经营层面盈利，研发费用同比-30%亦反映管线优先级的主动调整而非萎缩。我们认为市场当前最大的预期差在于对索乐匹尼布（HMPL-523）中国商业化潜力的低估（ITP+wAIHA双适应症NDA进程领先市场预期）以及对沃利替尼全球三期密集读出周期的忽视，两者叠加FY2026收入指引隐含的+16-58%增速，维持Buy评级和目标价USD 40.4。 CMS 观点: 我们认为和黄医药当前最大的市场预期差在于**索乐匹尼布的商业化时间线和峰值销售的严重低估**。市场共识将注意力集中在FRUZAQLA的海外增速能否持续，而忽视了索乐匹尼布作为\"第二增长曲线\"的战略价值——ITP（中国约43万存量患者）+ wAIHA双适应症的NDA进程均领先市场预期，若2027年获批，贡献的增量收入将使FY2027-2028盈利预测发生质变。; 第二个预期差在于**沃利替尼全球三期的定价**。SACHI数据（HR 0.32）已经是极强的早期信号，SAFFRON+SANOVO读出若为阳性，市场将不得不重新评估沃利替尼的全球授权价值（参照AZ/默克同类BD交易，我们估计里程碑总价值可达10-20亿美元），而当前股价几乎未定价此情景。; 我们维持USD 40.4目标价，核心假设是FRUZAQLA全球峰值销售15-20亿美元 + 索乐匹尼布中国峰值销售5-8亿美元 + 沃利替尼全球BD里程碑5-10亿美元，三者合计支撑当前目标价对应的估值。 市场共识: MarketBeat共识目标价USD 20.88（Hold），卖方分化极大（Jefferies Strong Buy / MS Underweight PT USD 13.75）。; 共识的主流担忧：①中国医保降价持续压制中国业务；②FRUZAQLA全球增速是否可持续；③研发费用大幅上升侵蚀盈利能力；④管线执行风险（尤其沃利替尼数据不确定性）。; 共识普遍未给予索乐匹尼布充分估值，且对ATTC平台的早期ADC候选药物基本给予零估值。",
+  "cms_vs_market_en": "We believe the core signal from FY2025 results is the successful execution of FRUZAQLA's global commercialization (+26% ex-China to USD 366.2m, 30+ markets), combined with a clear H2 inflection in China oncology revenues (+23% HoH), confirming HUTCHMED's strategic transformation from a China-centric to a globally commercial-stage biotech. The market has focused excessively on the one-time SHPL divestiture gain (USD 415.8m post-tax) distorting net profit, while underappreciating the third consecutive year of core operational profitability and the intentional R&D rationalization (-30% YoY) reflecting portfolio prioritization. The key disconnect vs. consensus lies in the undervalued sovleplenib (HMPL-523) China commercialization opportunity (ITP + wAIHA dual NDA track ahead of expectations) and the imminent savolitinib global Phase III readout cycle (SAFFRON + SANOVO within 12 months), which together underpin management's FY2026 revenue guidance of USD 330-450m (+16-58% YoY). We maintain our Buy rating and USD 40.4 target price. CMS 观点: 我们认为和黄医药当前最大的市场预期差在于**索乐匹尼布的商业化时间线和峰值销售的严重低估**。市场共识将注意力集中在FRUZAQLA的海外增速能否持续，而忽视了索乐匹尼布作为\"第二增长曲线\"的战略价值——ITP（中国约43万存量患者）+ wAIHA双适应症的NDA进程均领先市场预期，若2027年获批，贡献的增量收入将使FY2027-2028盈利预测发生质变。; 第二个预期差在于**沃利替尼全球三期的定价**。SACHI数据（HR 0.32）已经是极强的早期信号，SAFFRON+SANOVO读出若为阳性，市场将不得不重新评估沃利替尼的全球授权价值（参照AZ/默克同类BD交易，我们估计里程碑总价值可达10-20亿美元），而当前股价几乎未定价此情景。; 我们维持USD 40.4目标价，核心假设是FRUZAQLA全球峰值销售15-20亿美元 + 索乐匹尼布中国峰值销售5-8亿美元 + 沃利替尼全球BD里程碑5-10亿美元，三者合计支撑当前目标价对应的估值。 市场共识: MarketBeat共识目标价USD 20.88（Hold），卖方分化极大（Jefferies Strong Buy / MS Underweight PT USD 13.75）。; 共识的主流担忧：①中国医保降价持续压制中国业务；②FRUZAQLA全球增速是否可持续；③研发费用大幅上升侵蚀盈利能力；④管线执行风险（尤其沃利替尼数据不确定性）。; 共识普遍未给予索乐匹尼布充分估值，且对ATTC平台的早期ADC候选药物基本给予零估值。",
+  "headline_cn": {
+    "headers": [
+      "指标",
+      "实际值",
+      "一致预期",
+      "差异",
+      "评价"
+    ],
+    "rows": [
+      [
+        "肿瘤/免疫收入",
+        "USD 285.5M",
+        "~USD 300M",
+        "-5%",
+        "轻微低于预期（中国市场价格压力）"
+      ],
+      [
+        "FRUZAQLA海外收入",
+        "USD 366.2M",
+        "~USD 340M",
+        "+8%",
+        "超预期"
+      ],
+      [
+        "Non-GAAP EPS（剔除SHPL）",
+        "USD 0.53",
+        "USD 1.43（含SHPL）",
+        "—",
+        "一次性因素导致对比失真"
+      ],
+      [
+        "研发费用",
+        "USD 148.3M",
+        "~USD 180M",
+        "+18%",
+        "好于预期（主动削减）"
+      ],
+      [
+        "现金及投资",
+        "USD 1.37B",
+        "~USD 1.1B",
+        "+25%",
+        "大幅超预期"
+      ],
+      [
+        "经营现金流",
+        "-USD 64.7M",
+        "—",
+        "—",
+        "仍为负，需关注"
+      ]
+    ]
+  },
+  "headline_en": {
+    "headers": [
+      "Metric",
+      "Actual",
+      "Consensus",
+      "Variance",
+      "Assessment"
+    ],
+    "rows": [
+      [
+        "Oncology/Immunology Revenue",
+        "USD 285.5M",
+        "~USD 300M",
+        "-5%",
+        "Slight miss (China pricing)"
+      ],
+      [
+        "FRUZAQLA Ex-China Revenue",
+        "USD 366.2M",
+        "~USD 340M",
+        "+8%",
+        "Beat"
+      ],
+      [
+        "Non-GAAP EPS (ex-SHPL)",
+        "USD 0.53",
+        "USD 1.43 (incl. SHPL)",
+        "—",
+        "Not comparable (one-time)"
+      ],
+      [
+        "R&D Expense",
+        "USD 148.3M",
+        "~USD 180M",
+        "+18% better",
+        "Beat (deliberate reduction)"
+      ],
+      [
+        "Cash & Investments",
+        "USD 1.37B",
+        "~USD 1.1B",
+        "+25%",
+        "Significant beat"
+      ],
+      [
+        "Operating Cash Flow",
+        "-USD 64.7M",
+        "—",
+        "—",
+        "Negative; monitor"
+      ]
+    ]
+  },
+  "segment_analysis_cn": [
+    "**FRUZAQLA（海外呋喹替尼）**: FY2025收入3.662亿美元（+26% YoY），38个国家获批，30+市场实现商业销售。增速加速主要受欧美市场渗透率提升和新市场准入推动。这是和黄医药全球化战略最重要的量化证明，我们预计该品种FY2026海外收入将维持20%+增速。",
+    "**ELUNATE（中国呋喹替尼）**: FY2025收入1.001亿美元（-13% YoY），主要受国家医保谈判降价压力影响；但H2收入环比+33%（vs H1），且H2全年中国肿瘤业务环比+23%，量的复苏信号已经确立，我们认为价格底部已现。",
+    "**ORPATHYS（沃利替尼）**: FY2025收入0.289亿美元（-36% YoY），叠加AZ里程碑付款0.11亿美元。收入下滑主要因中国NSCLC市场竞争加剧；但核心价值在于全球权益和即将读出的三期数据，而非当前中国收入。",
+    "**SULANDA（索凡替尼）**: FY2025收入0.270亿美元（-45% YoY），市场竞争持续挤压，属于管线中优先级较低的成熟产品。",
+    "**其他业务（SHPL相关）**: FY2025其他业务收入2.630亿美元（同比持平），SHPL 45%股权出售于2025年4月完成，税后收益4.158亿美元，和黄保留5%股权。"
+  ],
+  "segment_analysis_en": [
+    "**FRUZAQLA (ex-China fruquintinib)**: FY2025 revenue USD 366.2M (+26% YoY), approved in 38 countries, commercially available in 30+ markets. Accelerating growth driven by improving penetration in EU/US and new market launches. We view this as the most important quantitative validation of HUTCHMED's globalization strategy; we forecast ex-China FRUZAQLA revenue to maintain 20%+ growth in FY2026.",
+    "**ELUNATE (China fruquintinib)**: FY2025 revenue USD 100.1M (-13% YoY), primarily impacted by NRDL price reductions; however, H2 revenue rebounded +33% HoH, and China oncology revenue overall grew +23% HoH in H2, confirming volume recovery and a pricing floor.",
+    "**ORPATHYS (savolitinib)**: FY2025 revenue USD 28.9M (-36% YoY), plus USD 11M AZ milestone for the 3rd China NSCLC indication. Revenue decline reflects intensifying domestic competition; the real value lies in global rights and imminent Phase III readouts, not current China revenue.",
+    "**SULANDA (surufatinib)**: FY2025 revenue USD 27.0M (-45% YoY), ongoing competitive erosion; lower pipeline priority.",
+    "**Other businesses (SHPL-related)**: FY2025 other revenue USD 263.0M (flat YoY); SHPL 45% stake divestiture completed April 2025 at USD 608.5M, generating USD 415.8M post-tax gain; HUTCHMED retains 5%."
+  ],
+  "margin_analysis_cn": [
+    "**净利润率**: FY2025净利润4.569亿美元（净利率83%），但含4.158亿美元一次性SHPL收益；剔除后核心净利润约0.411亿美元，净利率约7.5%，同比改善（FY2024核心净利润约0.377亿美元）。",
+    "**研发费用率**: 研发费用1.483亿美元占肿瘤/免疫收入的52%（FY2024为~67%），同比大幅改善，反映管线优先级向ATTC平台和索乐匹尼布聚焦，低优先级品种支出削减。",
+    "**经营现金流**: -0.647亿美元（FY2024为正），主要因研发投入和运营费用，但SHPL出售带来的现金流入使现金储备升至13.7亿美元，为后续研发投入提供充足弹药（FY2026研发指引2-3亿美元显著上升）。",
+    "**连续第三年核心经营盈利**: 管理层强调这是重要里程碑，表明商业化收入已能支撑核心运营，无需持续稀释性融资。"
+  ],
+  "margin_analysis_en": [
+    "**Net margin**: FY2025 net profit USD 456.9M (net margin 83%), inflated by USD 415.8M one-time SHPL gain; stripping this out, core net profit ~USD 41.1M (net margin ~7.5%), a modest YoY improvement vs. ~USD 37.7M in FY2024.",
+    "**R&D expense ratio**: R&D of USD 148.3M represented 52% of oncology/immunology revenue (vs ~67% in FY2024), a meaningful improvement reflecting deliberate portfolio prioritization toward ATTC and sovleplenib, with reduced spending on lower-priority assets.",
+    "**Operating cash flow**: -USD 64.7M (vs positive in FY2024), driven by R&D and operating costs; however, SHPL proceeds lifted cash/investments to USD 1.37B, providing ample runway for the guided FY2026 R&D ramp (USD 200-300M, significant increase).",
+    "**Third consecutive year of core operational profitability**: Management highlighted this milestone, confirming that commercial revenues now self-fund core operations without requiring dilutive equity raises."
+  ],
+  "guidance_cn": [
+    "**FY2026肿瘤/免疫收入**: USD 330-450M（vs FY2025实际USD 285.5M，同比+16-58%）；指引区间较宽反映沃利替尼里程碑收入的不确定性，但中位数约3.9亿美元对应+37%增速，我们认为可达性较高。",
+    "**FY2026研发费用**: USD 200-300M（vs FY2025 USD 148.3M，大幅增加），主要用于ATTC ADC平台三个候选药物的临床推进，以及索乐匹尼布海外权益授权谈判前的数据包完善。",
+    "**BD战略**: 管理层明确将ATTC平台候选药物的跨国药企合作授权和索乐匹尼布海外权益合作列为FY2026优先事项，潜在BD收入为不包含于指引的上行弹性。",
+    "**与上次指引对比**: 公司此前未提供明确的FY2026量化指引；本次发布为首次正式全年指引，指引区间宽度（+16%至+58%）反映了管线催化剂（主要是沃利替尼全球里程碑）时间的不确定性。"
+  ],
+  "guidance_en": [
+    "**FY2026 Oncology/Immunology Revenue**: USD 330-450M (vs FY2025 actual USD 285.5M, +16-58% YoY); the wide guidance range reflects savolitinib milestone uncertainty, but the midpoint of ~USD 390M (+37%) appears achievable in our view.",
+    "**FY2026 R&D Expense**: USD 200-300M (vs FY2025 USD 148.3M, significant ramp), primarily for advancing three ATTC ADC candidates in clinical trials and completing the data package for sovleplenib ex-China licensing discussions.",
+    "**BD strategy**: Management explicitly prioritized MNC partnering for ATTC platform candidates and sovleplenib ex-China rights as FY2026 key strategic initiatives; potential BD income represents upside not captured in guidance.",
+    "**vs. prior guidance**: No formal FY2026 quantitative guidance had been issued previously; this is the first official full-year revenue target; the wide range reflects pipeline catalyst timing uncertainty (primarily savolitinib global milestones)."
+  ],
+  "commentary_cn": [
+    "**全球化战略确认**: 管理层表示FRUZAQLA的全球成功证明了公司\"创新药全球化\"的战略正确性，未来将以FRUZAQLA为模板，复制到沃利替尼和索乐匹尼布的全球授权。",
+    "**ATTC平台高度重视**: CEO重点提及ATTC ADC平台为公司最重要的长期投资，预计FY2026研发费用大幅增加主要因ATTC三个分子同步进入临床，ADC赛道的BD溢价是公司寻求合作的重要动机。",
+    "**索乐匹尼布进度领先**: 管理层表示ITP和wAIHA的临床和监管进度均优于内部预期，ITP的NMPA优先审评受理（含突破性治疗认定）意味着潜在获批时间线可能提前至2027年。",
+    "**资本配置**: 明确表示SHPL出售所得将主要用于支持ATTC平台研发和商业化准备，不寻求大型并购，关注内部有机增长。",
+    "**Trump政策影响**: 管理层表示监控美国关税政策对原料药供应链的影响，目前FRUZAQLA的美国制造和供应链无直接风险敞口，因主要制造在爱尔兰和中国，但密切关注政策演变。"
+  ],
+  "commentary_en": [
+    "**Global strategy validated**: Management stated that FRUZAQLA's global success validates the \"global innovation\" strategy, and they intend to replicate this playbook for savolitinib and sovleplenib ex-China licensing.",
+    "**ATTC platform as core long-term investment**: CEO highlighted the ATTC ADC platform as the company's most important long-term bet; the FY2026 R&D ramp is primarily driven by three ATTC molecules entering clinical trials simultaneously; ADC BD premium multiples are a key motivation for seeking partnerships.",
+    "**Sovleplenib tracking ahead**: Management indicated ITP and wAIHA clinical/regulatory progress is running ahead of internal expectations; the ITP NMPA priority review acceptance (with Breakthrough Therapy designation) suggests a potential approval timeline potentially pulled forward to 2027.",
+    "**Capital allocation**: SHPL proceeds earmarked for ATTC R&D and commercialization readiness; no large M&A appetite; focused on organic growth.",
+    "**Trump policy watch**: Management monitoring US tariff policy impact on API supply chains; noted no direct current exposure for FRUZAQLA's US supply (primarily manufactured in Ireland and China); will continue monitoring."
+  ],
+  "valuation_cn": [
+    "**当前估值**: 股价USD 13.85，市值约USD 22.5亿，对应FY2026E肿瘤/免疫收入中位数3.9亿美元的EV/Sales约6x，相对于同类全球商业化阶段的中国创新药公司（百济神州、信达等EV/Sales 8-12x）存在明显折价，主要反映市场对管线兑现时间和执行风险的担忧。",
+    "**与目标价差距**: 当前股价USD 13.85 vs 我们目标价USD 40.4，隐含约192%上行空间，主要驱动因素为FRUZAQLA全球峰值销售（我们估计15-20亿美元）+ 沃利替尼全球授权里程碑 + 索乐匹尼布中国商业化。",
+    "**分析师分歧**: Jefferies Strong Buy（近期升级）vs 摩根士丹利Underweight（PT USD 13.75）的极端分化反映市场对\"全球商业化能否持续\"的根本分歧；我们站在乐观一侧，理由是FRUZAQLA海外加速增长已提供足够的执行力验证。",
+    "**催化剂驱动的估值重估空间**: 沃利替尼SAFFRON/SANOVO阳性数据（12个月内）是最大的单一估值重估催化剂，若成功将直接证明公司的第二个全球化资产，触发显著的估值倍数扩张。"
+  ],
+  "valuation_en": [
+    "**Current valuation**: At USD 13.85 (market cap ~USD 2.25B), HUTCHMED trades at ~6x EV/Sales on FY2026E midpoint oncology revenue of USD 390M, a meaningful discount to comparable globally commercial-stage China innovative drug companies (BeiGene, Innovent at 8-12x EV/Sales), reflecting market skepticism on pipeline execution and timing.",
+    "**Upside to target**: Current price USD 13.85 vs our USD 40.4 target implies ~192% upside, driven by FRUZAQLA global peak sales (our estimate USD 1.5-2.0B), savolitinib global licensing milestones, and sovleplenib China commercialization.",
+    "**Analyst divergence**: Jefferies Strong Buy (recently upgraded) vs Morgan Stanley Underweight (PT USD 13.75) reflects a fundamental market debate on \"can global commercialization sustain?\" We side with the bulls given FRUZAQLA's accelerating ex-China trajectory as sufficient execution validation.",
+    "**Catalyst-driven re-rating potential**: Positive savolitinib SAFFRON/SANOVO readouts (within 12 months) represent the single largest potential valuation catalyst, which if successful would confirm the second global asset and trigger meaningful multiple expansion."
+  ],
+  "highlights_cn": [
+    "**FRUZAQLA全球化是结构性成功，不是昙花一现**: 海外收入+26%（USD 3.662亿）+ 覆盖30+国家 + 中国H2环比+33%企稳，三重数据共同验证\"全球商业化生命周期\"已进入成熟轨道，FY2026+20%增速有较强基础支撑。",
+    "**索乐匹尼布是被市场低估的近期催化剂**: ITP（NDA受理+优先审评+突破性治疗认定）和wAIHA（三期主要终点达成）双线并进，若顺利获批将在中国血液/免疫疾病领域打开全新收入维度，且海外授权谈判提供额外上行弹性；当前市场定价几乎未反映这一资产的价值。",
+    "**SHPL剥离后的现金战略是长期价值驱动器**: 13.7亿美元现金储备 + FY2026研发指引2-3亿美元，表明公司将在无稀释压力下推进ATTC ADC平台（最具长期潜力的资产），而ADC赛道当前的BD高溢价环境为提前变现管线价值提供了有利窗口。"
+  ],
+  "highlights_en": [
+    "**FRUZAQLA globalization is a structural success, not a one-off**: Ex-China +26% (USD 366.2M) + 30+ commercial markets + China H2 +33% HoH recovery — three data points collectively confirm a mature global commercial lifecycle trajectory; FY2026 20%+ growth target has solid underpinning.",
+    "**Sovleplenib is an underappreciated near-term catalyst**: ITP (NDA accepted + Priority Review + Breakthrough Therapy designation) and wAIHA (Phase III primary endpoint met) running on parallel tracks; potential approval would open a new hematology/immunology revenue stream in China orthogonal to oncology, with ex-China licensing providing additional upside; current market pricing barely reflects this asset's value.",
+    "**Post-SHPL cash strategy is the long-term value driver**: USD 1.37B cash + FY2026 R&D guidance of USD 200-300M signals the company will advance its ATTC ADC platform (highest long-term optionality) without dilution pressure, while the current premium ADC BD environment provides a favorable window to monetize pipeline value ahead of clinical validation."
+  ],
+  "forecast": {
+    "m_usd": {
+      "FY2024A": "836.1",
+      "FY2025A": "1,370.0",
+      "FY2026E": "1,150.0",
+      "FY2027E": "1,050.0",
+      "FY2028E": "1,100.0"
+    },
+    "revenue_growth": {
+      "FY2024A": "—",
+      "FY2025A": "-21%",
+      "FY2026E": "+37%",
+      "FY2027E": "+44%",
+      "FY2028E": "+30%"
+    },
+    "net_income": {
+      "FY2024A": "37.7",
+      "FY2025A": "41.1",
+      "FY2026E": "20.0",
+      "FY2027E": "80.0",
+      "FY2028E": "180.0"
+    },
+    "eps": {
+      "FY2024A": "0.22",
+      "FY2025A": "0.53*",
+      "FY2026E": "0.12",
+      "FY2027E": "0.49",
+      "FY2028E": "1.10"
+    },
+    "ev_sales__x": {
+      "FY2024A": "—",
+      "FY2025A": "—",
+      "FY2026E": "5.1x",
+      "FY2027E": "3.8x",
+      "FY2028E": "3.0x"
+    },
+    "roe": {
+      "FY2024A": "—",
+      "FY2025A": "—",
+      "FY2026E": "1.5%",
+      "FY2027E": "5.8%",
+      "FY2028E": "12.0%"
+    }
+  }
+}

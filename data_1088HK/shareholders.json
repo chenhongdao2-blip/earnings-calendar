@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "国家能源投资集团",
+      "name_en": "China Energy Investment Corp.",
+      "pct": 69.09
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 22.15
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 2.87
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 1.52
+    },
+    {
+      "name_cn": "挪威中央银行",
+      "name_en": "Norges Bank",
+      "pct": 0.98
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

@@ -1,0 +1,116 @@
+{
+  "company_name_cn": "诺华制药",
+  "company_name_en": "Novartis",
+  "rating": "Buy",
+  "target_price": "USD 175.0",
+  "industry": "Pharma",
+
+  "cms_vs_market_cn": "我们认为市场过度定价Entresto专利悬崖风险，低估了增长组合（Kisqali、Kesimpta、Pluvicto、Scemblix）的放量速度。FY2025核心经营利润率提前2年达标40%，2026年下半年业绩拐点明确。",
+  "cms_vs_market_en": "We believe the market over-prices Entresto patent cliff risk while underestimating the ramp velocity of the growth portfolio (Kisqali, Kesimpta, Pluvicto, Scemblix). Core margin reached 40% two years ahead of target; H2 2026 inflection is well-defined.",
+
+  "forecast": {
+    "revenue":        {"2023": "45,440", "2024": "50,316", "2025": "54,500", "2026E": "55,800", "2027E": "59,000"},
+    "revenue_growth":  {"2023": "9.2", "2024": "10.7", "2025": "8.3", "2026E": "2.4", "2027E": "5.7"},
+    "net_income":      {"2023": "8,560", "2024": "11,900", "2025": "14,000", "2026E": "15,700", "2027E": "16,900"},
+    "eps":             {"2023": "4.310", "2024": "5.915", "2025": "6.961", "2026E": "8.110", "2027E": "8.740"},
+    "pe":              {"2023": "38.1", "2024": "27.7", "2025": "23.6", "2026E": "20.2", "2027E": "18.8"},
+    "roe":             {"2023": "22.0", "2024": "28.5", "2025": "30.8", "2026E": "32.0", "2027E": "33.5"},
+    "div_yield":       {"2023": "3.1", "2024": "3.0", "2025": "2.9", "2026E": "2.9", "2027E": "3.0"}
+  },
+
+  "headline_cn": {
+    "headers": ["指标", "实际值", "一致预期", "差异"],
+    "rows": [
+      ["营业收入（Q4）", "$133.4亿", "$138.5亿", "-3.7% 不及预期"],
+      ["核心每股盈利（Q4）", "$2.03", "$1.99", "+2.0% 超预期"],
+      ["全年营业收入", "$545亿", "$545亿", "符合预期"],
+      ["全年核心每股盈利", "$8.98", "$8.84", "+1.6% 超预期"],
+      ["核心经营利润率", "40.1%", "—", "+210bps 同比"]
+    ]
+  },
+  "headline_en": {
+    "headers": ["Metric", "Actual", "Consensus", "Variance"],
+    "rows": [
+      ["Revenue (Q4)", "$13.34B", "$13.85B", "-3.7% miss"],
+      ["Core EPS (Q4)", "$2.03", "$1.99", "+2.0% beat"],
+      ["Full Year Revenue", "$54.5B", "$54.5B", "In line"],
+      ["Full Year Core EPS", "$8.98", "$8.84", "+1.6% beat"],
+      ["Core Operating Margin", "40.1%", "—", "+210bps YoY"]
+    ]
+  },
+
+  "segment_analysis_cn": [
+    "增长组合表现强劲：Kisqali（乳腺癌）全年销售约48亿美元，同比+57%（cc），Q4季度销售13.21亿美元（+44% cc），在转移性乳腺癌和早期乳腺癌领域持续获取市场份额。管理层上调峰值销售预期从80亿+至100亿+美元。",
+    "Cosentyx（免疫学）Q4销售18.07亿美元（+11% cc），全年约67亿美元。新适应症（HS、IV给药）拉动需求增长，超市场预期16亿美元。Kesimpta（多发性硬化症）Q4销售12.28亿美元（+27% cc），全年约44亿美元。",
+    "Pluvicto（前列腺癌）Q4销售6.05亿美元（+70% cc），全年接近20亿美元，受益于紫杉醇前线适应症（pre-taxane mCRPC）获批。Scemblix（CML）Q4销售3.91亿美元（+87% cc），峰值销售预期从30亿+上调至40亿+美元。",
+    "专利悬崖影响显现：Entresto Q4销售12.53亿美元（-45% cc），受美国仿制药竞争冲击。全年仍为最大产品（约77亿美元），但Q4已跌至第三。Promacta（-63%）、Tasigna（-58%）同步受仿制药影响大幅下滑。"
+  ],
+  "segment_analysis_en": [
+    "Growth portfolio delivered strongly: Kisqali (breast cancer) FY2025 sales ~$4.8B, +57% cc, with Q4 at $1,321M (+44% cc), continuing share gains in both metastatic and early breast cancer. Management raised peak sales target from $8B+ to $10B+.",
+    "Cosentyx (immunology) Q4 sales $1,807M (+11% cc), FY ~$6.7B. New indications (HS, IV formulation) driving incremental demand, beating consensus $1.6B. Kesimpta (MS) Q4 sales $1,228M (+27% cc), FY ~$4.4B.",
+    "Pluvicto (prostate cancer) Q4 sales $605M (+70% cc), FY near $2B, benefiting from pre-taxane mCRPC approval in Q1 2025. Scemblix (CML) Q4 sales $391M (+87% cc); peak sales target raised from $3B+ to $4B+.",
+    "Patent cliff materializing: Entresto Q4 sales $1,253M (-45% cc) on US generic competition. Still the largest product at ~$7.7B full year, but fell to third in Q4. Promacta (-63%) and Tasigna (-58%) also declining sharply from generics."
+  ],
+
+  "margin_analysis_cn": [
+    "FY2025核心经营利润率达40.1%，同比提升210bps，提前2年实现管理层目标。核心经营利润219亿美元（+14% cc）。GAAP经营利润同比+25%（cc），反映运营效率持续提升。",
+    "全年自由现金流创历史新高176亿美元（+8%），体现强劲的现金转化能力。毛利率约76%保持稳定。我们预计2026年核心利润率将因Avidity收购摊薄1-2个百分点至38-39%，但2027年有望恢复至40%+水平。"
+  ],
+  "margin_analysis_en": [
+    "FY2025 core operating margin reached 40.1%, up 210bps YoY, achieving the management target two years ahead of schedule. Core operating income was $21.9B (+14% cc). GAAP operating income grew +25% cc, reflecting continued operational efficiency gains.",
+    "Full-year free cash flow hit a record $17.6B (+8%), demonstrating strong cash conversion. Gross margin stable at ~76%. We expect 2026 core margin to dip to 38-39% due to 1-2pp dilution from Avidity acquisition, recovering to 40%+ by 2027."
+  ],
+
+  "guidance_cn": [
+    "2026年指引：净销售额低个位数增长（cc），核心经营利润低个位数下降。CFO描述2026为「两半年」——上半年销售低个位数下降、核心经营利润低双位数下降（因H1 2025仿制药进入前的高基数）；下半年销售中个位数增长、核心经营利润中高个位数增长。",
+    "专利悬崖规模约40亿美元（Entresto、Promacta、Tasigna），为诺华历史上最大规模专利到期。管理层强调增长组合（Kisqali、Pluvicto、Scemblix等集体增长35%）将逐步填补缺口。",
+    "中期目标（2025-2030年）：销售复合增速+5-6%（cc）。8个去风险化的在售资产，峰值销售潜力30-100亿+美元。2026年预计15+个潜在注册级临床读数。"
+  ],
+  "guidance_en": [
+    "2026 guidance: net sales low single-digit growth (cc); core operating income low single-digit decline. CFO described 2026 as 'a year of two halves' — H1 sales decline low single-digit and core OI decline low double-digit (tough comp from pre-generic H1 2025); H2 sales grow mid single-digit and core OI grow mid-to-high single-digit.",
+    "Patent cliff impact ~$4B (Entresto, Promacta, Tasigna), the largest patent expiry in Novartis' history. Management emphasized growth portfolio (Kisqali, Pluvicto, Scemblix, etc., collectively +35%) will progressively fill the gap.",
+    "Mid-term target (2025-2030): sales CAGR +5-6% (cc). Eight de-risked in-market assets with $3-10B+ peak sales potential. 15+ potentially submission-enabling clinical readouts expected in 2026."
+  ],
+
+  "commentary_cn": [
+    "增长组合集体增速35%，成为穿越专利悬崖的核心引擎。Kisqali峰值销售从80亿+上调至100亿+美元，Scemblix从30亿+上调至40亿+美元，体现管理层对增长持续性的信心。",
+    "AI/数字化战略：诺华持续投资AI药物发现平台，2025年研发投入超100亿美元。Pluvicto放射性配体疗法（RLT）技术平台持续扩展适应症。",
+    "资本配置：完成150亿瑞郎股票回购计划，启动新一轮最高100亿瑞郎回购计划（至2027年）。股息CHF 3.70/股（+5.7%），连续第29年增长。美元ADR股息$4.773/股。",
+    "Avidity收购预计2026年上半年完成，将增强公司在抗体-寡核苷酸偶联物（AOC）领域的管线布局，但短期摊薄核心利润率1-2个百分点。"
+  ],
+  "commentary_en": [
+    "Growth portfolio collectively grew 35%, serving as the core engine to navigate the patent cliff. Kisqali peak sales raised from $8B+ to $10B+, Scemblix from $3B+ to $4B+, reflecting management confidence in growth sustainability.",
+    "AI/digital strategy: Novartis continues investing in AI drug discovery platforms, with 2025 R&D spend exceeding $10B. Pluvicto radioligand therapy (RLT) platform expanding into additional indications.",
+    "Capital allocation: Completed CHF 15B buyback program; new up to CHF 10B program through 2027. Dividend CHF 3.70/share (+5.7%), 29th consecutive increase. USD ADR dividend $4.773/share.",
+    "Avidity acquisition expected to close H1 2026, strengthening the antibody-oligonucleotide conjugate (AOC) pipeline, but diluting core margin by 1-2pp near-term."
+  ],
+
+  "valuation_cn": [
+    "当前股价约164美元，对应2026E P/E约20.2x，2027E P/E约18.8x，处于历史估值下限区间。股价距52周高点170.46美元仅差3.8%，过去12个月上涨52.8%，显著跑赢标普500（+18%）。",
+    "我们维持增持评级，12个月目标价175美元。基于2026E EPS 8.11美元，给予约21.6x P/E目标估值。考虑到：(1) 增长组合的放量确定性高，8个资产峰值销售潜力30-100亿+美元；(2) 核心利润率提前达标40%，运营杠杆充足；(3) 2.9%股息率+持续回购提供下行保护。主要风险为Entresto仿制药侵蚀速度和Avidity收购整合风险。"
+  ],
+  "valuation_en": [
+    "Current price ~$164 implies 2026E P/E ~20.2x and 2027E P/E ~18.8x, near the lower end of historical valuation range. Stock is within 3.8% of its 52-week high of $170.46, up 52.8% over 12 months, significantly outperforming the S&P 500 (+18%).",
+    "We maintain Buy with 12-month TP of $175. Based on 2026E EPS of $8.11 at ~21.6x target P/E, supported by: (1) high visibility on growth portfolio ramp, with 8 assets offering $3-10B+ peak sales; (2) core margin achieving 40% target two years early, with strong operating leverage; (3) 2.9% dividend yield + ongoing buybacks providing downside protection. Key risks include Entresto generic erosion pace and Avidity integration."
+  ],
+
+  "highlights_cn": [
+    "FY2025核心EPS超预期1.6%至$8.98（+17% cc），核心经营利润率提前2年达标40.1%，自由现金流创历史新高176亿美元",
+    "增长组合集体增长35%：Kisqali峰值上调至100亿+美元，Pluvicto接近20亿美元，Scemblix峰值上调至40亿+美元",
+    "2026年面临约40亿美元专利悬崖（Entresto、Promacta、Tasigna），但下半年拐点明确，中期5-6% CAGR目标可实现"
+  ],
+  "highlights_en": [
+    "FY2025 core EPS beat consensus +1.6% at $8.98 (+17% cc); core margin reached 40.1% two years ahead of target; record FCF of $17.6B",
+    "Growth portfolio collectively +35%: Kisqali peak raised to $10B+, Pluvicto near $2B, Scemblix peak raised to $4B+",
+    "~$4B patent cliff in 2026 (Entresto, Promacta, Tasigna), but H2 inflection clear; mid-term 5-6% CAGR target achievable"
+  ],
+
+  "shareholders": {
+    "management": "0.5",
+    "free_float": "99.5"
+  },
+
+  "benchmark_value": "5,770",
+  "benchmark2_name": "NASDAQ",
+  "benchmark2_value": "17,950"
+}

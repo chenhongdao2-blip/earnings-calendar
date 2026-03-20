@@ -1,0 +1,60 @@
+{
+  "company_name_cn": "中国生物制药",
+  "company_name_en": "Sino Biopharmaceutical",
+  "ticker": "1177",
+  "market": "hk",
+  "industry": "Healthcare / Pharmaceuticals",
+  "headline": {
+    "revenue": "RMB28.87B (+10.2% YoY)",
+    "net_profit": "RMB3.50B attributable (+50.1% YoY)",
+    "adjusted_profit": "RMB3.46B adjusted non-HKFRS (+33.5% YoY)",
+    "eps": "RMB 0.1913 (+51.9% YoY)",
+    "verdict": "Beat"
+  },
+  "forecast": {
+    "headers": ["", "FY2024", "FY2025E", "FY2026E", "FY2027E"],
+    "rows": [
+      ["Revenue (RMB mn)", "28,870", "31,757", "34,933", "38,426"],
+      ["Net Profit (RMB mn)", "3,500", "4,200", "5,040", "6,048"],
+      ["EPS (HKD)", "0.150", "0.181", "0.272", "0.303"],
+      ["P/E (x)", "38.9", "32.2", "21.4", "19.2"],
+      ["Gross Margin (%)", "81.5", "82.0", "82.5", "83.0"]
+    ]
+  },
+  "sections": [
+    {
+      "title_cn": "1. 业绩概览",
+      "title_en": "1. Results Overview",
+      "content_cn": "中国生物制药2024年全年营业收入人民币288.7亿元，同比增长10.2%；归母净利润人民币35.0亿元，同比大幅增长50.1%；经调整非香港财务报告准则净利润人民币34.6亿元，同比增长33.5%。基本每股盈利19.13分人民币，同比增长51.9%。毛利率81.5%，同比提升0.5个百分点。",
+      "content_en": "Sino Biopharmaceutical reported FY2024 revenue of RMB28.87 billion, up 10.2% YoY. Profit attributable to owners reached RMB3.50 billion, surging 50.1% YoY. Adjusted non-HKFRS profit was RMB3.46 billion, up 33.5% YoY. Basic EPS was RMB0.1913, up 51.9% YoY. Gross margin improved 50bps to 81.5%."
+    },
+    {
+      "title_cn": "2. 创新药驱动增长",
+      "title_en": "2. Innovation-Driven Growth",
+      "content_cn": "创新产品收入人民币120.6亿元，同比增长21.9%，占总收入比重提升至41.8%。肿瘤药物收入人民币107.3亿元，占比37.2%，为最大业务板块。外科/镇痛药物收入人民币44.6亿元（15.4%），肝病药物收入人民币34.4亿元（11.9%）。公司目标2027年创新产品收入占比超过55%。",
+      "content_en": "Innovative product revenue reached RMB12.06 billion, up 21.9% YoY, now representing 41.8% of total revenue. Oncology medicines generated RMB10.73 billion (37.2% of revenue), the largest segment. Surgery/analgesia contributed RMB4.46 billion (15.4%) and liver disease RMB3.44 billion (11.9%). The company targets innovative product revenue exceeding 55% of total by 2027."
+    },
+    {
+      "title_cn": "3. 盈利能力改善",
+      "title_en": "3. Profitability Improvement",
+      "content_cn": "毛利率同比提升0.5个百分点至81.5%，主要受益于创新产品占比提升。研发费用率17.6%，维持较高研发投入。销售及管理费用率42.1%，费用控制良好。全年派息每股7港仙（中期3港仙+末期4港仙），同比增长40%，体现管理层对盈利前景的信心。",
+      "content_en": "Gross margin improved 50bps YoY to 81.5%, driven by a higher mix of innovative products. R&D expense ratio was 17.6%, maintaining strong investment. Selling/admin expense ratio was 42.1%, showing good cost discipline. Total dividend was HK7 cents per share (interim HK3 cents + final HK4 cents), up 40% YoY, reflecting management confidence in the earnings outlook."
+    },
+    {
+      "title_cn": "4. 投资评级与目标价",
+      "title_en": "4. Investment Rating & Target Price",
+      "content_cn": "维持「增持」评级，目标价9.8港元。公司创新转型持续推进，创新产品收入占比稳步提升，盈利能力改善趋势明确。2027年创新产品收入占比超55%的目标为中长期增长提供清晰路径。当前估值具备吸引力。",
+      "content_en": "Maintain Buy rating with target price of HKD 9.8. The company's innovation transformation continues to progress, with innovative product revenue share steadily rising and a clear profitability improvement trend. The 2027 target of >55% innovative product revenue provides a clear medium-term growth path. Current valuation remains attractive."
+    }
+  ],
+  "key_points_cn": [
+    "FY2024营收人民币288.7亿元（+10.2%），归母净利润人民币35.0亿元（+50.1%），超预期",
+    "创新产品收入人民币120.6亿元（+21.9%），占比提升至41.8%",
+    "全年派息每股7港仙（+40%），毛利率改善至81.5%"
+  ],
+  "key_points_en": [
+    "FY2024 revenue RMB28.87B (+10.2%), attributable profit RMB3.50B (+50.1%), beat expectations",
+    "Innovative product revenue RMB12.06B (+21.9%), share rose to 41.8%",
+    "Total DPS HK7 cents (+40%), gross margin improved to 81.5%"
+  ]
+}

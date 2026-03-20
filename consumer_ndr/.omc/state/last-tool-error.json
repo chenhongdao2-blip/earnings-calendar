@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/Users/gcc/.claude/projects/-Users-gcc-earnings-output/48e3563d-b268-4fef-bb5e-62d7a7906c12/tool-results/toolu_bdrk_01DRpeghEVgjrtJQvGkAYo9q.json\"}",
+  "error": "File content (32243 tokens) exceeds maximum allowed tokens (25000). Use offset and limit parameters to read specific portions of the file, or search for specific content instead of reading the whole file.",
+  "timestamp": "2026-03-20T08:17:09.599Z",
+  "retry_count": 1
+}

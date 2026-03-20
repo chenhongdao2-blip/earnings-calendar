@@ -1,0 +1,624 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1773991697841,
+  "projectRoot": "/Users/gcc/earnings-output",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "automotive_earnings": {
+      "path": "automotive_earnings",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1773991697755,
+      "keyFiles": [
+        "automotive_earnings.py",
+        "automotive_earnings_2026_03.html",
+        "automotive_earnings_2026_03.png",
+        "automotive_earnings_data.json",
+        "index.html"
+      ]
+    },
+    "automotive_ndr": {
+      "path": "automotive_ndr",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1773991697761,
+      "keyFiles": [
+        "automotive_ndr.py",
+        "automotive_ndr_2026_03.html",
+        "automotive_ndr_2026_03.png",
+        "automotive_ndr_data.json",
+        "index.html"
+      ]
+    },
+    "charts": {
+      "path": "charts",
+      "purpose": null,
+      "fileCount": 61,
+      "lastAccessed": 1773991697794,
+      "keyFiles": [
+        "0013_relative_performance_cn.png",
+        "0013_relative_performance_en.png",
+        "0013_stock_price.png",
+        "0300hk_relative_performance_cn.png",
+        "0300hk_relative_performance_en.png"
+      ]
+    },
+    "consumer_earnings": {
+      "path": "consumer_earnings",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1773991697799,
+      "keyFiles": [
+        "consumer_earnings.py",
+        "consumer_earnings_2026_03.html",
+        "consumer_earnings_2026_03.png",
+        "consumer_earnings_data.json",
+        "index.html"
+      ]
+    },
+    "data_0013": {
+      "path": "data_0013",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1773991697799,
+      "keyFiles": [
+        "analysis.json",
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json"
+      ]
+    },
+    "data_0300HK": {
+      "path": "data_0300HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697800,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_0968HK": {
+      "path": "data_0968HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697801,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_1088HK": {
+      "path": "data_1088HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697802,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_1177": {
+      "path": "data_1177",
+      "purpose": null,
+      "fileCount": 4,
+      "lastAccessed": 1773991697803,
+      "keyFiles": [
+        "analysis.json",
+        "cover_data.json",
+        "metadata.json",
+        "quote.json"
+      ]
+    },
+    "data_1209HK": {
+      "path": "data_1209HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697803,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_1801": {
+      "path": "data_1801",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1773991697803,
+      "keyFiles": [
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json",
+        "quote.json",
+        "shareholders.json"
+      ]
+    },
+    "data_1801HK": {
+      "path": "data_1801HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697804,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_1919HK": {
+      "path": "data_1919HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697805,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_2005": {
+      "path": "data_2005",
+      "purpose": null,
+      "fileCount": 10,
+      "lastAccessed": 1773991697805,
+      "keyFiles": [
+        "analysis.json",
+        "benchmark_kline.json",
+        "cover_data.json",
+        "earnings_2005_2026-03-11_CN.docx",
+        "earnings_2005_2026-03-11_EN.docx"
+      ]
+    },
+    "data_2256": {
+      "path": "data_2256",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1773991697806,
+      "keyFiles": [
+        "analysis.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "metadata.json",
+        "quote.json"
+      ]
+    },
+    "data_3692": {
+      "path": "data_3692",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1773991697808,
+      "keyFiles": [
+        "analysis.json",
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json"
+      ]
+    },
+    "data_3968HK": {
+      "path": "data_3968HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697808,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_3998HK": {
+      "path": "data_3998HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697810,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_6690HK": {
+      "path": "data_6690HK",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697811,
+      "keyFiles": [
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json",
+        "metadata.json"
+      ]
+    },
+    "data_HCM": {
+      "path": "data_HCM",
+      "purpose": null,
+      "fileCount": 9,
+      "lastAccessed": 1773991697819,
+      "keyFiles": [
+        "analysis.json",
+        "benchmark_kline.json",
+        "cover_data.json",
+        "flash_analysis.json",
+        "fundamentals.json"
+      ]
+    },
+    "data_ISRG": {
+      "path": "data_ISRG",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697820,
+      "keyFiles": [
+        "analysis.json",
+        "benchmark_kline.json",
+        "cover_data.json",
+        "fundamentals.json",
+        "kline.json"
+      ]
+    },
+    "data_LLY": {
+      "path": "data_LLY",
+      "purpose": null,
+      "fileCount": 8,
+      "lastAccessed": 1773991697821,
+      "keyFiles": [
+        "analysis.json",
+        "analysis_cn.md",
+        "analysis_en.md",
+        "cover_data.json",
+        "fundamentals.json"
+      ]
+    },
+    "data_NVS": {
+      "path": "data_NVS",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1773991697824,
+      "keyFiles": [
+        "analysis.json",
+        "cover_data.json",
+        "flash_analysis.json",
+        "fundamentals.json",
+        "kline.json"
+      ]
+    },
+    "data_VEEV": {
+      "path": "data_VEEV",
+      "purpose": null,
+      "fileCount": 10,
+      "lastAccessed": 1773991697824,
+      "keyFiles": [
+        "analysis.json",
+        "benchmark_kline.json",
+        "cover_data.json",
+        "dcf_data.json",
+        "flash_analysis.json"
+      ]
+    },
+    "data_VEEV1": {
+      "path": "data_VEEV1",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1773991697825,
+      "keyFiles": [
+        "VEEV US Mar2026.xlsx",
+        "dcf_data.json",
+        "metadata.json"
+      ]
+    },
+    "healthcare_ndr": {
+      "path": "healthcare_ndr",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1773991697825,
+      "keyFiles": [
+        "healthcare_ndr_calendar.py",
+        "healthcare_ndr_calendar_2026_03.html",
+        "healthcare_ndr_calendar_2026_03.png",
+        "healthcare_ndr_data.json",
+        "index.html"
+      ]
+    },
+    "ndr": {
+      "path": "ndr",
+      "purpose": null,
+      "fileCount": 6,
+      "lastAccessed": 1773991697825,
+      "keyFiles": [
+        "README.md",
+        "index.html",
+        "ndr_calendar.py",
+        "ndr_calendar_2026_03.html",
+        "ndr_calendar_2026_03.png"
+      ]
+    },
+    "output_VEEV": {
+      "path": "output_VEEV",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1773991697825,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-12_CN.docx",
+        "earnings_VEEV_2026-03-12_EN.docx"
+      ]
+    },
+    "output_VEEV_fix": {
+      "path": "output_VEEV_fix",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697825,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx"
+      ]
+    },
+    "output_VEEV_fix10": {
+      "path": "output_VEEV_fix10",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1773991697826,
+      "keyFiles": [
+        "FIX_REPORT.md",
+        "earnings_VEEV_2026-03-14_CN.docx"
+      ]
+    },
+    "output_VEEV_fix2": {
+      "path": "output_VEEV_fix2",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697826,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx"
+      ]
+    },
+    "output_VEEV_fix3": {
+      "path": "output_VEEV_fix3",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697826,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx"
+      ]
+    },
+    "output_VEEV_fix4": {
+      "path": "output_VEEV_fix4",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697826,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx"
+      ]
+    },
+    "output_VEEV_fix5": {
+      "path": "output_VEEV_fix5",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697836,
+      "keyFiles": [
+        "earnings_VEEV_fix5_CN.docx"
+      ]
+    },
+    "output_VEEV_fix6": {
+      "path": "output_VEEV_fix6",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697836,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx"
+      ]
+    },
+    "output_VEEV_fix7": {
+      "path": "output_VEEV_fix7",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1773991697836,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx"
+      ]
+    },
+    "output_VEEV_fix8": {
+      "path": "output_VEEV_fix8",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1773991697836,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-13_CN.docx",
+        "earnings_VEEV_resaved.docx"
+      ]
+    },
+    "output_VEEV_fix9": {
+      "path": "output_VEEV_fix9",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1773991697836,
+      "keyFiles": [
+        "earnings_VEEV_fix8_patched.docx",
+        "earnings_VEEV_fix9_CN.docx"
+      ]
+    },
+    "output_VEEV_fmt_test": {
+      "path": "output_VEEV_fmt_test",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1773991697836,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-14_CN.docx",
+        "earnings_VEEV_2026-03-14_EN.docx"
+      ]
+    },
+    "output_VEEV_fmt_test2": {
+      "path": "output_VEEV_fmt_test2",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1773991697837,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-16_CN.docx",
+        "earnings_VEEV_2026-03-16_EN.docx"
+      ]
+    },
+    "output_VEEV_noDCF": {
+      "path": "output_VEEV_noDCF",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1773991697837,
+      "keyFiles": [
+        "earnings_VEEV_2026-03-12_EN.docx",
+        "earnings_VEEV_2026-03-13_CN.docx",
+        "earnings_VEEV_nodcf_CN.docx"
+      ]
+    },
+    "templates": {
+      "path": "templates",
+      "purpose": null,
+      "fileCount": 18,
+      "lastAccessed": 1773991697837,
+      "keyFiles": [
+        "20250613 招证国际 全球大型药企资产收购梳理以及后续商业价值评析.pdf",
+        "20260116-Eli Lilly (LLY US) - Updates on JPM conference and business progress.pdf",
+        "20260116-礼来制药+(LLY+US)+-+JPM26大会更新及业务进展梳理.pdf",
+        "CN Initiation.docx",
+        "EN Initiation.docx"
+      ]
+    },
+    "香港股票信息表信息": {
+      "path": "香港股票信息表信息",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1773991697837,
+      "keyFiles": [
+        "香港股票信息表信息.xlsx"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "consumer_ndr/consumer_ndr_calendar.py",
+      "accessCount": 16,
+      "lastAccessed": 1773992694046,
+      "type": "file"
+    },
+    {
+      "path": "consumer_ndr/consumer_ndr_data.json",
+      "accessCount": 4,
+      "lastAccessed": 1773992734789,
+      "type": "file"
+    },
+    {
+      "path": "consumer_earnings/consumer_earnings_data.json",
+      "accessCount": 3,
+      "lastAccessed": 1773992045290,
+      "type": "file"
+    },
+    {
+      "path": "ndr/ndr_calendar_data.json",
+      "accessCount": 1,
+      "lastAccessed": 1773991734471,
+      "type": "file"
+    },
+    {
+      "path": "ndr/ndr_calendar.py",
+      "accessCount": 1,
+      "lastAccessed": 1773991749869,
+      "type": "file"
+    },
+    {
+      "path": "automotive_ndr/automotive_ndr_data.json",
+      "accessCount": 1,
+      "lastAccessed": 1773991773587,
+      "type": "file"
+    },
+    {
+      "path": "healthcare_ndr/healthcare_ndr_data.json",
+      "accessCount": 1,
+      "lastAccessed": 1773991773638,
+      "type": "file"
+    },
+    {
+      "path": "healthcare_ndr/healthcare_ndr_calendar.py",
+      "accessCount": 1,
+      "lastAccessed": 1773991815729,
+      "type": "file"
+    },
+    {
+      "path": "ndr/README.md",
+      "accessCount": 1,
+      "lastAccessed": 1773993084524,
+      "type": "file"
+    },
+    {
+      "path": "VEEV_fmt_fix_record.md",
+      "accessCount": 1,
+      "lastAccessed": 1773993096696,
+      "type": "file"
+    },
+    {
+      "path": "pharma_watchlist.md",
+      "accessCount": 1,
+      "lastAccessed": 1773993096748,
+      "type": "file"
+    },
+    {
+      "path": "data_6690HK/metadata.json",
+      "accessCount": 1,
+      "lastAccessed": 1773993741895,
+      "type": "file"
+    },
+    {
+      "path": "data_VEEV/metadata.json",
+      "accessCount": 1,
+      "lastAccessed": 1773993741947,
+      "type": "file"
+    },
+    {
+      "path": "data_HCM/metadata.json",
+      "accessCount": 1,
+      "lastAccessed": 1773993742003,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

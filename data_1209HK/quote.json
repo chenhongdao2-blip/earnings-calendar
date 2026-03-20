@@ -1,0 +1,13 @@
+{
+  "price": 45.32,
+  "currency": "HKD",
+  "market_cap": 103442907136,
+  "volume": 3917579,
+  "high_52w": 50.35,
+  "low_52w": 31.0,
+  "pe_ratio": 24.365591,
+  "pb_ratio": 5.849678,
+  "dividend_yield": 2.73,
+  "name": "CHINA RES MIXC",
+  "source": "yfinance"
+}

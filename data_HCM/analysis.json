@@ -1,0 +1,148 @@
+{
+  "company_name_cn": "和黄医药",
+  "company_name_en": "HUTCHMED (China) Limited",
+  "ticker": "HCM",
+  "market": "us",
+  "rating": "Buy",
+  "target_price": "USD 40.4",
+  "industry": "Biotech / Oncology",
+  "source": "claude-code-fallback",
+
+  "cms_vs_market_cn": "我们认为市场严重低估了和黄医药的全球化商业转型价值。当前股价13.85美元仅隐含呋喹替尼单一品种的存量价值，而未充分反映：(1) 沃利替尼三项全球III期数据将于12个月内密集读出的催化剂价值；(2) 索乐匹尼布双适应症NDA推进带来的第二商业化平台潜力；(3) 13.7亿美元现金储备消除稀释风险后的管线期权价值。市场共识停留在\"中国biotech海外商业化能力存疑\"的旧叙事中，而FRUZAQLA在30+国家的3.662亿美元海外收入已用数据证伪了这一假设。",
+  "cms_vs_market_en": "We believe the market materially undervalues HCM's global commercial transformation. The current price of USD 13.85 implies only the legacy value of fruquintinib, without adequately pricing: (1) savolitinib's three global Phase III readouts due within 12 months; (2) sovleplenib's dual-indication NDA filing potential as a second commercial platform; and (3) the pipeline optionality afforded by USD 1.37bn cash reserves eliminating dilution risk. Consensus remains anchored in the outdated narrative of 'China biotech lacks ex-China commercial capability,' while FRUZAQLA's USD 366.2m overseas revenue across 30+ countries has empirically falsified this assumption.",
+
+  "forecast": {
+    "revenue":        {"FY23": "455", "FY24": "512", "FY25A": "286", "FY26E": "390", "FY27E": "520"},
+    "revenue_growth": {"FY23": "—", "FY24": "12.5", "FY25A": "-44.1", "FY26E": "36.4", "FY27E": "33.3"},
+    "net_income":     {"FY23": "-382", "FY24": "38", "FY25A": "457", "FY26E": "-180", "FY27E": "-95"},
+    "eps":            {"FY23": "-2.73", "FY24": "0.22", "FY25A": "2.66", "FY26E": "-2.37", "FY27E": "-1.29"},
+    "pe":             {"FY23": "n.a.", "FY24": "63.0", "FY25A": "5.2", "FY26E": "n.a.", "FY27E": "n.a."},
+    "roe":            {"FY23": "-25.3", "FY24": "2.2", "FY25A": "23.1", "FY26E": "-8.5", "FY27E": "-4.1"},
+    "div_yield":      {"FY23": "—", "FY24": "—", "FY25A": "—", "FY26E": "—", "FY27E": "—"}
+  },
+
+  "headline_cn": {
+    "headers": ["指标", "实际值", "备注", "评价"],
+    "rows": [
+      ["肿瘤/免疫业务收入", "2.86亿美元", "FY2026E指引3.3-4.5亿", "符合预期"],
+      ["净利润（含SHPL剥离）", "4.569亿美元", "同比+1,112%", "一次性收益"],
+      ["FRUZAQLA海外收入", "3.662亿美元", "同比+26%，30+国家", "超预期"],
+      ["ELUNATE中国收入", "1.001亿美元", "同比-13%，H2环比+33%", "企稳回升"],
+      ["现金及投资", "13.7亿美元", "同比+63%", "充裕"],
+      ["研发费用", "1.483亿美元", "同比-30%", "聚焦优化"]
+    ]
+  },
+  "headline_en": {
+    "headers": ["Metric", "Actual", "Context", "Assessment"],
+    "rows": [
+      ["Oncology/Immunology Revenue", "USD 286M", "FY2026E guidance: USD 330-450M", "In-line"],
+      ["Net Income (incl. SHPL gain)", "USD 456.9M", "+1,112% YoY", "One-off driven"],
+      ["FRUZAQLA ex-China Revenue", "USD 366.2M", "+26% YoY, 30+ countries", "Beat"],
+      ["ELUNATE China Revenue", "USD 100.1M", "-13% YoY, H2 +33% HoH", "Stabilizing"],
+      ["Cash & Investments", "USD 1.37B", "+63% YoY", "Ample"],
+      ["R&D Spend", "USD 148.3M", "-30% YoY", "Rationalized"]
+    ]
+  },
+
+  "segment_analysis_cn": [
+    "呋喹替尼（FRUZAQLA/ELUNATE）全球销售合计4.663亿美元（同比+15%）：海外FRUZAQLA贡献3.662亿美元（同比+26%），已在38个国家和地区获批，覆盖30+市场。中国ELUNATE全年收入1.001亿美元（同比-13%），但下半年环比增长33%显示价格压力消化后的量的回升。FRUSICA-2三期数据（二线肾癌mPFS 22.2 vs 6.9个月，HR 0.373）为适应症扩展提供强劲支撑。",
+    "沃利替尼（savolitinib/ORPATHYS）贡献里程碑收入1,100万美元（中国第三个肺癌适应症获批触发阿斯利康里程碑付款）。Swissmedic临时授权代表首个海外监管认可。SAFFRON和SANOVO两项全球III期已完成入组，12个月内将有数据读出。",
+    "索乐匹尼布（HMPL-523）处于商业化前夜：ITP适应症NDA已获NMPA受理（2026年2月，优先审评+突破性治疗资格），wAIHA三期达主要终点（2026年1月）。双适应症上市后预计覆盖中国ITP约4.1万新发/43万存量患者及wAIHA约2.6万新发患者。"
+  ],
+  "segment_analysis_en": [
+    "Fruquintinib (FRUZAQLA/ELUNATE) achieved combined global sales of USD 466.3M (+15% YoY). Ex-China FRUZAQLA contributed USD 366.2M (+26% YoY), now approved in 38 countries covering 30+ markets. China ELUNATE revenue was USD 100.1M (-13% YoY), but the H2 sequential rebound of +33% signals volume recovery post pricing pressure digestion. FRUSICA-2 Phase III data (2L RCC mPFS 22.2 vs 6.9m, HR 0.373) provides strong support for label expansion.",
+    "Savolitinib (ORPATHYS) contributed USD 11M in milestone revenue from AstraZeneca upon China sNDA approval for 3rd lung cancer indication. Swissmedic provisional authorization represents the first ex-China regulatory validation. SAFFRON and SANOVO global Phase III trials have completed enrollment with readouts expected within 12 months.",
+    "Sovleplenib (HMPL-523) approaches commercialization: ITP NDA accepted by NMPA (February 2026, priority review + breakthrough therapy designation), wAIHA Phase III met primary endpoint (January 2026). Dual-indication launch could address China's ITP patient pool (~41K new/430K existing annually) and wAIHA (~26K new annually)."
+  ],
+
+  "margin_analysis_cn": [
+    "FY2025净利润4.569亿美元表面同比增长1,112%，但核心驱动力是SHPL 45%股权出售的税后收益4.158亿美元（代价6.085亿美元）。剔除一次性收益后，经营层面已实现连续第三年盈利，反映商业化平台的成熟度。",
+    "研发费用同比削减30%至1.483亿美元，但FY2026E研发指引2.0-3.0亿美元暗示ATTC平台（HMPL-A251、HMPL-A580）推进将带来费用重新上升。我们认为这是战略性投入而非短期利润率的结构性压力。",
+    "经营现金流为负6,470万美元（FY2024为正），主要受ATTC研发投入加速和BD活动费用推动。但13.7亿美元现金储备提供充足缓冲。"
+  ],
+  "margin_analysis_en": [
+    "FY2025 net income of USD 456.9M (+1,112% YoY) was predominantly driven by the USD 415.8M post-tax gain from the SHPL 45% stake divestiture at USD 608.5M. Excluding this one-off, the company achieved its third consecutive year of core operating profitability, evidencing commercial platform maturity.",
+    "R&D spend declined 30% YoY to USD 148.3M, but FY2026E R&D guidance of USD 200-300M signals a step-up as ATTC platform programs (HMPL-A251, HMPL-A580) advance into clinical stages. We view this as strategic investment rather than structural margin pressure.",
+    "Operating cash flow turned negative at -USD 64.7M (vs positive in FY2024), driven by accelerated ATTC R&D investment and BD activity costs. However, the USD 1.37B cash reserve provides ample runway through multiple late-stage readouts."
+  ],
+
+  "guidance_cn": [
+    "FY2026肿瘤/免疫业务收入指引3.3-4.5亿美元（同比+16-58%），较FY2025实际值2.86亿美元隐含显著增长。中位数3.9亿美元我们认为在FRUZAQLA持续全球放量和ELUNATE企稳的双重驱动下具备可达性。",
+    "研发费用指引2.0-3.0亿美元，较FY2025的1.483亿美元大幅提升，主要用于ATTC ADC平台三个候选药物的临床推进（HMPL-A251已启动FIH、HMPL-A580已启动I/IIa期、HMPL-A830计划H2 2026启动I期）。",
+    "管理层明确2026年BD优先级：寻求跨国药企合作推进ATTC平台候选药物的全球开发，索乐匹尼布海外权益也在积极寻找合作伙伴。"
+  ],
+  "guidance_en": [
+    "FY2026 oncology/immunology revenue guidance of USD 330-450M (+16-58% YoY vs FY2025 actual USD 286M) implies significant growth. We view the midpoint of USD 390M as achievable given continued FRUZAQLA global rollout momentum and ELUNATE stabilization.",
+    "R&D spending guided at USD 200-300M, a material step-up from FY2025's USD 148.3M, primarily to advance three ATTC ADC platform candidates into clinical stages (HMPL-A251 FIH initiated; HMPL-A580 Phase I/IIa initiated; HMPL-A830 Phase I planned H2 2026).",
+    "Management prioritized BD partnerships for 2026: seeking multinational pharma collaborations to advance ATTC platform candidates globally, and actively partnering sovleplenib ex-China rights."
+  ],
+
+  "commentary_cn": [
+    "CEO表示呋喹替尼的全球商业化轨迹证明了和黄医药的跨境能力，公司已从\"中国为主的肿瘤公司\"成功转型为\"全球商业化阶段生物科技企业\"。",
+    "管理层强调索乐匹尼布双适应症（ITP + wAIHA）有望在12-18个月内上市，开辟独立于肿瘤的血液/免疫收入来源。中国市场ITP + wAIHA合计潜在市场规模5-7亿美元。",
+    "ATTC ADC平台被定位为公司的下一代增长引擎，管理层表示当前ADC赛道BD估值溢价为平台候选药物创造了有利的合作窗口。",
+    "法米替尼（fanregratinib）获NMPA优先审评资格（IHCC/FGFR2融合），意味着和黄医药视野内已有第四个商业化资产。"
+  ],
+  "commentary_en": [
+    "CEO stated that FRUZAQLA's global commercial trajectory validates HCM's cross-border capabilities, with the company having successfully transformed from a 'China-centric oncology company' to a 'global commercial-stage biotech.'",
+    "Management emphasized that sovleplenib's dual-indication (ITP + wAIHA) commercialization within 12-18 months would open a hematology/immunology revenue stream orthogonal to oncology. Combined addressable market in China estimated at USD 500-700M.",
+    "The ATTC ADC platform was positioned as the company's next-generation growth engine. Management noted that current ADC sector BD valuation premiums create a favorable partnering window for platform candidates.",
+    "Fanregratinib received NMPA priority review designation for IHCC (FGFR2 fusion), representing a fourth commercial-stage asset in the pipeline."
+  ],
+
+  "valuation_cn": [
+    "当前股价13.85美元对应市值约25亿美元，扣除净现金13.7亿美元后企业价值仅11.3亿美元。我们认为这意味着市场仅为呋喹替尼一个品种的现有收入流定价，完全忽视了沃利替尼、索乐匹尼布和ATTC平台的管线期权价值。",
+    "采用rNPV框架：呋喹替尼全球峰值销售15-20亿美元（30% POS for RCC扩展）+ 沃利替尼峰值5-8亿美元（50% POS，已有III期阳性数据）+ 索乐匹尼布中国峰值3-5亿美元（70% POS，NDA已受理）→ 合理估值区间28-42美元。",
+    "维持买入评级，12个月目标价40.4美元。催化剂时间线：SAFFRON/SANOVO读出（H2 2026）、索乐匹尼布ITP获批（H2 2026）、ATTC平台BD交易（2026年内）。"
+  ],
+  "valuation_en": [
+    "Current price of USD 13.85 implies a market cap of ~USD 2.5B. Stripping out net cash of USD 1.37B leaves an enterprise value of just USD 1.13B — implying the market prices only fruquintinib's existing revenue stream while assigning near-zero value to savolitinib, sovleplenib, and the ATTC platform pipeline optionality.",
+    "Under an rNPV framework: fruquintinib global peak sales USD 1.5-2.0B (30% POS for RCC expansion) + savolitinib peak USD 0.5-0.8B (50% POS, positive Phase III data) + sovleplenib China peak USD 0.3-0.5B (70% POS, NDA accepted) → fair value range of USD 28-42.",
+    "Maintain Buy rating with 12-month target price of USD 40.4. Catalyst timeline: SAFFRON/SANOVO readouts (H2 2026), sovleplenib ITP approval (H2 2026), ATTC platform BD deal (2026)."
+  ],
+
+  "highlights_cn": [
+    "FRUZAQLA海外收入3.662亿美元（同比+26%），验证了和黄医药全球商业化平台的成熟度",
+    "FY2026肿瘤/免疫收入指引3.3-4.5亿美元（同比+16-58%），增长加速趋势确认",
+    "13.7亿美元现金消除稀释风险，为沃利替尼III期读出、索乐匹尼布NDA及ATTC平台推进提供充足资金支持"
+  ],
+  "highlights_en": [
+    "FRUZAQLA ex-China revenue of USD 366.2M (+26% YoY) validates HCM's global commercial platform maturity",
+    "FY2026 oncology/immunology revenue guidance of USD 330-450M (+16-58% YoY) confirms growth acceleration",
+    "USD 1.37B cash eliminates dilution risk, fully funding savolitinib Phase III readouts, sovleplenib NDA, and ATTC platform advancement"
+  ],
+
+  "cover_sections_cn": [
+    {
+      "heading": "呋喹替尼全球放量驱动收入增长",
+      "content": "FY2025肿瘤/免疫业务收入2.86亿美元，核心产品呋喹替尼全球合计销售4.663亿美元（同比+15%）。其中海外FRUZAQLA贡献3.662亿美元（同比+26%），已覆盖30+国家。中国ELUNATE下半年环比+33%显示定价压力消化后的复苏信号。管理层FY2026收入指引3.3-4.5亿美元暗示双位数增长持续。"
+    },
+    {
+      "heading": "多管线催化剂密集：沃利替尼+索乐匹尼布+ATTC",
+      "content": "沃利替尼SAFFRON和SANOVO两项全球III期将于12个月内读出，若阳性有望复制呋喹替尼的海外商业化路径。索乐匹尼布ITP适应症NDA获NMPA优先审评受理，wAIHA三期达主要终点，双适应症有望12-18个月内上市。ATTC ADC平台三个候选药物已进入临床阶段，在当前ADC赛道BD高估值背景下具备合作潜力。"
+    },
+    {
+      "heading": "净利润失真但现金实力为真，维持买入",
+      "content": "FY2025净利润4.569亿美元中4.158亿美元为SHPL股权出售的一次性税后收益，不具持续性。但现金及投资余额升至13.7亿美元（同比+63%），在不稀释的前提下可覆盖多个后期管线至关键数据节点。当前股价13.85美元对应企业价值仅11.3亿美元（扣除净现金后），我们认为严重低估多管线期权价值。维持买入评级及目标价40.4美元。"
+    }
+  ],
+  "cover_sections_en": [
+    {
+      "heading": "FRUZAQLA Global Rollout Drives Revenue Growth",
+      "content": "FY2025 oncology/immunology revenue reached USD 286M, with core product fruquintinib generating combined global sales of USD 466.3M (+15% YoY). Ex-China FRUZAQLA contributed USD 366.2M (+26% YoY) across 30+ countries. China ELUNATE's H2 sequential rebound of +33% signals recovery post pricing pressure. Management's FY2026 revenue guidance of USD 330-450M implies sustained double-digit growth."
+    },
+    {
+      "heading": "Multi-Pipeline Catalysts: Savolitinib + Sovleplenib + ATTC",
+      "content": "Savolitinib's SAFFRON and SANOVO global Phase III readouts due within 12 months could replicate FRUZAQLA's ex-China trajectory. Sovleplenib ITP NDA accepted by NMPA with priority review; wAIHA Phase III met primary endpoint — dual-indication launch expected within 12-18 months. Three ATTC ADC platform candidates entered clinical stages, offering partnership optionality in the current premium ADC BD valuation environment."
+    },
+    {
+      "heading": "Net Profit Distorted But Cash Position Real; Maintain Buy",
+      "content": "FY2025 net income of USD 456.9M included USD 415.8M one-off post-tax gain from SHPL divestiture — not recurring. However, cash and investments expanded to USD 1.37B (+63% YoY), providing fully-funded runway through multiple late-stage readouts without dilution. Current price of USD 13.85 implies EV of just USD 1.13B (ex-cash), which we believe materially undervalues multi-pipeline optionality. Maintain Buy with TP of USD 40.4."
+    }
+  ],
+
+  "shareholders": {
+    "management": "—",
+    "free_float": "—"
+  }
+}

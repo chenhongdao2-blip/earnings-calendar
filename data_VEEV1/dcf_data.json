@@ -1,0 +1,770 @@
+{
+  "source_file": "VEEV US Mar2026.xlsx",
+  "source_sheet": "OUTPUT",
+  "extracted_at": "2026-03-12T15:39:11.622093",
+  "ticker": "VEEV",
+  "forecast": {
+    "revenue": {
+      "FY23": "2,155",
+      "FY24": "2,364",
+      "FY25": "2,747",
+      "FY26": "3,195",
+      "FY27": "3,642",
+      "FY28": "4,131"
+    },
+    "revenue_growth": {
+      "FY24": "9.7",
+      "FY25": "16.2",
+      "FY26": "16.3",
+      "FY27": "14.0",
+      "FY28": "13.4"
+    },
+    "net_income": {
+      "FY23": "488",
+      "FY24": "526",
+      "FY25": "714",
+      "FY26": "909",
+      "FY27": "1,153",
+      "FY28": "1,393"
+    },
+    "eps": {
+      "FY23": "3.01",
+      "FY24": "3.24",
+      "FY25": "4.41",
+      "FY26": "5.61",
+      "FY27": "7.11",
+      "FY28": "8.59"
+    },
+    "pe": {
+      "FY23": "99.0",
+      "FY24": "92.0",
+      "FY25": "67.6",
+      "FY26": "53.1",
+      "FY27": "41.9",
+      "FY28": "34.7"
+    },
+    "roe": {
+      "FY23": "13.1",
+      "FY24": "11.3",
+      "FY25": "12.2",
+      "FY26": "12.6",
+      "FY27": "10.7"
+    },
+    "div_yield": {}
+  },
+  "key_metrics_raw": {
+    "revenue": {
+      "FY23A": 2155.06,
+      "FY24A": 2363.673,
+      "FY25A": 2746.6189999999997,
+      "FY26E": 3195.311,
+      "FY27E": 3642.2724564330024,
+      "FY28E": 4131.0326993107865
+    },
+    "revenue_growth": {
+      "FY24A": 9.7,
+      "FY25A": 16.2,
+      "FY26E": 16.3,
+      "FY27E": 14.0,
+      "FY28E": 13.4
+    },
+    "net_income": {
+      "FY23A": 487.7059999999999,
+      "FY24A": 525.7049999999998,
+      "FY25A": 714.1379999999995,
+      "FY26E": 908.9060000000003,
+      "FY27E": 1152.889113883391,
+      "FY28E": 1392.7439015997768
+    },
+    "eps": {
+      "FY23A": 3.01,
+      "FY24A": 3.24,
+      "FY25A": 4.41,
+      "FY26E": 5.61,
+      "FY27E": 7.11,
+      "FY28E": 8.59
+    },
+    "pe": {
+      "FY23A": 99.0,
+      "FY24A": 92.0,
+      "FY25A": 67.6,
+      "FY26E": 53.1,
+      "FY27E": 41.9,
+      "FY28E": 34.7
+    },
+    "roe": {
+      "FY23A": 13.1,
+      "FY24A": 11.3,
+      "FY25A": 12.2,
+      "FY26E": 12.6,
+      "FY27E": 10.7
+    }
+  },
+  "financials": {
+    "income_statement": {
+      "headers": [
+        "FY23A",
+        "FY24A",
+        "FY25A",
+        "FY26E",
+        "FY27E",
+        "FY28E"
+      ],
+      "rows": [
+        {
+          "label": "Net sales",
+          "label_cn": "收入",
+          "values": [
+            "2,155",
+            "2,364",
+            "2,747",
+            "3,195",
+            "3,642",
+            "4,131"
+          ]
+        },
+        {
+          "label": "Cost of Sales",
+          "label_cn": "成本",
+          "values": [
+            "609",
+            "677",
+            "700",
+            "782",
+            "783",
+            "852"
+          ]
+        },
+        {
+          "label": "Gross profit",
+          "label_cn": "毛利",
+          "values": [
+            "1,546",
+            "1,686",
+            "2,047",
+            "2,413",
+            "2,859",
+            "3,279"
+          ]
+        },
+        {
+          "label": "Research and development",
+          "label_cn": "研发费用",
+          "values": [
+            "520",
+            "629",
+            "693",
+            "767",
+            "867",
+            "943"
+          ]
+        },
+        {
+          "label": "Selling expenses",
+          "label_cn": "销售费用",
+          "values": [
+            "349",
+            "381",
+            "397",
+            "429",
+            "528",
+            "589"
+          ]
+        },
+        {
+          "label": "Administrative expenses",
+          "label_cn": "行政管理费用",
+          "values": [
+            "218",
+            "247",
+            "266",
+            "301",
+            "341",
+            "376"
+          ]
+        },
+        {
+          "label": "Operating income",
+          "label_cn": "经营利润",
+          "values": [
+            "459",
+            "429",
+            "691",
+            "916",
+            "1,123",
+            "1,372"
+          ]
+        },
+        {
+          "label": "Non operating income (expense)",
+          "label_cn": "非经营性收入（亏损）",
+          "values": [
+            "50",
+            "159",
+            "228",
+            "278",
+            "233",
+            "267"
+          ]
+        },
+        {
+          "label": "Profit before tax",
+          "label_cn": "税前盈利",
+          "values": [
+            "509",
+            "588",
+            "919",
+            "1,195",
+            "1,356",
+            "1,639"
+          ]
+        },
+        {
+          "label": "Provision for income taxes",
+          "label_cn": "税费",
+          "values": [
+            "21",
+            "62",
+            "205",
+            "286",
+            "203",
+            "246"
+          ]
+        },
+        {
+          "label": "Net income available to the company",
+          "label_cn": "归属股东净利润",
+          "values": [
+            "488",
+            "526",
+            "714",
+            "909",
+            "1,153",
+            "1,393"
+          ]
+        }
+      ]
+    },
+    "balance_sheet": {
+      "headers": [
+        "FY23A",
+        "FY24A",
+        "FY25A",
+        "FY26E",
+        "FY27E"
+      ],
+      "rows": [
+        {
+          "label": "Cash and cash equivalents",
+          "label_cn": "现金及现金等价物",
+          "values": [
+            "3,103",
+            "4,028",
+            "5,150",
+            "6,561",
+            "10,447"
+          ]
+        },
+        {
+          "label": "Accounts receivable",
+          "label_cn": "应付账款",
+          "values": [
+            "785",
+            "889",
+            "1,057",
+            "1,310",
+            "1,547"
+          ]
+        },
+        {
+          "label": "Prepayments & other receivables",
+          "label_cn": "预付款项及其他应收款",
+          "values": [
+            "81",
+            "87",
+            "101",
+            "126",
+            "164"
+          ]
+        },
+        {
+          "label": "Total current assets",
+          "label_cn": "流动资产总额",
+          "values": [
+            "3,969",
+            "5,003",
+            "6,309",
+            "7,998",
+            "12,157"
+          ]
+        },
+        {
+          "label": "Property, plant and equipment",
+          "label_cn": "固定资产",
+          "values": [
+            "50",
+            "59",
+            "56",
+            "70",
+            "-34"
+          ]
+        },
+        {
+          "label": "Goodwill",
+          "label_cn": "商誉",
+          "values": [
+            "440",
+            "440",
+            "440",
+            "440",
+            "440"
+          ]
+        },
+        {
+          "label": "Other non-current assets",
+          "label_cn": "其他非流动资产",
+          "values": [
+            "345",
+            "409",
+            "535",
+            "472",
+            "494"
+          ]
+        },
+        {
+          "label": "Total non-current assets",
+          "label_cn": "非流动资产总额",
+          "values": [
+            "835",
+            "908",
+            "1,031",
+            "982",
+            "900"
+          ]
+        },
+        {
+          "label": "Total assets",
+          "label_cn": "资产总额",
+          "values": [
+            "4,804",
+            "5,911",
+            "7,340",
+            "8,979",
+            "13,058"
+          ]
+        },
+        {
+          "label": "Trade payables",
+          "label_cn": "应付贸易账款",
+          "values": [
+            "42",
+            "32",
+            "30",
+            "38",
+            "46"
+          ]
+        },
+        {
+          "label": "Deferred Revenue",
+          "label_cn": "递延收入",
+          "values": [
+            "869",
+            "1,050",
+            "1,274",
+            "1,489",
+            "1,925"
+          ]
+        },
+        {
+          "label": "Other current liabilities",
+          "label_cn": "其他流动负债",
+          "values": [
+            "96",
+            "98",
+            "94",
+            "111",
+            "137"
+          ]
+        },
+        {
+          "label": "Total current liabilities",
+          "label_cn": "流动负债总额",
+          "values": [
+            "1,007",
+            "1,179",
+            "1,398",
+            "1,637",
+            "2,109"
+          ]
+        },
+        {
+          "label": "Total non-current liabilities",
+          "label_cn": "非流动负债总额",
+          "values": [
+            "81",
+            "87",
+            "109",
+            "128",
+            "128"
+          ]
+        },
+        {
+          "label": "Total liabilities",
+          "label_cn": "负债总额",
+          "values": [
+            "1,088",
+            "1,266",
+            "1,507",
+            "1,765",
+            "2,236"
+          ]
+        },
+        {
+          "label": "Additional paid-in capital",
+          "label_cn": "资本公积",
+          "values": [
+            "1,533",
+            "1,915",
+            "2,386",
+            "2,843",
+            "3,902"
+          ]
+        },
+        {
+          "label": "Retained earnings",
+          "label_cn": "储备",
+          "values": [
+            "2,215",
+            "2,740",
+            "3,455",
+            "4,364",
+            "6,909"
+          ]
+        },
+        {
+          "label": "Shareholders' equity",
+          "label_cn": "所有者权益",
+          "values": [
+            "3,716",
+            "4,645",
+            "5,832",
+            "7,215",
+            "10,819"
+          ]
+        }
+      ]
+    },
+    "cash_flow": {
+      "headers": [
+        "FY23A",
+        "FY24A",
+        "FY25A",
+        "FY26E",
+        "FY27E",
+        "FY28E"
+      ],
+      "rows": [
+        {
+          "label": "Profit/(Loss) after tax",
+          "label_cn": "",
+          "values": [
+            "488",
+            "526",
+            "714",
+            "909",
+            "1,153",
+            "1,393"
+          ]
+        },
+        {
+          "label": "Depreciation and amortization",
+          "label_cn": "",
+          "values": [
+            "29",
+            "33",
+            "39",
+            "38",
+            "20",
+            "-10"
+          ]
+        },
+        {
+          "label": "Stock-based compensation",
+          "label_cn": "",
+          "values": [
+            "352",
+            "394",
+            "437",
+            "473",
+            "502",
+            "557"
+          ]
+        },
+        {
+          "label": "Changes in working captial",
+          "label_cn": "",
+          "values": [
+            "7",
+            "61",
+            "9",
+            "-92",
+            "154",
+            "44"
+          ]
+        },
+        {
+          "label": "Other cash flow before WC movements",
+          "label_cn": "",
+          "values": [
+            "773",
+            "851",
+            "1,081",
+            "1,507",
+            "1,675",
+            "1,940"
+          ]
+        },
+        {
+          "label": "Net cash from operating activities",
+          "label_cn": "",
+          "values": [
+            "780",
+            "911",
+            "1,090",
+            "1,415",
+            "1,829",
+            "1,984"
+          ]
+        },
+        {
+          "label": "Purchases of properties and equipment",
+          "label_cn": "",
+          "values": [
+            "-14",
+            "-26",
+            "-21",
+            "-29",
+            "33",
+            "38"
+          ]
+        },
+        {
+          "label": "Other Investing Activity",
+          "label_cn": "",
+          "values": [
+            "-994",
+            "-26",
+            "-21",
+            "-29",
+            "33",
+            "38"
+          ]
+        },
+        {
+          "label": "Net cash used in investing activity",
+          "label_cn": "",
+          "values": [
+            "-1,008",
+            "-1,076",
+            "-700",
+            "-1,104",
+            "33",
+            "38"
+          ]
+        },
+        {
+          "label": "Exercise of Options",
+          "label_cn": "",
+          "values": [
+            "44",
+            "63",
+            "106",
+            "254",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "Other financing Activity",
+          "label_cn": "",
+          "values": [
+            "-63",
+            "-79",
+            "-79",
+            "-263",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "Net cash from (used in) financing activities",
+          "label_cn": "",
+          "values": [
+            "-19",
+            "-16",
+            "26",
+            "-9",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "Net change in cash and cash equivalent",
+          "label_cn": "",
+          "values": [
+            "-252",
+            "-183",
+            "414",
+            "302",
+            "1,862",
+            "2,021"
+          ]
+        },
+        {
+          "label": "Cash and cash equivalent at beginning",
+          "label_cn": "",
+          "values": [
+            "1,141",
+            "890",
+            "707",
+            "1,121",
+            "1,424",
+            "3,286"
+          ]
+        },
+        {
+          "label": "Effect of foreign exchange rate changes",
+          "label_cn": "",
+          "values": [
+            "-5",
+            "-2",
+            "-2",
+            "0.92",
+            "0.00",
+            "0.00"
+          ]
+        },
+        {
+          "label": "Cash and cash equivalent at the end",
+          "label_cn": "",
+          "values": [
+            "890",
+            "707",
+            "1,121",
+            "1,424",
+            "3,286",
+            "5,307"
+          ]
+        },
+        {
+          "label": "Check",
+          "label_cn": "",
+          "values": [
+            "-2,213",
+            "-3,321",
+            "-4,029",
+            "-5,137",
+            "-5,140",
+            "—"
+          ]
+        },
+        {
+          "label": "Turnover",
+          "label_cn": "",
+          "values": [
+            "—",
+            "0.10",
+            "0.16",
+            "0.16",
+            "0.14",
+            "0.13"
+          ]
+        },
+        {
+          "label": "Operating Profit",
+          "label_cn": "",
+          "values": [
+            "—",
+            "-0.06",
+            "0.61",
+            "0.33",
+            "0.23",
+            "0.22"
+          ]
+        },
+        {
+          "label": "Net Profit (After MI)",
+          "label_cn": "",
+          "values": [
+            "—",
+            "0.08",
+            "0.36",
+            "0.27",
+            "0.27",
+            "0.21"
+          ]
+        },
+        {
+          "label": "Gross Margin",
+          "label_cn": "",
+          "values": [
+            "0.72",
+            "0.71",
+            "0.75",
+            "0.76",
+            "0.79",
+            "0.79"
+          ]
+        },
+        {
+          "label": "Operating Margin",
+          "label_cn": "",
+          "values": [
+            "0.21",
+            "0.18",
+            "0.25",
+            "0.29",
+            "0.31",
+            "0.33"
+          ]
+        },
+        {
+          "label": "Net Margin (After MI)",
+          "label_cn": "",
+          "values": [
+            "0.23",
+            "0.22",
+            "0.26",
+            "0.28",
+            "0.32",
+            "0.34"
+          ]
+        },
+        {
+          "label": "Asset/Equity",
+          "label_cn": "",
+          "values": [
+            "1",
+            "1",
+            "1",
+            "1",
+            "1",
+            "1"
+          ]
+        },
+        {
+          "label": "Total Liabilities/Equity",
+          "label_cn": "",
+          "values": [
+            "0.29",
+            "0.27",
+            "0.26",
+            "0.24",
+            "0.22",
+            "0.21"
+          ]
+        }
+      ]
+    }
+  }
+}

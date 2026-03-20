@@ -1,0 +1,13 @@
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"cmsi_earnings"}
+{"t":0,"agent":"a8687ba","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a732679","agent_type":"general-purpose","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a2b5dd6","agent_type":"general-purpose","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a09f151","agent_type":"general-purpose","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"acb3f9c","agent_type":"general-purpose","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a08bf7a","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a2b5dd6","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":135426}
+{"t":0,"agent":"a732679","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":137024}
+{"t":0,"agent":"acb3f9c","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":140988}
+{"t":0,"agent":"a09f151","agent_type":"general-purpose","event":"agent_stop","success":true,"duration_ms":149800}
+{"t":0,"agent":"aa22e1f","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"ac01c17","agent_type":"unknown","event":"agent_stop","success":true}

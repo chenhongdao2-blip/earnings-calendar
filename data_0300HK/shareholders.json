@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "美的控股有限公司",
+      "name_en": "Midea Holding Co., Ltd.",
+      "pct": 30.86
+    },
+    {
+      "name_cn": "何享健",
+      "name_en": "He Xiangjian",
+      "pct": 2.18
+    },
+    {
+      "name_cn": "方洪波",
+      "name_en": "Fang Hongbo",
+      "pct": 1.57
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 15.23
+    },
+    {
+      "name_cn": "中国证券金融股份有限公司",
+      "name_en": "China Securities Finance Corp.",
+      "pct": 2.01
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

@@ -1,0 +1,11 @@
+{
+  "ticker": "VEEV",
+  "market": "us",
+  "collected_at": "2026-03-16T18:13:11.562970",
+  "sources": {
+    "quote": true,
+    "fundamentals": true,
+    "kline": true,
+    "shareholders": true
+  }
+}

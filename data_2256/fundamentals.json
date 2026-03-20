@@ -1,0 +1,20 @@
+{
+  "revenue": [
+    {"period": "FY2022", "revenue": 15},
+    {"period": "FY2023", "revenue": 19},
+    {"period": "H1 2024", "revenue": 497},
+    {"period": "H2 2024", "revenue": 7},
+    {"period": "H1 2025", "revenue": 612}
+  ],
+  "eps": [
+    {"period": "FY2022", "eps": -0.87},
+    {"period": "FY2023", "eps": -0.64},
+    {"period": "H1 2024", "eps": 0.31},
+    {"period": "H2 2024", "eps": -0.27},
+    {"period": "H1 2025", "eps": 0.49}
+  ],
+  "revenue_breakdown": [
+    {"name": "Licensing & Milestones", "value": 612, "note": "Merck USD 85M option fee"}
+  ],
+  "source": "HKEX filings, company announcements"
+}

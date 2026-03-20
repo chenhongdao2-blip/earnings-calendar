@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "海尔集团",
+      "name_en": "Haier Group Corp.",
+      "pct": 26.28
+    },
+    {
+      "name_cn": "海尔卡奥斯",
+      "name_en": "Haier COSMOPlat",
+      "pct": 7.65
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 30.12
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 3.45
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 1.98
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

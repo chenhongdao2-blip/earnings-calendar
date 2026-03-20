@@ -1,0 +1,13 @@
+{
+  "price": 24.62,
+  "currency": "HKD",
+  "market_cap": 251533262848,
+  "volume": 12828469,
+  "high_52w": 28.2,
+  "low_52w": 19.24,
+  "pe_ratio": 9.692914,
+  "pb_ratio": 1.6400985,
+  "dividend_yield": 5.37,
+  "name": "HAIER SMARTHOME",
+  "source": "yfinance"
+}

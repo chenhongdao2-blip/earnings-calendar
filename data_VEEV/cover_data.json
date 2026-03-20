@@ -1,0 +1,58 @@
+{
+  "ticker": "VEEV",
+  "market": "us",
+  "date": "2026-03-16",
+  "stock_price": 178.88,
+  "stock_price_fmt": "178.88",
+  "high_52w": 310.5,
+  "low_52w": 168.14,
+  "market_cap": "29404626944",
+  "avg_daily_turnover": 414546676.65,
+  "avg_daily_turnover_fmt": "414.55M",
+  "performance": {
+    "1m": 1.04,
+    "6m": -35.29,
+    "12m": -23.58
+  },
+  "benchmark": {
+    "name": "NASDAQ",
+    "name_cn": "纳斯达克指数",
+    "name_en": "NASDAQ",
+    "1m": -4.17,
+    "6m": -0.16,
+    "12m": 24.51
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "Veeva Systems Inc.",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "Vanguard Group Inc",
+      "pct": 9.35
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "Blackrock Inc.",
+      "pct": 6.96
+    },
+    {
+      "name_cn": "联博资产管理",
+      "name_en": "Alliancebernstein L.P.",
+      "pct": 3.56
+    },
+    {
+      "name_cn": "富达投资",
+      "name_en": "FMR, LLC",
+      "pct": 3.35
+    }
+  ]
+}

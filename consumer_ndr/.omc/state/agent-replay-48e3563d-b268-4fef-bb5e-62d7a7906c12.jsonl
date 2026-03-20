@@ -1,0 +1,11 @@
+{"t":0,"agent":"a76d462","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"acfa5c2","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"superpowers:brainstorming"}
+{"t":0,"agent":"acfcc24","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"acfcc24","agent_type":"Explore","event":"agent_stop","success":true,"duration_ms":231}
+{"t":0,"agent":"a44d009","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a44d009","agent_type":"Explore","event":"agent_stop","success":true,"duration_ms":151195}
+{"t":0,"agent":"af61a50","agent_type":"Plan","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"af61a50","agent_type":"Plan","event":"agent_stop","success":true,"duration_ms":1179}
+{"t":0,"agent":"ac16f58","agent_type":"Plan","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"ac16f58","agent_type":"Plan","event":"agent_stop","success":true,"duration_ms":965204}

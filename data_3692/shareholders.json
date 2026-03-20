@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "钟慧娟（通过Bravo VI Limited）",
+      "name_en": "Zhong Huijuan (via Bravo VI Limited)",
+      "pct": 67.97
+    },
+    {
+      "name_cn": "Capital Research and Management Company",
+      "name_en": "Capital Research and Management Company",
+      "pct": 2.15
+    },
+    {
+      "name_cn": "贝莱德集团",
+      "name_en": "BlackRock, Inc.",
+      "pct": 1.85
+    },
+    {
+      "name_cn": "富达国际",
+      "name_en": "FIL Limited (Fidelity International)",
+      "pct": 1.42
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group, Inc.",
+      "pct": 0.95
+    }
+  ],
+  "source": "LLM knowledge + yfinance",
+  "incomplete": false
+}

@@ -1,0 +1,38 @@
+{
+  "ticker": "1177",
+  "market": "hk",
+  "date": "2026-03-03",
+  "stock_price": 5.83,
+  "stock_price_fmt": "5.83",
+  "high_52w": null,
+  "low_52w": null,
+  "market_cap": null,
+  "avg_daily_turnover": null,
+  "avg_daily_turnover_fmt": null,
+  "performance": {
+    "1m": null,
+    "6m": null,
+    "12m": null
+  },
+  "benchmark": {
+    "name": "HSI",
+    "1m": null,
+    "6m": null,
+    "12m": null
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "SINO BIOPHARM",
+  "company_name_cn": "",
+  "notes": [
+    "52-week range computed from available kline data (0 trading days)",
+    "Market cap not available from collected data",
+    "Benchmark (HSI) kline data unavailable; performance left as null"
+  ]
+}

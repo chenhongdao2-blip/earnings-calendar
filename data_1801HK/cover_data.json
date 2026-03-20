@@ -1,0 +1,54 @@
+{
+  "ticker": "1801",
+  "market": "hk",
+  "date": "2026-03-09",
+  "stock_price": 81.75,
+  "stock_price_fmt": "81.75",
+  "high_52w": 109.1,
+  "low_52w": 36.6,
+  "market_cap": "140675481600",
+  "avg_daily_turnover": 973482827.55,
+  "avg_daily_turnover_fmt": "973.48M",
+  "performance": {
+    "1m": 2.83,
+    "6m": -18.66,
+    "12m": 109.62
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.34,
+    "6m": -0.88,
+    "12m": 6.83
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "INNOVENT BIO",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
+      "pct": 1.33
+    },
+    {
+      "name": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Emerging Markets Stock Index Fd",
+      "pct": 1.22
+    },
+    {
+      "name": "EuroPacific Growth Fund-EUPAC Fund",
+      "pct": 1.16
+    },
+    {
+      "name": "iShares, Inc.-iShares Core MSCI Emerging Markets ETF",
+      "pct": 0.86
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "ticker": "2256 HK",
+    "company_cn": "和誉医药",
+    "company_en": "Abbisko",
+    "market": "hk",
+    "date": "2026-03-09",
+    "contact_role": "Management",
+    "attendees": "徐耀昌博士（董事长、CEO）、Judy Zhu（IRD）"
+  },
+  {
+    "ticker": "HCM US",
+    "company_cn": "和黄医药",
+    "company_en": "HUTCHMED",
+    "market": "us",
+    "date": "2026-03-16",
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "2096 HK",
+    "company_cn": "先声制药",
+    "company_en": "Simcere Pharmaceutical",
+    "market": "hk",
+    "date": "2026-03-27",
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "2190 HK",
+    "company_cn": "归创通桥",
+    "company_en": "Zylox-Tonbridge",
+    "market": "hk",
+    "date": "2026-03-25",
+    "time": "3/25（周三）",
+    "contact_role": "Management",
+    "attendees": "赵中博士（董事长、CEO）、谢阳（执行董事、高级副总裁）、袁泉卫（CFO）"
+  },
+  {
+    "ticker": "1681 HK",
+    "company_cn": "康臣药业",
+    "company_en": "Consun Pharma",
+    "market": "hk",
+    "date": "2026-03-27",
+    "time": "3/27（周五）",
+    "contact_role": "Management",
+    "attendees": "安猛（董事长）、方培城（副总裁）、刘夏楠（IRD）、冯业扬（IR Manager）"
+  },
+  {
+    "ticker": "3933 HK",
+    "company_cn": "联邦制药",
+    "company_en": "United Laboratories",
+    "market": "hk",
+    "date": "2026-03-27",
+    "contact_role": "IR"
+  },
+  {
+    "ticker": "1093 HK",
+    "company_cn": "石药集团",
+    "company_en": "CSPC PHARMA",
+    "market": "hk",
+    "date": "2026-03-31",
+    "time": "3/31 09:30-10:30",
+    "contact_role": "Management",
+    "attendees": "徐雯博士（公司董事、新诺威董秘）"
+  },
+  {
+    "ticker": "2616 HK",
+    "company_cn": "基石药业",
+    "company_en": "CStone Pharmaceuticals",
+    "market": "hk",
+    "date": "2026-04-01",
+    "time": "4/1（周三）10:00-11:00am",
+    "contact_role": "Management",
+    "attendees": "杨建新博士（CEO兼研发负责人）、倪维聪（CFO）、王晓洋（IR总监）"
+  },
+  {
+    "ticker": "3692 HK",
+    "company_cn": "翰森制药",
+    "company_en": "Hansoh",
+    "market": "hk",
+    "date": "2026-04-08",
+    "time": "4/8（周三）3:30-4:20pm 1对1, 4:30-5:30pm 小组",
+    "contact_role": "Management",
+    "attendees": "董穗穗博士（IRD）"
+  }
+]

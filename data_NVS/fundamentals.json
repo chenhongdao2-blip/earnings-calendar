@@ -1,0 +1,50 @@
+{
+  "company_name": "Novartis AG",
+  "sector": "Healthcare",
+  "industry": "Drug Manufacturers - General",
+  "market_cap": 317371482112,
+  "enterprise_value": 337623351296,
+  "high_52w": 170.46,
+  "low_52w": 97.72,
+  "avg_volume": 2080696,
+  "pe_trailing": 22.99,
+  "pe_forward": 16.35,
+  "eps_trailing": 7.14,
+  "eps_forward": 10.04,
+  "dividend_yield": 2.91,
+  "beta": 0.497,
+  "gross_margins": 0.760,
+  "operating_margins": 0.278,
+  "profit_margins": 0.247,
+  "roe": 0.308,
+  "currency": "USD",
+  "source": "yfinance + research",
+  "revenue": [
+    {"period": "Q1 2024", "revenue": 11838},
+    {"period": "Q2 2024", "revenue": 12513},
+    {"period": "Q3 2024", "revenue": 12678},
+    {"period": "Q4 2024", "revenue": 13153},
+    {"period": "Q1 2025", "revenue": 12893},
+    {"period": "Q2 2025", "revenue": 13611},
+    {"period": "Q3 2025", "revenue": 13147},
+    {"period": "Q4 2025", "revenue": 13300}
+  ],
+  "eps": [
+    {"period": "Q1 2024", "eps": 1.56},
+    {"period": "Q2 2024", "eps": 1.65},
+    {"period": "Q3 2024", "eps": 1.73},
+    {"period": "Q4 2024", "eps": 1.84},
+    {"period": "Q1 2025", "eps": 1.63},
+    {"period": "Q2 2025", "eps": 1.78},
+    {"period": "Q3 2025", "eps": 1.72},
+    {"period": "Q4 2025", "eps": 2.03}
+  ],
+  "revenue_breakdown": [
+    {"segment": "Cosentyx", "amount": 1807, "pct": 13.6},
+    {"segment": "Kisqali", "amount": 1321, "pct": 9.9},
+    {"segment": "Entresto", "amount": 1253, "pct": 9.4},
+    {"segment": "Kesimpta", "amount": 1228, "pct": 9.2},
+    {"segment": "Pluvicto", "amount": 605, "pct": 4.5},
+    {"segment": "Other", "amount": 7086, "pct": 53.3}
+  ]
+}

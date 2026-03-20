@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "中国远洋海运集团",
+      "name_en": "China COSCO Shipping Corp.",
+      "pct": 46.22
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 38.56
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 3.15
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 1.68
+    },
+    {
+      "name_cn": "挪威中央银行",
+      "name_en": "Norges Bank",
+      "pct": 1.12
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

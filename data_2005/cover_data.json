@@ -1,0 +1,54 @@
+{
+  "ticker": "2005",
+  "market": "hk",
+  "date": "2026-03-11",
+  "stock_price": 2.52,
+  "stock_price_fmt": "2.52",
+  "high_52w": 3.35,
+  "low_52w": 2.36,
+  "market_cap": "7306093056",
+  "avg_daily_turnover": 38380019.39,
+  "avg_daily_turnover_fmt": "38.38M",
+  "performance": {
+    "1m": -16.0,
+    "6m": -17.11,
+    "12m": -18.06
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -3.95,
+    "6m": 0.08,
+    "12m": 9.15
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "SSY GROUP",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
+      "pct": 0.6
+    },
+    {
+      "name": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Emerging Markets Stock Index Fd",
+      "pct": 0.54
+    },
+    {
+      "name": "iShares, Inc.-iShares Core MSCI Emerging Markets ETF",
+      "pct": 0.52
+    },
+    {
+      "name": "DFA INVESTMENT DIMENSIONS GROUP INC-Emerging Markets Core Eqy. 2 PORT.",
+      "pct": 0.47
+    }
+  ]
+}

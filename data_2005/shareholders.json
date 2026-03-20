@@ -1,0 +1,10 @@
+{
+  "holders": [
+    {"name_cn": "曲继广（创始人）", "name_en": "Qu Jiguang (Founder)", "pct": 51.82},
+    {"name_cn": "Vanguard 基金", "name_en": "Vanguard Funds", "pct": 1.14},
+    {"name_cn": "iShares 新兴市场 ETF", "name_en": "iShares Core MSCI EM ETF", "pct": 0.52},
+    {"name_cn": "DFA 新兴市场基金", "name_en": "DFA Emerging Markets Fund", "pct": 0.47}
+  ],
+  "source": "yfinance+manual",
+  "incomplete": false
+}

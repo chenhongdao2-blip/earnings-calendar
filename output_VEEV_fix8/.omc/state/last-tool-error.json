@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"python3 << 'PYEOF'\\n\\\"\\\"\\\"Create two test variants to isolate the issue:\\n1. fix8 without financial table (table 41)\\n2. fix8 without chart images (body[10,33,36,39])\\n\\\"\\\"\\\"\\nfrom zipfile...",
+  "error": "Exit code 1\nCreated /tmp/veev_test_no_fintable.docx\nCreated /tmp/veev_test_no_charts.docx\n/tmp/veev_test_no_fintable.docx: 101 paragraphs, 10 tables\nTraceback (most recent call last):\n  File \"<stdin>\", line 64, in <module>\n  File \"/opt/homebrew/lib/python3.14/site-packages/docx/api.py\", line 27, in Document\n    document_part = cast(\"DocumentPart\", Package.open(docx).main_document_part)\n                                         ~~~~~~~~~~~~^^^^^^\n  File \"/opt/homebrew/lib/python3.14/site-packages/...",
+  "timestamp": "2026-03-13T07:26:04.698Z",
+  "retry_count": 1
+}

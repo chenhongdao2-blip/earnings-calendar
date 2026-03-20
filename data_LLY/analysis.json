@@ -1,0 +1,96 @@
+{
+  "ticker": "LLY",
+  "market": "us",
+  "company_name_cn": "礼来制药",
+  "company_name_en": "Eli Lilly and Company",
+  "report_period": "Q4 2025 / FY2025",
+  "report_date": "2026-02-04",
+  "coverage": {
+    "rating": "Buy",
+    "rating_cn": "增持",
+    "target_price": "USD 964.0",
+    "lead_analyst": "Jonah Chen, PhD",
+    "lead_analyst_cn": "陈铸鸿, PhD",
+    "analyst_order_cn": "陈铸鸿, PhD | 谭震, PhD | 陈泓道",
+    "analyst_order_en": "Jonah Chen, PhD | Zhen Tan, PhD | George Chen",
+    "eps_currency": "USD",
+    "eps_2024": 11.710,
+    "eps_2025e": 22.600,
+    "eps_2026e": 27.600,
+    "eps_2027e": 34.100
+  },
+  "headline": {
+    "title_cn": "Q4收入及盈利均超预期；2026年指引高于共识",
+    "title_en": "Q4 Revenue and EPS Beat; 2026 Guidance Above Consensus",
+    "summary_cn": "礼来(LLY US) Q4 2025实现营收192.9亿美元，同比增长43%，超市场共识7.4%；调整后每股盈利7.54美元，超共识8.7%。GLP-1系列产品(Mounjaro+Zepbound)合计贡献117亿美元，占总营收60%。2026年营收指引中值815亿美元，高于共识5.1%。",
+    "summary_en": "Eli Lilly (LLY US) reported Q4 2025 revenue of US$19.29B (+43% YoY), beating consensus by 7.4%; adjusted EPS of US$7.54, beating by 8.7%. GLP-1 franchise (Mounjaro+Zepbound) contributed US$11.7B, representing 60% of total revenue. FY2026 revenue guidance midpoint of US$81.5B is 5.1% above consensus."
+  },
+  "financials": {
+    "q4_2025": {
+      "revenue_usd_m": 19292,
+      "revenue_yoy_pct": 43,
+      "revenue_vs_consensus_pct": 7.4,
+      "adjusted_eps": 7.54,
+      "eps_vs_consensus_pct": 8.7,
+      "reported_eps": 7.39,
+      "gross_margin_pct": 83.2,
+      "operating_margin_pct": 43.4,
+      "rd_expenses_usd_m": 3800,
+      "mounjaro_usd_m": 7409,
+      "mounjaro_yoy_pct": 110,
+      "zepbound_usd_m": 4261,
+      "zepbound_yoy_pct": 123,
+      "verzenio_usd_m": 1604
+    },
+    "fy2025": {
+      "revenue_usd_m": 65200,
+      "revenue_yoy_pct": 45,
+      "reported_eps": 22.95,
+      "mounjaro_usd_m": 23000,
+      "zepbound_usd_m": 13500
+    },
+    "guidance_fy2026": {
+      "revenue_range_usd_b": "80.0 - 83.0",
+      "revenue_midpoint_usd_b": 81.5,
+      "revenue_vs_consensus_pct": 5.1,
+      "adjusted_eps_range": "33.50 - 35.00",
+      "adjusted_eps_midpoint": 34.25,
+      "eps_vs_consensus_pct": 3.7,
+      "operating_margin_pct": "46.0 - 47.5",
+      "tax_rate_pct": "18 - 19"
+    }
+  },
+  "key_metrics": {
+    "stock_price_usd": 1052.0,
+    "market_cap_usd_b": 940,
+    "52w_high_usd": 1112.27,
+    "52w_low_usd": 991.85,
+    "pe_2026e": 30.7,
+    "consensus_rating": "Strong Buy (84% Buy/Strong Buy)",
+    "avg_target_price_usd": "1,166 - 1,255"
+  },
+  "pipeline_updates": [
+    "36 Phase III projects — largest clinical pipeline in company history",
+    "Orforglipron (oral GLP-1) submitted in US and Japan for obesity, EU for obesity + T2D",
+    "FDA approved tirzepatide KwikPen formulation",
+    "Expanded Jaypirca indications"
+  ],
+  "competitive_positioning": "Eli Lilly gaining market share vs Novo Nordisk (NVO) in GLP-1 market. NVO warned of potential 13% sales/profit decline while LLY guides 25% revenue growth.",
+  "catalysts": [
+    "Orforglipron approval expected H2 2026 / 2027 — oral GLP-1 dramatically expands addressable market",
+    "Medicare obesity drug coverage expected by July 2026",
+    "Continued Mounjaro/Zepbound volume growth with capacity expansion",
+    "New clinical data readouts from 36 Phase III programs"
+  ],
+  "risks": [
+    "GLP-1 pricing/reimbursement pressure (IRA drug price negotiation)",
+    "Production capacity constraints vs demand",
+    "Competitive GLP-1 entrants (NVO, Amgen, Pfizer, Viking)",
+    "Orforglipron Phase III risk"
+  ],
+  "thesis_impact": {
+    "rating_action": "Maintain BUY",
+    "rationale_cn": "礼来Q4 2025业绩确认GLP-1系列产品出色的执行能力。营收和盈利双超预期，2026年指引显著高于共识。Orforglipron(口服GLP-1)的监管审批进展将是2026-2027年的关键催化剂。维持增持评级，目标价964美元。",
+    "rationale_en": "Eli Lilly's Q4 2025 results confirm excellent GLP-1 franchise execution. Revenue and EPS double-beat with FY2026 guidance meaningfully above consensus. Orforglipron (oral GLP-1) regulatory progress represents the key 2026-2027 catalyst. Maintain BUY with TP USD 964."
+  }
+}

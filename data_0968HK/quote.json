@@ -1,0 +1,13 @@
+{
+  "price": 3.34,
+  "currency": "HKD",
+  "market_cap": 30551126016,
+  "volume": 63117137,
+  "high_52w": 4.1,
+  "low_52w": 2.22,
+  "pe_ratio": 33.399998,
+  "pb_ratio": 0.8963148,
+  "dividend_yield": 0.47,
+  "name": "XINYI SOLAR",
+  "source": "yfinance"
+}

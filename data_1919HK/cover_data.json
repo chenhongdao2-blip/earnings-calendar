@@ -1,0 +1,58 @@
+{
+  "ticker": "1919HK",
+  "market": "hk",
+  "date": "2026-03-19",
+  "stock_price": 15.91,
+  "stock_price_fmt": "15.91",
+  "high_52w": 16.6,
+  "low_52w": 8.64,
+  "market_cap": "285967122432",
+  "avg_daily_turnover": 632690537.85,
+  "avg_daily_turnover_fmt": "632.69M",
+  "performance": {
+    "1m": 13.24,
+    "6m": 21.73,
+    "12m": 50.15
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.48,
+    "6m": -3.91,
+    "12m": 2.98
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "中国远洋海运集团",
+      "name_en": "China COSCO Shipping Corp.",
+      "pct": 46.22
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 38.56
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 3.15
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 1.68
+    }
+  ]
+}

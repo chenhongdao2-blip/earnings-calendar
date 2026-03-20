@@ -1,0 +1,46 @@
+{
+  "company_name_cn": "Veeva Systems",
+  "company_name_en": "Veeva Systems",
+  "ticker": "VEEV",
+  "market": "us",
+  "source": "ai-research",
+  "title_en": "Veeva’s beat was not just clean execution — it was proof the CRM transition risk is fading faster than the market expected",
+  "title_cn": "Veeva绩后大涨的核心，不只是业绩超预期，而是Vault CRM迁移风险正在加速出清",
+  "bullets_en": [
+    {
+      "title": "**A high-quality beat reaffirmed Veeva as a top-tier vertical SaaS compounder**",
+      "detail": "We believe the quarter was strong on both growth and profitability, with Q4 revenue at $836M (+16% YoY) beating consensus by 3.1% and non-GAAP EPS at $2.06 beating by 6.7%. FY26 subscription revenue grew 17% to $2.684B, while non-GAAP operating margin expanded to 44.9% from 42.1% in FY25. This is the kind of Rule-of-40 profile very few software names can still deliver at Veeva’s scale."
+    },
+    {
+      "title": "**Vault CRM adoption is the key de-risking variable — and the data now look materially better**",
+      "detail": "We believe the most important takeaway was not the headline beat, but the evidence that Vault CRM migration is working. Management disclosed 125+ customers live and 10 of the top 20 global pharma companies committed, including Novo Nordisk, with two top-20 companies already live in major markets. That meaningfully reduces the prior bear-case that Salesforce or migration friction could disrupt commercial momentum."
+    },
+    {
+      "title": "**Agentic AI is strategically important, even if FY27 financial contribution will be modest**",
+      "detail": "We believe Veeva is taking the right approach by embedding agentic AI across product lines with token-based pricing, starting with safety agents in April 2026. Management was appropriately conservative in signaling limited FY27 revenue impact, which increases credibility rather than hype. The real opportunity is not near-term revenue, but higher workflow depth, stickier customer relationships, and eventual ARPU expansion across clinical, regulatory, and commercial modules."
+    },
+    {
+      "title": "**FY27 guidance supports a durable double-digit path, with the $6B long-term framework intact**",
+      "detail": "We believe FY27 guidance of $3.585-3.600B revenue and ~$8.85 non-GAAP EPS points to another year of healthy execution rather than a one-quarter spike. More importantly, management reiterated the $6B revenue run-rate target by 2030, suggesting confidence that CRM migration, R&D expansion, and new AI layers can coexist within the same growth framework. The $2B buyback adds another signal that management sees current valuation as disconnected from business quality."
+    }
+  ],
+  "bullets_cn": [
+    {
+      "title": "**这是一份“高质量超预期”的财报，Veeva仍是生命科学SaaS里的稀缺资产**",
+      "detail": "我们认为本次超预期不是一次性项目驱动，而是收入增长与利润率同步兑现。Q4营收 $836M、同比+16%，较一致预期高3.1%；non-GAAP EPS $2.06，较一致预期高6.7%。FY26订阅收入同比+17%至$2.684B，non-GAAP营业利润率提升至44.9%，说明Veeva在当前软件板块里仍具备极强的经营质量。"
+    },
+    {
+      "title": "**Vault CRM迁移进展是本次财报最关键的alpha点，市场此前担忧正在被证伪**",
+      "detail": "我们认为真正推动股价修复的，不是单季beat，而是Vault CRM落地速度明显快于市场预期。公司披露已有125+客户上线，前20大药企中已有10家承诺采用，其中2家已在主要市场正式上线。这意味着此前市场担心的迁移摩擦、客户流失和Salesforce竞争压力，至少在现阶段看并没有成为核心矛盾。"
+    },
+    {
+      "title": "**Agentic AI短期不看收入，长期看workflow更深、ARPU更高**",
+      "detail": "我们认为Veeva在AI上的打法是对的——不是讲大故事，而是把agent嵌入现有产品层，采用token-based pricing，先从2026年4月推出safety agents开始。管理层明确表示FY27财务贡献不大，这反而提升了可信度。长期看，AI更像是加深临床、药政和商业模块工作流渗透的工具，为后续ARPU扩张提供可选性价值。"
+    },
+    {
+      "title": "**FY27指引与2030框架共同说明：公司仍在一条清晰的double-digit增长路径上**",
+      "detail": "我们认为FY27指引$3.585-3.600B营收、约$8.85 non-GAAP EPS，反映的是稳健延续而非短期冲高。更重要的是，公司重申2030年$6B revenue run-rate目标，说明管理层对CRM迁移、R&D扩张及AI新产品并行推进有较高把握。$2B回购则进一步表明，管理层认为当前股价未能充分反映业务质量与长期增长确定性。"
+    }
+  ],
+  "charts": []
+}

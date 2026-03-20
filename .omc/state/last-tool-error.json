@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/Users/gcc/earnings-output/healthcare_ndr/ndr_calendar_data.json\"}",
+  "error": "File does not exist. Note: your current working directory is /Users/gcc/earnings-output.",
+  "timestamp": "2026-03-20T07:29:23.119Z",
+  "retry_count": 1
+}

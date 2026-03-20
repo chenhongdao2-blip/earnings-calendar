@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "长江和记实业",
+      "name_en": "CK Hutchison Holdings",
+      "pct": 38.13
+    },
+    {
+      "name_cn": "M&G Plc",
+      "name_en": "M&G Plc",
+      "pct": 4.95
+    },
+    {
+      "name_cn": "凯雷集团",
+      "name_en": "The Carlyle Group",
+      "pct": 3.54
+    },
+    {
+      "name_cn": "兴证全球基金",
+      "name_en": "Aegon-Industrial Fund",
+      "pct": 2.28
+    },
+    {
+      "name_cn": "苏慰国（CEO）",
+      "name_en": "Weiguo Su (CEO)",
+      "pct": 1.41
+    }
+  ],
+  "source": "llm+websearch",
+  "incomplete": false
+}

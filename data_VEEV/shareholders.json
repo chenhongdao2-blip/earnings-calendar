@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "Vanguard Group Inc",
+      "pct": 9.35
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "Blackrock Inc.",
+      "pct": 6.96
+    },
+    {
+      "name_cn": "联博资产管理",
+      "name_en": "Alliancebernstein L.P.",
+      "pct": 3.56
+    },
+    {
+      "name_cn": "富达投资",
+      "name_en": "FMR, LLC",
+      "pct": 3.35
+    },
+    {
+      "name_cn": "信安金融集团",
+      "name_en": "Principal Financial Group, Inc.",
+      "pct": 2.35
+    }
+  ],
+  "source": "yfinance+manual_cn",
+  "incomplete": false
+}

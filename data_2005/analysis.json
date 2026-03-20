@@ -1,0 +1,133 @@
+{
+  "source": "claude-code-fallback",
+  "company_name_cn": "石四药集团",
+  "company_name_en": "SSY GROUP",
+  "rating": "Buy",
+  "target_price": "HKD 3.8",
+  "industry": "Healthcare / Drug Manufacturers",
+
+  "cms_vs_market_cn": "[初稿] 我们认为市场对石四药集团的悲观预期已较充分反映在当前估值中。公司2024年业绩受集采影响低于预期，安瓿注射液收入同比下滑39.4%为主要拖累。然而，我们注意到：(1)大输液销量仍同比增长6.7%，龙头地位稳固；(2)口服制剂和医用材料板块保持增长，产品结构转型取得初步成效；(3)管理层逆势提升派息比率至48.8%，显示对长期发展的信心。当前股价对应约11x P/E和近6%股息率，估值处于历史底部区域，我们维持增持评级。",
+  "cms_vs_market_en": "[Draft] We believe the market's pessimism toward SSY Group is largely priced in at current levels. FY2024 results missed expectations, primarily due to a 39.4% YoY decline in ampoule injection revenue from volume-based procurement (VBP) impact. However, we note: (1) IV solution volumes still grew 6.7% YoY, maintaining market leadership; (2) oral formulations and medical materials segments showed growth, indicating early progress in product mix optimization; (3) management raised the payout ratio to 48.8% despite profit decline, signaling confidence. At ~11x P/E and ~6% dividend yield, valuation is near historical troughs. We maintain our Buy rating.",
+
+  "forecast": {
+    "revenue":        {"FY2022": "6,700", "FY2023": "6,463", "FY2024": "5,773", "FY2025E": "4,200", "FY2026E": "5,000", "FY2027E": "5,500"},
+    "revenue_growth":  {"FY2022": "—", "FY2023": "-3.5", "FY2024": "-10.7", "FY2025E": "-27.3", "FY2026E": "19.0", "FY2027E": "10.0"},
+    "net_income":      {"FY2022": "1,500", "FY2023": "1,319", "FY2024": "1,061", "FY2025E": "530", "FY2026E": "700", "FY2027E": "850"},
+    "eps":             {"FY2022": "0.505", "FY2023": "0.444", "FY2024": "0.358", "FY2025E": "0.179", "FY2026E": "0.236", "FY2027E": "0.287"},
+    "pe":              {"FY2022": "—", "FY2023": "—", "FY2024": "7.1", "FY2025E": "14.1", "FY2026E": "10.7", "FY2027E": "8.8"},
+    "roe":             {"FY2022": "—", "FY2023": "—", "FY2024": "8.8", "FY2025E": "4.5", "FY2026E": "5.8", "FY2027E": "6.8"},
+    "div_yield":       {"FY2022": "—", "FY2023": "—", "FY2024": "6.9", "FY2025E": "4.0", "FY2026E": "4.7", "FY2027E": "5.5"}
+  },
+
+  "headline_cn": {
+    "headers": ["指标", "FY2024实际值", "FY2023", "同比变动", "vs预期"],
+    "rows": [
+      ["营业收入", "57.73亿港元", "64.63亿港元", "-10.7%", "低于预期"],
+      ["毛利率", "50.4%", "56.0%", "-5.6ppt", "低于预期"],
+      ["净利润", "10.61亿港元", "13.19亿港元", "-19.5%", "低于预期"],
+      ["基本每股盈利", "0.358港元", "0.444港元", "-19.3%", "低于预期"],
+      ["全年股息", "0.175港元/股", "0.17港元/股", "+2.9%", "超预期"]
+    ]
+  },
+  "headline_en": {
+    "headers": ["Metric", "FY2024 Actual", "FY2023", "YoY Change", "vs Consensus"],
+    "rows": [
+      ["Revenue", "HKD 5,773M", "HKD 6,463M", "-10.7%", "Below"],
+      ["Gross Margin", "50.4%", "56.0%", "-5.6ppt", "Below"],
+      ["Net Income", "HKD 1,061M", "HKD 1,319M", "-19.5%", "Below"],
+      ["Basic EPS", "HKD 0.358", "HKD 0.444", "-19.3%", "Below"],
+      ["Full-Year DPS", "HKD 0.175", "HKD 0.17", "+2.9%", "Above"]
+    ]
+  },
+
+  "segment_analysis_cn": [
+    "大输液业务：销量20.36亿瓶(袋)同比增长6.7%，但收入37.35亿港元同比下降7.6%，呈现典型的量增价跌格局。非PVC软袋及直立式软袋输液收入27.63亿港元(-7.1%)，其中直立式软袋输液收入10.11亿港元(+14.8%)是亮点",
+    "安瓿注射液：收入5.01亿港元，同比大幅下滑39.4%，是业绩不及预期的主要原因。集采中标后均价大幅下降，盐酸溴己新注射液尤为突出，且后续已不再通过国家集采销售",
+    "口服制剂：收入5.02亿港元，同比增长4.9%，为制剂板块中唯一正增长的品类。头孢地尼胶囊、瑞舒伐他汀钙片等新品贡献增量",
+    "原料药：收入7.85亿港元，同比下降11.7%，受行业周期性价格压力影响",
+    "医用材料(博生医材)：收入1.88亿港元，同比增长16.4%，表现最佳，多元化布局初见成效",
+    "制剂出口：出口销量同比增长23%，出口输液销量增长11%，出口输液金额1.78亿港元(+9%)，国际化进展积极"
+  ],
+  "segment_analysis_en": [
+    "IV Solutions: Volume reached 2.036bn bottles/bags (+6.7% YoY), but revenue declined 7.6% to HKD 3,735M, reflecting a volume-up-price-down dynamic. Upright soft bag IV revenue of HKD 1,011M (+14.8%) was a bright spot",
+    "Ampoule Injections: Revenue plunged 39.4% to HKD 501M, the primary earnings drag. VBP-driven ASP declines, particularly for bromhexine HCl injection, were the main cause. The product has since exited national VBP",
+    "Oral Formulations: Revenue grew 4.9% to HKD 502M, the only formulation category with positive growth. New products including cefdinir capsules and rosuvastatin tablets contributed incremental revenue",
+    "APIs: Revenue declined 11.7% to HKD 785M, impacted by cyclical pricing pressure in the bulk drug industry",
+    "Medical Materials (Bosheng Medical): Revenue grew 16.4% to HKD 188M, the best-performing segment, validating the diversification strategy",
+    "Formulation Exports: Export volume grew 23% YoY, export IV volume +11%, export IV revenue HKD 178M (+9%), reflecting positive internationalization progress"
+  ],
+
+  "margin_analysis_cn": [
+    "毛利率从56.0%下降至50.4%(-5.6个百分点)，主因集采导致安瓿注射液和基础输液产品售价下降",
+    "销售费用率从23.7%降至19.8%(-3.9个百分点)，费用管控力度加大，部分对冲毛利率下滑",
+    "EBITDA利润率31.4%(vs 31.9%)，经营利润率23.3%(vs 25.2%)，整体盈利能力承压但仍处合理水平",
+    "净利率从20.4%降至18.4%(-2.0个百分点)，应收账款周转天数从110天恶化至129天(+19天)，存货周转天数从122天升至140天(+18天)，运营效率有所下降"
+  ],
+  "margin_analysis_en": [
+    "Gross margin contracted 5.6ppt to 50.4% from 56.0%, primarily due to VBP-driven ASP declines in ampoule injections and basic IV solutions",
+    "Selling expense ratio improved 3.9ppt to 19.8% from 23.7%, reflecting tighter cost control that partially offset gross margin pressure",
+    "EBITDA margin at 31.4% (vs 31.9%), operating margin at 23.3% (vs 25.2%) — profitability under pressure but still at reasonable levels",
+    "Net margin declined 2.0ppt to 18.4%. AR days deteriorated from 110 to 129 days (+19 days), inventory days from 122 to 140 days (+18 days), indicating weakening operating efficiency"
+  ],
+
+  "guidance_cn": [
+    "2025年盈利预警(2026年2月16日公告)：预计FY2025净利润同比下降45%-60%，即约4.24亿-5.84亿港元",
+    "下滑主因：(1)2024年Q1流感高基数效应消退；(2)带量采购范围扩大，价格压力持续；(3)溴己新安瓿注射液不再通过国家集采销售",
+    "2025年中期实际数据：收入人民币19.76亿元(同比-35%)，净利润2.84亿港元(同比-58.7%)，输液销量7.15亿瓶(袋)(同比-37%)",
+    "研发管线：2024年取得生产批件112个、临床批件7个；预计2025年取得98个各类国家批件",
+    "管理层战略重点：深耕大输液龙头地位、加快口服制剂和创新药布局、推进制剂出口、积极寻找并购机会"
+  ],
+  "guidance_en": [
+    "FY2025 Profit Warning (announced Feb 16, 2026): Net profit expected to decline 45%-60% YoY, implying HKD 424M-584M",
+    "Key drivers: (1) high base from Q1 2024 flu season; (2) expanding scope of VBP driving continued pricing pressure; (3) bromhexine ampoule injection no longer sold through national VBP",
+    "H1 2025 actuals: Revenue RMB 1,976M (-35% YoY), net profit HKD 284M (-58.7%), IV solution volume 715M bottles/bags (-37%)",
+    "R&D pipeline: Obtained 112 production approvals and 7 clinical approvals in 2024; expects 98 national approvals in 2025",
+    "Strategic priorities: Consolidate IV solution leadership, accelerate oral formulation and innovative drug development, expand exports, and pursue M&A opportunities"
+  ],
+
+  "commentary_cn": [
+    "创始人曲继广已70岁，女儿曲婉蓉于2024年8月加入董事会，接班安排渐趋明朗",
+    "公司逆势将派息比率从38.3%提升至48.8%，全年每股派息0.175港元(+2.9%)，展现对股东回报的重视和对长期现金流的信心",
+    "制剂出口是重要增长极，出口销量同比+23%，国际化布局加速",
+    "2024年因串标事件进入国家集采违规名单，影响部分产品招标资格，是短期负面因素"
+  ],
+  "commentary_en": [
+    "Founder Qu Jiguang is 70 years old; daughter Qu Wanrong joined the board in August 2024, indicating succession planning is underway",
+    "Despite profit decline, payout ratio was raised from 38.3% to 48.8%, with full-year DPS of HKD 0.175 (+2.9%), demonstrating commitment to shareholder returns",
+    "Formulation exports are a key growth driver, with export volume up 23% YoY, reflecting accelerating internationalization",
+    "Company was placed on the national VBP violation list in 2024 due to bid-rigging, impacting bidding eligibility for certain products — a near-term negative"
+  ],
+
+  "valuation_cn": [
+    "当前股价2.53港元，对应FY2024 P/E约7.1x，FY2025E P/E约14.1x(基于盈利预警中值)，FY2026E P/E约10.7x。PB约1.0x，处于历史底部区域",
+    "我们认为估值已充分反映集采带来的盈利下行风险。作为大输液行业龙头，公司的产能规模和渠道优势构成中长期护城河",
+    "采用P/E估值法：给予FY2026E 15x P/E(低于历史中枢)，对应目标价约3.5港元，接近当前目标价3.8港元",
+    "股息率约6-7%为估值提供安全垫，在当前利率环境下具有吸引力。维持增持评级，目标价3.8港元"
+  ],
+  "valuation_en": [
+    "Current price of HKD 2.53 implies FY2024 P/E of ~7.1x, FY2025E P/E of ~14.1x (based on profit warning midpoint), and FY2026E P/E of ~10.7x. P/B of ~1.0x, near historical trough",
+    "We believe the valuation has largely discounted the VBP-driven earnings downside. As the leading IV solution manufacturer, the company's production scale and distribution network constitute a durable moat",
+    "P/E valuation: Applying 15x FY2026E P/E (below historical average) yields a target of ~HKD 3.5, close to our current TP of HKD 3.8",
+    "Dividend yield of ~6-7% provides a valuation floor, attractive in the current rate environment. Maintain Buy with TP HKD 3.8"
+  ],
+
+  "highlights_cn": [
+    "FY2024业绩低于预期：收入57.73亿港元(-10.7%)，净利润10.61亿港元(-19.5%)，安瓿注射液因集采收入暴跌39.4%为主要拖累",
+    "FY2025盈利预警净利降45-60%，但口服制剂(+4.9%)、医用材料(+16.4%)、出口(+23%)三大板块逆势增长，产品结构转型加速",
+    "估值处历史底部(P/E 7x, P/B 1.0x)，派息比率逆势提升至49%，股息率近7%，维持增持评级，目标价3.8港元"
+  ],
+  "highlights_en": [
+    "FY2024 results missed expectations: Revenue HKD 5,773M (-10.7%), net profit HKD 1,061M (-19.5%), with ampoule injection revenue plunging 39.4% on VBP impact",
+    "FY2025 profit warning of 45-60% decline, but oral formulations (+4.9%), medical materials (+16.4%), and exports (+23%) showed counter-trend growth, accelerating portfolio transformation",
+    "Valuation at historical trough (P/E 7x, P/B 1.0x), payout ratio raised to 49% despite headwinds, ~7% dividend yield. Maintain Buy, TP HKD 3.8"
+  ],
+
+  "shareholders": {
+    "management": "51.82",
+    "free_float": "48.18"
+  },
+
+  "benchmark_value": "23,960",
+  "benchmark2_name": "HSCEI",
+  "benchmark2_value": "8,600"
+}

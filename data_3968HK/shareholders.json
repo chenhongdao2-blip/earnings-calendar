@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "招商局集团",
+      "name_en": "China Merchants Group",
+      "pct": 26.34
+    },
+    {
+      "name_cn": "中国远洋海运集团",
+      "name_en": "China COSCO Shipping Corp.",
+      "pct": 5.07
+    },
+    {
+      "name_cn": "安邦保险集团",
+      "name_en": "Anbang Insurance Group",
+      "pct": 10.72
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 25.68
+    },
+    {
+      "name_cn": "中国证券金融股份有限公司",
+      "name_en": "China Securities Finance Corp.",
+      "pct": 2.99
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

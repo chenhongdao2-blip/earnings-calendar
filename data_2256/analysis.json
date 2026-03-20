@@ -1,0 +1,125 @@
+{
+  "ticker": "2256",
+  "market": "hk",
+  "company_name_cn": "和誉-B",
+  "company_name_en": "Abbisko Cayman Limited",
+  "report_period": "H1 2025 Interim",
+  "report_date": "2025-08-28",
+  "coverage": {
+    "rating": "Buy",
+    "rating_cn": "增持",
+    "target_price": "HKD 32.5",
+    "lead_analyst": "Jonah Chen, PhD",
+    "lead_analyst_cn": "陈铸鸿, PhD",
+    "analyst_order_cn": "陈铸鸿, PhD | 谭震, PhD | 陈泓道",
+    "analyst_order_en": "Jonah Chen, PhD | Zhen Tan, PhD | George Chen",
+    "eps_currency": "HKD",
+    "eps_2024": 0.080,
+    "eps_2025e": 0.285,
+    "eps_2026e": 0.061,
+    "eps_2027e": 0.154
+  },
+  "headline": {
+    "title_cn": "Merck行权驱动H1 2025收入及盈利大幅增长",
+    "title_en": "Merck Option Exercise Drives Substantial H1 2025 Revenue and Profit Growth",
+    "summary_cn": "和誉-B(2256 HK)H1 2025实现收入6.12亿元人民币，同比增长23%；净利润约3.28-3.30亿元人民币，同比增长59%，主要受益于默克行权费8,500万美元入账。Pimicotinib于2025年12月获中国NMPA批准上市，标志公司正式进入商业化阶段。",
+    "summary_en": "Abbisko (2256 HK) reported H1 2025 revenue of RMB 612M (+23% YoY) and net profit of ~RMB 328-330M (+59% YoY), driven by the USD 85M Merck option exercise fee. Pimicotinib received NMPA approval in December 2025, marking the company's transition to commercial stage."
+  },
+  "financials": {
+    "h1_2025": {
+      "revenue_rmb_m": 612,
+      "revenue_yoy_pct": 23,
+      "net_profit_rmb_m": 330,
+      "net_profit_yoy_pct": 59,
+      "adjusted_net_profit_rmb_m": 336,
+      "adjusted_net_profit_yoy_pct": 56,
+      "rd_expenses_rmb_m": 230,
+      "cash_rmb_b": 2.33
+    },
+    "fy2024": {
+      "revenue_rmb_m": 504,
+      "revenue_yoy_pct": 2544,
+      "net_profit_rmb_m": 28.3,
+      "adjusted_net_profit_rmb_m": 49.0,
+      "cash_rmb_b": 1.96,
+      "note": "Revenue driven by Merck USD 70M upfront; first year of profitability"
+    },
+    "fy2023": {
+      "revenue_rmb_m": 19,
+      "net_loss_rmb_m": -430,
+      "note": "Pre-licensing, R&D stage losses"
+    }
+  },
+  "key_metrics": {
+    "stock_price_hkd": 11.15,
+    "52w_high_hkd": 19.78,
+    "52w_low_hkd": 5.52,
+    "market_cap_hkd_b": 7.99,
+    "pe_ratio": 48.68,
+    "eps_hkd": 0.24,
+    "beta": 1.39,
+    "1y_return_pct": 84.91
+  },
+  "pipeline": {
+    "pimicotinib_absk021": {
+      "target": "CSF-1R",
+      "indication": "TGCT",
+      "stage": "Approved (China NMPA Dec 2025); NDA pending (US)",
+      "data": "Phase III MANEUVER: ORR 54.0% vs 3.2% placebo (p<0.0001); low discontinuation rate (2%); no cholestatic hepatotoxicity",
+      "partner": "Merck KGaA (global commercialization rights)",
+      "deal_value_usd_m": 605.5,
+      "royalties": "double-digit percentage"
+    },
+    "irpagratinib_absk011": {
+      "target": "FGFR4",
+      "indication": "HCC with FGF19 overexpression",
+      "stage": "Phase 2/3 registrational; first US patient dosed Feb 10, 2026",
+      "data": "Phase 2 ORR 50.0% (treatment-naive), 52.9% (prior ICI); median PFS 7.0+ months in combination with atezolizumab",
+      "designations": "CDE Breakthrough Therapy (May 2025), FDA Fast Track (Feb 2026)",
+      "note": "~30% of HCC tumors overexpress FGF19; potential first-in-class globally"
+    },
+    "fexagratinib_absk091": {
+      "target": "Pan-FGFR",
+      "indication": "FGFR-altered Urothelial Carcinoma",
+      "stage": "Phase 1/2",
+      "partner": "BeiGene (combination with tislelizumab)"
+    },
+    "absk131": {
+      "target": "PRMT5*MTA",
+      "indication": "MTAP-deleted solid tumors",
+      "stage": "Phase 1 FIH; dual IND (FDA + CDE)"
+    },
+    "absk141": {
+      "target": "KRAS G12D",
+      "indication": "Advanced solid tumors with KRAS G12D mutations",
+      "stage": "Phase 1/2 (FDA IND cleared Dec 2025)"
+    },
+    "total_pipeline": "22 drug candidates, 12 in clinical stage"
+  },
+  "catalysts": [
+    "FY2025 full-year results imminent (March 2026 board meeting announced)",
+    "Pimicotinib China commercial launch ramping (NMPA approved Dec 2025)",
+    "Irpagratinib Phase 2/3 enrollment ongoing (first US patient Feb 2026)",
+    "US NDA for pimicotinib expected 2026",
+    "Potential Merck development/commercial milestones from pimicotinib global program"
+  ],
+  "risks": [
+    "Revenue concentration: FY2024 and H1 2025 dominated by one-time Merck licensing payments",
+    "Commercial launch uncertainty: pimicotinib is for a rare disease (TGCT) with limited patient pool",
+    "Pipeline execution risk: irpagratinib Phase 3 success not guaranteed",
+    "Competition: vimseltinib (Ono Pharma) FDA-approved for TGCT"
+  ],
+  "thesis_impact": {
+    "rating_action": "Maintain BUY",
+    "rationale_cn": "和誉-B在默克合作驱动下实现业绩拐点，pimicotinib已获中国NMPA批准标志商业化阶段开启。Irpagratinib(FGFR4)进入注册性临床，有望成为全球首个获批FGFR4抑制剂。公司现金储备充足(23.3亿元人民币)，可支撑5年以上研发。维持增持评级，目标价32.5港元。",
+    "rationale_en": "Abbisko has reached an earnings inflection point driven by the Merck partnership, with pimicotinib now NMPA-approved marking commercial-stage transition. Irpagratinib (FGFR4) has entered registrational trials with potential first-in-class status globally. Strong cash position of RMB 2.33B supports 5+ years of R&D. Maintain BUY rating with TP HKD 32.5."
+  },
+  "sources": [
+    "HKEX FY2024 Annual Report (April 2025)",
+    "HKEX H1 2025 Interim Report (September 2025)",
+    "Merck Option Exercise PR (April 2025)",
+    "FierceBiotech (Merck KGaA pays USD 85M for global rights)",
+    "FDA Fast Track for Irpagratinib (February 2026)",
+    "NMPA Approval PR (December 2025)"
+  ]
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "ticker": "01876 HK",
+    "company_cn": "百威亚太",
+    "company_en": "Budweiser APAC",
+    "market": "hk",
+    "date": "2026-03-13",
+    "contact_role": ""
+  },
+  {
+    "ticker": "9858 HK",
+    "company_cn": "优然乳业",
+    "company_en": "China Youran Dairy Group Limited",
+    "market": "hk",
+    "date": "2026-03-30",
+    "contact_role": ""
+  },
+  {
+    "ticker": "9922 HK",
+    "company_cn": "九毛九",
+    "company_en": "Jiumaojiu International Holdings Limited",
+    "market": "hk",
+    "date": "2026-04-01",
+    "contact_role": ""
+  },
+  {
+    "ticker": "1112 HK",
+    "company_cn": "健合国际控股",
+    "company_en": "Health and Happiness (H&H) International Holdings",
+    "market": "hk",
+    "date": "2026-04-01",
+    "contact_role": ""
+  },
+  {
+    "ticker": "6690 HK",
+    "company_cn": "海尔智家",
+    "company_en": "Haier Smart Home Co., Ltd.",
+    "market": "hk",
+    "date": "2026-04-01",
+    "contact_role": ""
+  },
+  {
+    "ticker": "0288 HK",
+    "company_cn": "万洲国际",
+    "company_en": "WH Group Limited",
+    "market": "hk",
+    "date": "2026-04-02",
+    "contact_role": ""
+  },
+  {
+    "ticker": "2517 HK",
+    "company_cn": "锅圈食品",
+    "company_en": "Guoquan Food (Shanghai) Co., Ltd.",
+    "market": "hk",
+    "date": "2026-04-02",
+    "contact_role": ""
+  },
+  {
+    "ticker": "1318 HK",
+    "company_cn": "毛戈平",
+    "company_en": "Maogeping Cosmetics",
+    "market": "hk",
+    "date": "2026-04-08",
+    "contact_role": ""
+  },
+  {
+    "ticker": "ATAT HK",
+    "company_cn": "亚朵",
+    "company_en": "Atour Lifestyle",
+    "market": "hk",
+    "date": "2026-04-09",
+    "contact_role": ""
+  }
+]

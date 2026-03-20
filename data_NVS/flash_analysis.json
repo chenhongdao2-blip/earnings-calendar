@@ -1,0 +1,49 @@
+{
+  "company_name_cn": "诺华制药",
+  "company_name_en": "Novartis",
+  "ticker": "NVS",
+  "market": "us",
+
+  "title_en": "Patent Headwinds Fully Priced In; Late-Stage Pipeline Reshapes the Long-Term Growth Curve",
+  "title_cn": "专利悬崖压力已充分定价，后期管线重塑中长期增长曲线",
+
+  "bullets_en": [
+    {
+      "title": "Patent expiry risks largely priced in; late-stage pipeline becomes the core growth driver",
+      "detail": "We believe Novartis delivered a solid set of results in FY25. Full-year sales grew 8%, while core operating income increased 14% to USD 21.9bn, with core operating margin reaching 40.1% — achieving the company's long-term margin target two years ahead of schedule."
+    },
+    {
+      "title": "FY26 guidance reset reflects timing, not thesis; long-term growth framework remains intact",
+      "detail": "Novartis guided FY26 revenue growth modestly lower to low-single digits and explicitly highlighted pressure in 1H26 from U.S. declines in Entresto, nilotinib and other mature products. However, these headwinds are well anticipated and largely priced in."
+    },
+    {
+      "title": "Radioligand therapy and siRNA continue to outperform, driving the current growth monetisation phase",
+      "detail": "Pluvicto continues to significantly outperform expectations following the PSMAFore approval, with FY25 sales approaching USD 2bn. The mHSPC (PSMAddition) indication is expected to be approved in the U.S. in 2H26, setting the stage for rapid volume expansion."
+    },
+    {
+      "title": "Seven late-stage clinical readouts underpin long-term value creation; well suited for long-term capital allocation",
+      "detail": "Looking ahead, Novartis is positioned to deliver seven pivotal or registration-enabling readouts, including the Pelacarsen cardiovascular outcomes trial, multiple Remibrutinib studies across autoimmune and neurological indications."
+    }
+  ],
+
+  "bullets_cn": [
+    {
+      "title": "专利到期影响已充分定价，后期管线成为增长主线",
+      "detail": "我们认为诺华25年交出了一份稳健的答卷。全年销售额增长8%，核心营业收入增长14%至219亿美元，核心利润率达40.1%，提前两年达成目标。尽管26年受诺欣妥（Entresto）专利到期等因素影响，收入指引略微下调，但26年即将发布的7项关键III期临床读数将成为公司至30年发展的增长主线"
+    },
+    {
+      "title": "FY26 指引下调更多反映业绩节奏变化，中长期增长框架保持不变",
+      "detail": "公司将FY26收入指引小幅下调至低个位数增长，并明确26H1将受美国诺欣妥、尼洛替尼等成熟产品下滑影响，但相关压力已被市场充分预期。与此同时，公司重申2025–30年5–6%的收入复合增长目标，整体增长路径呈现前低后高特征，中长期增长逻辑未发生实质变化"
+    },
+    {
+      "title": "核药+小核酸持续超预期，构成当前增长兑现阶段的确定性引擎",
+      "detail": "Pluvicto受益于PSMAFore获批，25年收入接近20亿美元并显著超预期，mHSPC（PSMAddition）适应症有望于26H2在美国获批并快速放量；Leqvio延续高增长，全年收入同比增长57%。两大平台在产品渗透率、产能与适应症扩展上均具备清晰放量路径，是支撑诺华26–28年增长的核心引擎"
+    },
+    {
+      "title": "7项后期关键临床读出奠定长期价值，适合长线资金配置",
+      "detail": "未来公司将迎来包括Pelacarsen心血管结局研究、Remibrutinib在多项自身免疫及神经系统适应症中的关键性研究、Avidity技术平台下首个肌肉递送小核酸药物，以及Kisqali在乳腺癌新辅助治疗人群中的适应症拓展在内的7项关键临床三期或注册级别读出"
+    }
+  ],
+
+  "charts": []
+}

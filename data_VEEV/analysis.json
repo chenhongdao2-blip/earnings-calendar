@@ -1,0 +1,174 @@
+{
+  "company_name_cn": "Veeva Systems",
+  "company_name_en": "Veeva Systems",
+  "ticker": "VEEV",
+  "rating": "Buy",
+  "target_price": "351.0",
+  "industry": "Healthcare IT / Life Sciences SaaS",
+  "source": "ai-research",
+  "cms_vs_market_cn": "我们认为 Veeva (VEEV) Q4 FY26 业绩超预期及强劲的 FY27 指引，验证了其在生命科学 SaaS 领域的绝对统治力。尽管市场此前对 Vault CRM 迁移存在留存率担忧，但 125+ 客户的成功上线及前 20 大药企中 10 家的承诺采用，大幅消除了这一悬念。凭借核心订阅收入 17% 的 YoY 增长和 44.9% 的 Non-GAAP 营业利润率，Veeva 再次展现了完美的 \"Rule of 40\" 标杆级表现。我们看好其 AI Agentic 产品的代币化定价（token-based pricing）在 FY28 及以后的货币化潜力。 CMS 观点: 我们认为，市场之前过分放大了 Salesforce Life Sciences 对 Veeva 的竞争威胁。在高度监管的生命科学行业，切换核心 CRM/R&D 系统的转换成本（Switching Cost）极高。Veeva 已经深深嵌入了药企的工作流（Workflow Integration），这构成了极宽的护城河。 市场共识: Q3 财报后的抛售反映了部分投资者的担忧：即在 Salesforce 的强力进攻和宏观 IT 预算收紧下，Veeva 的客户留存率可能会破防，从而影响 2030 年 $6B 的长期目标。",
+  "cms_vs_market_en": "We believe Veeva's (VEEV) Q4 FY26 earnings beat and robust FY27 guidance reaffirm its undisputed dominance in the life sciences SaaS vertical. While the market previously harbored concerns regarding customer retention during the Vault CRM migration, the successful go-live of 125+ customers and commitments from 10 of the top 20 global biopharma companies have largely de-risked this transition. Driven by 17% YoY growth in subscription revenue and a 44.9% Non-GAAP operating margin, Veeva continues to operate as a best-in-class \"Rule of 40\" compounder. We are optimistic about the long-term monetization optionality of its token-based AI Agentic products launching in FY27. CMS 观点: 我们认为，市场之前过分放大了 Salesforce Life Sciences 对 Veeva 的竞争威胁。在高度监管的生命科学行业，切换核心 CRM/R&D 系统的转换成本（Switching Cost）极高。Veeva 已经深深嵌入了药企的工作流（Workflow Integration），这构成了极宽的护城河。 市场共识: Q3 财报后的抛售反映了部分投资者的担忧：即在 Salesforce 的强力进攻和宏观 IT 预算收紧下，Veeva 的客户留存率可能会破防，从而影响 2030 年 $6B 的长期目标。",
+  "headline_cn": {
+    "headers": [
+      "指标",
+      "实际值",
+      "一致预期",
+      "差异",
+      "评价"
+    ],
+    "rows": [
+      [
+        "总营业收入",
+        "$836.0M",
+        "$810.67M",
+        "+3.1%",
+        "超预期"
+      ],
+      [
+        "订阅收入",
+        "$707.7M",
+        "—",
+        "+16% YoY",
+        "符合"
+      ],
+      [
+        "Non-GAAP每股盈利",
+        "$2.06",
+        "$1.94",
+        "+6.2%",
+        "超预期"
+      ],
+      [
+        "Non-GAAP营业利润率",
+        "43.8%",
+        "—",
+        "—",
+        "强劲"
+      ]
+    ]
+  },
+  "headline_en": {
+    "headers": [
+      "Metric",
+      "Actual",
+      "Consensus",
+      "Variance",
+      "Assessment"
+    ],
+    "rows": [
+      [
+        "Total Revenue",
+        "$836.0M",
+        "$810.67M",
+        "+3.1%",
+        "Beat"
+      ],
+      [
+        "Subscription Rev",
+        "$707.7M",
+        "—",
+        "+16% YoY",
+        "In-line"
+      ],
+      [
+        "Non-GAAP EPS",
+        "$2.06",
+        "$1.94",
+        "+6.2%",
+        "Beat"
+      ],
+      [
+        "Non-GAAP Op Margin",
+        "43.8%",
+        "—",
+        "—",
+        "Strong"
+      ]
+    ]
+  },
+  "segment_analysis_cn": [
+    "R&D and Quality Solutions 订阅: 全年收入达 $1,426.6M，依然是公司最大的增长引擎，客户数达到 1,196 家，主要受临床数据管理系统（CDMS）和 RTSM 在头部药企标准化的推动。",
+    "Commercial Solutions 订阅: 全年收入 $1,257.6M，客户数 767 家，Vault CRM 迁移进展顺利是核心亮点。",
+    "Professional Services: 全年收入 $511.1M，主要受各类软件系统实施和数据迁移需求支撑。"
+  ],
+  "segment_analysis_en": [
+    "R&D and Quality Solutions Subscription: FY26 revenue reached $1,426.6M, remaining the primary growth engine with 1,196 customers, driven by the standardization of CDMS and RTSM among top pharma clients.",
+    "Commercial Solutions Subscription: FY26 revenue was $1,257.6M with 767 customers, highlighted by the smooth execution of the Vault CRM migration.",
+    "Professional Services: FY26 revenue stood at $511.1M, supported by steady demand for system implementation and data migration services."
+  ],
+  "margin_analysis_cn": [
+    "全年 Non-GAAP 营业利润率达到 44.9%，稳居 SaaS 行业第一梯队。高利润率主要得益于高续费率（极低的获客成本）以及研发平台化的规模效应。"
+  ],
+  "margin_analysis_en": [
+    "FY26 Non-GAAP operating margin achieved 44.9%, cementing Veeva's position in the top tier of the SaaS industry. This exceptional profitability is primarily driven by high retention rates (resulting in minimal CAC) and economies of scale from its unified R&D platform."
+  ],
+  "guidance_cn": [
+    "FY2027 全年总营收指引为 $3,585M - $3,600M（隐含约 13% 的同比增速），Non-GAAP 营业利润约 $1,590M，Non-GAAP EPS 约 $8.85。同时，管理层重申了到 2030 年实现 $6B 收入的长期目标。Q1 FY27 营收指引中枢 $856.5M 高于市场预期。"
+  ],
+  "guidance_en": [
+    "Management initiated FY2027 total revenue guidance at $3,585M - $3,600M (implying ~13% YoY growth), with Non-GAAP operating income of ~$1,590M and Non-GAAP EPS of ~$8.85. The company also reiterated its long-term target of reaching a $6B revenue run rate by 2030. Q1 FY27 revenue guidance midpoint of $856.5M came in ahead of consensus."
+  ],
+  "commentary_cn": [
+    "Vault CRM 的采用速度超出预期，排除了之前市场对客户流失给 Salesforce 的担忧。",
+    "关于 AI 战略，管理层宣布 FY27 将在每个产品线推出 AI agents，采用 token-based 定价模式，但务实地指出这在 FY27 暂不会对财务产生重大影响，主要作为长期的增长看涨期权。",
+    "强调了增加 CRO 渠道赋能（CRO channel enablement）以抢占基于单项临床试验（study-by-study）的长尾市场。"
+  ],
+  "commentary_en": [
+    "The adoption pace of Vault CRM has exceeded expectations, effectively dispelling previous market concerns regarding potential churn to Salesforce Life Sciences.",
+    "On the AI strategy front, management announced the rollout of AI agents across every product line in FY27 utilizing a token-based pricing model. However, they pragmatically noted that this will not have a material financial impact in FY27, positioning it instead as a long-term growth call option.",
+    "Highlighted the strategic focus on increasing CRO channel enablement to capture the long-tail market of study-by-study business."
+  ],
+  "valuation_cn": [
+    "财报发布后股价强劲反弹，显示市场正在对 CRM 迁移风险进行重新定价（de-risking）。考虑到其卓越的自由现金流生成能力（FY26 OCF 达 $1.4B）和行业无可替代的地位，当前回调后的估值水平具有较高的安全边际。我们维持长线买入评级。"
+  ],
+  "valuation_en": [
+    "The strong post-earnings stock rally indicates that the market is actively de-risking the CRM migration narrative. Given its exceptional free cash flow generation capabilities (FY26 OCF of $1.4B) and irreplaceable industry positioning, the current valuation following the YTD pullback offers a substantial margin of safety. We maintain our long-term Buy rating."
+  ],
+  "highlights_cn": [
+    "Vault CRM 迁移风险出清：125+ 客户上线，前 20 大药企中 10 家已承诺采用。",
+    "Rule of 40 典范：FY26 收入增长 16% + Non-GAAP 营业利润率 44.9% = 60.9%，远超 40 门槛。",
+    "AI 定价模式初现：全面引入 token-based AI Agent，为 FY28+ 打开新的 ARPU 扩张空间。"
+  ],
+  "highlights_en": [
+    "Vault CRM Migration De-risked: 125+ customers live, with commitments from 10 of the top 20 biopharma companies.",
+    "Rule of 40 Masterclass: FY26 revenue growth of 16% + Non-GAAP operating margin of 44.9% = 60.9%, far exceeding the benchmark.",
+    "Emerging AI Monetization: Rollout of token-based AI Agents across all products, unlocking potential ARPU expansion for FY28 and beyond."
+  ],
+  "forecast": {
+    "revenue": {
+      "FY25A": "2,363",
+      "FY26A": "3,195",
+      "FY27E": "3,592",
+      "FY28E": "4,050",
+      "FY29E": "4,536"
+    },
+    "revenue_growth": {
+      "FY25A": "9.7%",
+      "FY26A": "16.0%",
+      "FY27E": "12.4%",
+      "FY28E": "12.7%",
+      "FY29E": "12.0%"
+    },
+    "net_income": {
+      "FY25A": "854",
+      "FY26A": "1,320",
+      "FY27E": "1,442",
+      "FY28E": "1,626",
+      "FY29E": "1,821"
+    },
+    "eps": {
+      "FY25A": "5.30",
+      "FY26A": "8.10",
+      "FY27E": "8.85",
+      "FY28E": "9.98",
+      "FY29E": "11.18"
+    },
+    "pe": {
+      "FY25A": "36.9x",
+      "FY26A": "24.1x",
+      "FY27E": "22.1x",
+      "FY28E": "19.6x",
+      "FY29E": "17.5x"
+    }
+  }
+}

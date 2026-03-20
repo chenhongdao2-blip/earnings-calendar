@@ -1,0 +1,58 @@
+{
+  "ticker": "3998HK",
+  "market": "hk",
+  "date": "2026-03-19",
+  "stock_price": 4.13,
+  "stock_price_fmt": "4.13",
+  "high_52w": 5.3,
+  "low_52w": 3.3,
+  "market_cap": "47998496768",
+  "avg_daily_turnover": 150348566.54,
+  "avg_daily_turnover_fmt": "150.35M",
+  "performance": {
+    "1m": -13.96,
+    "6m": -9.01,
+    "12m": 6.12
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.49,
+    "6m": -3.91,
+    "12m": 2.97
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "高德康",
+      "name_en": "Gao Dekang",
+      "pct": 56.99
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 5.12
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 2.76
+    },
+    {
+      "name_cn": "摩根大通",
+      "name_en": "JPMorgan Chase & Co.",
+      "pct": 2.15
+    }
+  ]
+}

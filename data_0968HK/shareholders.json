@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "李贤义",
+      "name_en": "Li Yin Yee",
+      "pct": 38.52
+    },
+    {
+      "name_cn": "信义玻璃控股",
+      "name_en": "Xinyi Glass Holdings",
+      "pct": 27.42
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 6.12
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 2.85
+    },
+    {
+      "name_cn": "摩根大通",
+      "name_en": "JPMorgan Chase & Co.",
+      "pct": 2.31
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

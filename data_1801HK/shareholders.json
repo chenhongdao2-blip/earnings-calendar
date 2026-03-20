@@ -1,0 +1,26 @@
+{
+  "holders": [
+    {
+      "name": "VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund",
+      "pct": 1.33
+    },
+    {
+      "name": "VANGUARD Intl Eqy. INDEX Fd.S-Vanguard Emerging Markets Stock Index Fd",
+      "pct": 1.22
+    },
+    {
+      "name": "EuroPacific Growth Fund-EUPAC Fund",
+      "pct": 1.16
+    },
+    {
+      "name": "iShares, Inc.-iShares Core MSCI Emerging Markets ETF",
+      "pct": 0.86
+    },
+    {
+      "name": "New World Fund Inc",
+      "pct": 0.79
+    }
+  ],
+  "source": "yfinance",
+  "incomplete": false
+}

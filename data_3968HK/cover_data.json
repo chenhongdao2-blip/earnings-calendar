@@ -1,0 +1,58 @@
+{
+  "ticker": "3968HK",
+  "market": "hk",
+  "date": "2026-03-19",
+  "stock_price": 48.96,
+  "stock_price_fmt": "48.96",
+  "high_52w": 53.32,
+  "low_52w": 37.44,
+  "market_cap": "1234763644928",
+  "avg_daily_turnover": 722726937.81,
+  "avg_daily_turnover_fmt": "722.73M",
+  "performance": {
+    "1m": -0.04,
+    "6m": 7.08,
+    "12m": 3.7
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.49,
+    "6m": -3.91,
+    "12m": 2.97
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "招商局集团",
+      "name_en": "China Merchants Group",
+      "pct": 26.34
+    },
+    {
+      "name_cn": "中国远洋海运集团",
+      "name_en": "China COSCO Shipping Corp.",
+      "pct": 5.07
+    },
+    {
+      "name_cn": "安邦保险集团",
+      "name_en": "Anbang Insurance Group",
+      "pct": 10.72
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 25.68
+    }
+  ]
+}

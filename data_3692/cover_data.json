@@ -1,0 +1,58 @@
+{
+  "ticker": "3692",
+  "market": "hk",
+  "date": "2026-03-10",
+  "stock_price": 34.26,
+  "stock_price_fmt": "34.26",
+  "high_52w": 44.22,
+  "low_52w": 17.86,
+  "market_cap": "203708416000",
+  "avg_daily_turnover": 280446418.09,
+  "avg_daily_turnover_fmt": "280.45M",
+  "performance": {
+    "1m": -7.6,
+    "6m": -10.78,
+    "12m": 89.32
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.41,
+    "6m": -0.39,
+    "12m": 8.63
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "HANSOH PHARMA",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "钟慧娟（通过Bravo VI Limited）",
+      "name_en": "Zhong Huijuan (via Bravo VI Limited)",
+      "pct": 67.97
+    },
+    {
+      "name_cn": "Capital Research and Management Company",
+      "name_en": "Capital Research and Management Company",
+      "pct": 2.15
+    },
+    {
+      "name_cn": "贝莱德集团",
+      "name_en": "BlackRock, Inc.",
+      "pct": 1.85
+    },
+    {
+      "name_cn": "富达国际",
+      "name_en": "FIL Limited (Fidelity International)",
+      "pct": 1.42
+    }
+  ]
+}

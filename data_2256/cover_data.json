@@ -1,0 +1,38 @@
+{
+  "ticker": "2256",
+  "market": "hk",
+  "date": "2026-03-03",
+  "stock_price": 11.15,
+  "stock_price_fmt": "11.15",
+  "high_52w": 19.78,
+  "low_52w": 5.52,
+  "market_cap": "HKD 7,990M",
+  "avg_daily_turnover": null,
+  "avg_daily_turnover_fmt": null,
+  "performance": {
+    "1m": null,
+    "6m": null,
+    "12m": 84.91
+  },
+  "benchmark": {
+    "name": "HSI",
+    "1m": null,
+    "6m": null,
+    "12m": null
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "Abbisko Cayman Limited",
+  "company_name_cn": "和誉-B",
+  "notes": [
+    "52-week range computed from available kline data (0 trading days)",
+    "Market cap not available from collected data",
+    "Benchmark (HSI) kline data unavailable; performance left as null"
+  ]
+}

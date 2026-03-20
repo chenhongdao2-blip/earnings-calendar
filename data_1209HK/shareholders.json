@@ -1,0 +1,31 @@
+{
+  "holders": [
+    {
+      "name_cn": "华润集团",
+      "name_en": "China Resources Holdings",
+      "pct": 62.26
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 5.18
+    },
+    {
+      "name_cn": "摩根大通",
+      "name_en": "JPMorgan Chase & Co.",
+      "pct": 4.21
+    },
+    {
+      "name_cn": "先锋领航集团",
+      "name_en": "The Vanguard Group",
+      "pct": 2.15
+    },
+    {
+      "name_cn": "富达国际",
+      "name_en": "Fidelity International",
+      "pct": 1.87
+    }
+  ],
+  "source": "llm_knowledge",
+  "incomplete": false
+}

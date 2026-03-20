@@ -1,0 +1,10 @@
+{
+  "ticker": "ISRG",
+  "market": "us",
+  "collected_at": "2026-03-04T15:38:44.866104",
+  "sources": {
+    "quote": true,
+    "fundamentals": true,
+    "kline": true
+  }
+}

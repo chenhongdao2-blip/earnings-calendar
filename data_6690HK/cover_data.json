@@ -1,0 +1,58 @@
+{
+  "ticker": "6690HK",
+  "market": "hk",
+  "date": "2026-03-19",
+  "stock_price": 24.62,
+  "stock_price_fmt": "24.62",
+  "high_52w": 28.2,
+  "low_52w": 18.14,
+  "market_cap": "251533262848",
+  "avg_daily_turnover": 327108749.04,
+  "avg_daily_turnover_fmt": "327.11M",
+  "performance": {
+    "1m": -10.74,
+    "6m": -6.99,
+    "12m": -3.91
+  },
+  "benchmark": {
+    "name": "HSI",
+    "name_cn": "恒生指数",
+    "name_en": "HSI",
+    "1m": -4.49,
+    "6m": -3.91,
+    "12m": 2.97
+  },
+  "analyst": {
+    "name_cn": "陈铸鸿",
+    "name_en": "Jonah Chen",
+    "title": "PhD",
+    "phone": "+852 3189 6354",
+    "email": "jonahchen@cmschina.com.hk",
+    "sfc_ce_no": ""
+  },
+  "company_name_en": "",
+  "company_name_cn": "",
+  "notes": [],
+  "shareholders": [
+    {
+      "name_cn": "海尔集团",
+      "name_en": "Haier Group Corp.",
+      "pct": 26.28
+    },
+    {
+      "name_cn": "海尔卡奥斯",
+      "name_en": "Haier COSMOPlat",
+      "pct": 7.65
+    },
+    {
+      "name_cn": "香港中央结算有限公司",
+      "name_en": "HKSCC Nominees Limited",
+      "pct": 30.12
+    },
+    {
+      "name_cn": "贝莱德",
+      "name_en": "BlackRock Inc.",
+      "pct": 3.45
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "price": 15.91,
+  "currency": "HKD",
+  "market_cap": 285967122432,
+  "volume": 25307426,
+  "high_52w": 16.6,
+  "low_52w": 9.8,
+  "pe_ratio": 4.48169,
+  "pb_ratio": 0.932625,
+  "dividend_yield": 10.69,
+  "name": "COSCO SHIP HOLD",
+  "source": "yfinance"
+}
