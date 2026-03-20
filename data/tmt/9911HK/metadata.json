@@ -1,0 +1,10 @@
+{
+  "ticker": "9911HK",
+  "market": "hk",
+  "company_cn": "赤子城",
+  "company_en": "Newborn Town",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "9899HK",
+  "market": "hk",
+  "company_cn": "云音乐",
+  "company_en": "Cloud Music",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "9922HK",
+  "market": "hk",
+  "company_cn": "九毛九",
+  "company_en": "Jiumaojiu",
+  "sector": "consumer",
+  "industry": "Consumer Discretionary",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

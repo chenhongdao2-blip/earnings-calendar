@@ -1,0 +1,10 @@
+{
+  "ticker": "UBER",
+  "market": "us",
+  "company_cn": "Uber",
+  "company_en": "Uber",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "1024HK",
+  "market": "hk",
+  "company_cn": "快手",
+  "company_en": "Kuaishou",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

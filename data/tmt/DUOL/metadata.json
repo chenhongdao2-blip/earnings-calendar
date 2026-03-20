@@ -1,0 +1,10 @@
+{
+  "ticker": "DUOL",
+  "market": "us",
+  "company_cn": "多邻国",
+  "company_en": "Duolingo",
+  "sector": "tmt",
+  "industry": "EDUCATION",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "NTES",
+  "market": "us",
+  "company_cn": "网易",
+  "company_en": "NetEase",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

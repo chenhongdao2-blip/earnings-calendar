@@ -1,0 +1,10 @@
+{
+  "ticker": "ATAT",
+  "market": "us",
+  "company_cn": "亚朵",
+  "company_en": "Atour Lifestyle",
+  "sector": "consumer",
+  "industry": "Consumer Discretionary",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

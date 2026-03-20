@@ -1,0 +1,10 @@
+{
+  "ticker": "GOTU",
+  "market": "us",
+  "company_cn": "高途",
+  "company_en": "GOTU",
+  "sector": "tmt",
+  "industry": "EDUCATION",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

@@ -1,0 +1,10 @@
+{
+  "ticker": "175HK",
+  "market": "hk",
+  "company_cn": "吉利汽车",
+  "company_en": "Geely Automobile",
+  "sector": "automotive",
+  "industry": "Auto & Auto Parts",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

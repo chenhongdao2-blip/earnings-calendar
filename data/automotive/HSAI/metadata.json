@@ -1,0 +1,10 @@
+{
+  "ticker": "HSAI",
+  "market": "us",
+  "company_cn": "禾赛科技",
+  "company_en": "Hesai ",
+  "sector": "automotive",
+  "industry": "Auto & Auto Parts",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

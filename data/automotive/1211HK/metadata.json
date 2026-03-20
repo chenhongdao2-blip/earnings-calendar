@@ -1,0 +1,10 @@
+{
+  "ticker": "1211HK",
+  "market": "hk",
+  "company_cn": "比亚迪股份",
+  "company_en": "BYD",
+  "sector": "automotive",
+  "industry": "Auto & Auto Parts",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

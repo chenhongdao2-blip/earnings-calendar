@@ -1,0 +1,10 @@
+{
+  "ticker": "BILI",
+  "market": "us",
+  "company_cn": "哔哩哔哩",
+  "company_en": "Bilibili",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

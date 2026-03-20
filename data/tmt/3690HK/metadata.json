@@ -1,0 +1,10 @@
+{
+  "ticker": "3690HK",
+  "market": "hk",
+  "company_cn": "美团",
+  "company_en": "Meituan",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

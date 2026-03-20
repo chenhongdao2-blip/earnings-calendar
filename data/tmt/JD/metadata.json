@@ -1,0 +1,10 @@
+{
+  "ticker": "JD",
+  "market": "us",
+  "company_cn": "京东",
+  "company_en": "JD.com",
+  "sector": "tmt",
+  "industry": "TMT",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

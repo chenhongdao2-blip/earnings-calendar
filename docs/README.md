@@ -24,15 +24,18 @@ automotive_ndr/          # Automotive NDR calendar and data
 ### Data Organization
 ```
 data/
-├── healthcare/          # VEEV, HCM, LLY, NVS, ISRG, 1801HK (6 companies)
-├── consumer/            # 0300HK, 3998HK, 6690HK (3 HK stocks)
-├── financials/          # 3968HK (1 HK stock)
-├── energy/              # 1088HK (1 HK stock)
-├── industrials/         # 0968HK, 1919HK (2 HK stocks)
-├── real_estate/         # 1209HK (1 HK stock)
-├── automotive/          # (empty, ready for additions)
+├── healthcare/          # Pharma, biotech, medical devices (28 companies)
+├── consumer/            # Food, retail, apparel, home appliances (20 companies)
+├── automotive/          # Auto OEMs, parts, autonomous driving (18 companies)
+├── tmt/                 # Tech, media, telecom, education (32 companies)
+├── financials/          # Banking and financial services (1 company)
+├── energy/              # Coal, oil & gas, energy resources (1 company)
+├── industrials/         # Solar, shipping, manufacturing (2 companies)
+├── real_estate/         # Property management and development (1 company)
 └── others/              # A-share and unclassified stocks (7 companies)
 ```
+
+**Total: 110 companies** across 9 sectors
 
 **Backward compatibility:** Symlinks `data_TICKER/` point to new sector locations.
 
@@ -142,36 +145,42 @@ See [`workflows/README.md`](./workflows/README.md) for detailed documentation.
 
 ## Sector Classifications
 
-### Healthcare
+### Healthcare (28 companies)
 Pharma, biotech, medical devices, healthcare IT
 - **US**: VEEV (Veeva Systems), HCM (Hutchmed), LLY (Eli Lilly), NVS (Novartis), ISRG (Intuitive Surgical)
-- **HK**: 1801HK (Innovent Biologics - 信达生物)
+- **HK**: 1801HK (Innovent Biologics - 信达生物), 241HK (阿里健康), 2506HK (讯飞医疗), 2661HK (轻松健康), and 24 more
 
-### Consumer
+### Consumer (20 companies)
 Food & beverage, retail, apparel, home appliances
-- **HK**: 0300HK (Midea Group - 美的集团), 3998HK (Bosideng - 波司登), 6690HK (Haier Smarthome - 海尔智家)
+- **HK**: 0300HK (Midea Group - 美的集团), 1876HK (百威亚太), 2020HK (安踏体育), 2331HK (李宁), 3998HK (Bosideng - 波司登), 6690HK (Haier Smarthome - 海尔智家), and 14 more
 
-### Financials
+### Automotive (18 companies)
+Auto OEMs, parts, autonomous driving
+- **HK**: 1211HK (比亚迪股份), 2015HK (理想汽车), 175HK (吉利汽车), 2333HK (长城汽车), 425HK (敏实集团), and 8 more
+- **US**: TSLA (特斯拉), HSAI (禾赛科技), PONY (小马智行)
+
+### TMT (32 companies)
+Technology, media, telecom, education
+- **US**: META, NFLX (Netflix), DUOL (多邻国), EDU (新东方), DAO (有道), and 7 more
+- **HK**: 700HK (腾讯控股), 9888HK (百度), 1024HK (快手), 9618HK (京东), and 18 more
+
+### Financials (1 company)
 Banking and financial services
 - **HK**: 3968HK (CM Bank - 招商银行)
 
-### Energy
+### Energy (1 company)
 Coal, oil & gas, energy resources
 - **HK**: 1088HK (China Shenhua - 中国神华)
 
-### Industrials
+### Industrials (2 companies)
 Solar, shipping, manufacturing
 - **HK**: 0968HK (Xinyi Solar - 信义光能), 1919HK (COSCO Ship Hold - 中远海控)
 
-### Real Estate
+### Real Estate (1 company)
 Property management and development
 - **HK**: 1209HK (China Resources Mixc - 华润万象生活)
 
-### Automotive
-Auto OEMs, parts, autonomous driving
-- (To be added)
-
-### Others
+### Others (7 companies)
 A-share stocks and unclassified companies
 - **A-share**: 0013, 1177, 1801, 2005, 2256, 3692, VEEV1
 

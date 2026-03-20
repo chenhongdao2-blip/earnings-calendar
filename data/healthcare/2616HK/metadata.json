@@ -1,0 +1,10 @@
+{
+  "ticker": "2616HK",
+  "market": "hk",
+  "company_cn": "基石药业",
+  "company_en": "CStone Pharmaceuticals",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

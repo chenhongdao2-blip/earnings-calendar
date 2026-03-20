@@ -1,0 +1,10 @@
+{
+  "ticker": "TAL",
+  "market": "us",
+  "company_cn": "好未来",
+  "company_en": "TAL",
+  "sector": "tmt",
+  "industry": "EDUCATION",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

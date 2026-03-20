@@ -1,0 +1,10 @@
+{
+  "ticker": "1981HK",
+  "market": "hk",
+  "company_cn": "华夏视听教育",
+  "company_en": "Cathay Media and Education",
+  "sector": "tmt",
+  "industry": "EDUCATION",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

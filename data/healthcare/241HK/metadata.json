@@ -1,0 +1,10 @@
+{
+  "ticker": "241HK",
+  "market": "hk",
+  "company_cn": "阿里健康",
+  "company_en": "ALI HEALTH",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

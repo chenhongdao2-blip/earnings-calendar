@@ -1,0 +1,10 @@
+{
+  "ticker": "9880HK",
+  "market": "hk",
+  "company_cn": "优必选",
+  "company_en": "UBTECH",
+  "sector": "automotive",
+  "industry": "Auto & Auto Parts",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

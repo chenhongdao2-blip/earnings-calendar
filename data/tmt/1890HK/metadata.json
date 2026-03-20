@@ -1,0 +1,10 @@
+{
+  "ticker": "1890HK",
+  "market": "hk",
+  "company_cn": "中国科培",
+  "company_en": "China Kepei",
+  "sector": "tmt",
+  "industry": "EDUCATION",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

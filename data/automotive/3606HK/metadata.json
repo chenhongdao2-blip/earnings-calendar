@@ -1,0 +1,10 @@
+{
+  "ticker": "3606HK",
+  "market": "hk",
+  "company_cn": "福耀玻璃",
+  "company_en": "Fuyao Glass",
+  "sector": "automotive",
+  "industry": "Auto & Auto Parts",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

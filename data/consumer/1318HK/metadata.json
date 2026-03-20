@@ -1,0 +1,10 @@
+{
+  "ticker": "1318HK",
+  "market": "hk",
+  "company_cn": "毛戈平",
+  "company_en": "Mapgeping Cosmetics",
+  "sector": "consumer",
+  "industry": "Consumer Discretionary",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

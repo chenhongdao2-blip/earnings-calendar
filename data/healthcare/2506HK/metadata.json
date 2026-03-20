@@ -1,0 +1,10 @@
+{
+  "ticker": "2506HK",
+  "market": "hk",
+  "company_cn": "讯飞医疗",
+  "company_en": "Xunfei Healthcare Tech",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

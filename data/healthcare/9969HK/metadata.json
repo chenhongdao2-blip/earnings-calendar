@@ -1,0 +1,10 @@
+{
+  "ticker": "9969HK",
+  "market": "hk",
+  "company_cn": "诺诚健华",
+  "company_en": "InnoCare Pharma",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

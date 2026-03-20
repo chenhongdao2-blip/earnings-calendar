@@ -1,0 +1,10 @@
+{
+  "ticker": "9868HK",
+  "market": "hk",
+  "company_cn": "小鹏汽车",
+  "company_en": "Xpeng Inc",
+  "sector": "automotive",
+  "industry": "Auto & Auto Parts",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

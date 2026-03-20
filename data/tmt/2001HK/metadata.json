@@ -1,0 +1,10 @@
+{
+  "ticker": "2001HK",
+  "market": "hk",
+  "company_cn": "新高教",
+  "company_en": "China New Higher",
+  "sector": "tmt",
+  "industry": "EDUCATION",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}

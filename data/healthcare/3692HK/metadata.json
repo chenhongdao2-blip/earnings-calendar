@@ -1,0 +1,10 @@
+{
+  "ticker": "3692HK",
+  "market": "hk",
+  "company_cn": "翰森制药",
+  "company_en": "Hansoh",
+  "sector": "healthcare",
+  "industry": "Healthcare",
+  "source": "excel_import",
+  "created_at": "2026-03-20"
+}
