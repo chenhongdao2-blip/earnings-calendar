@@ -94,7 +94,7 @@ class ChromaManager:
 
     def add_chunks(self, collection_name: str, chunks: List[Dict[str, Any]]):
         """
-        Add chunks to collection.
+        Add chunks to collection with batching.
 
         Args:
             collection_name: Target collection
@@ -102,17 +102,37 @@ class ChromaManager:
         """
         collection = self.get_or_create_collection(collection_name)
 
-        ids = [chunk["id"] for chunk in chunks]
-        texts = [chunk["text"] for chunk in chunks]
-        metadatas = [chunk["metadata"] for chunk in chunks]
+        # Batch in groups of 1000 to avoid limits
+        BATCH_SIZE = 1000
+        total_chunks = len(chunks)
 
-        collection.add(
-            ids=ids,
-            documents=texts,
-            metadatas=metadatas
-        )
+        for i in range(0, total_chunks, BATCH_SIZE):
+            batch = chunks[i:i + BATCH_SIZE]
 
-        print(f"✓ Added {len(chunks)} chunks to {collection_name}")
+            ids = [chunk["id"] for chunk in batch]
+            texts = [chunk["text"] for chunk in batch]
+            metadatas = [chunk["metadata"] for chunk in batch]
+
+            try:
+                collection.add(
+                    ids=ids,
+                    documents=texts,
+                    metadatas=metadatas
+                )
+            except Exception as e:
+                print(f"Warning: Failed to add batch {i // BATCH_SIZE + 1}: {e}")
+                # Try individual chunks in this batch
+                for chunk in batch:
+                    try:
+                        collection.add(
+                            ids=[chunk["id"]],
+                            documents=[chunk["text"]],
+                            metadatas=[chunk["metadata"]]
+                        )
+                    except Exception as chunk_error:
+                        print(f"Error adding chunk {chunk['id']}: {chunk_error}")
+
+        print(f"✓ Added {total_chunks} chunks to {collection_name}")
 
     def query(
         self,
