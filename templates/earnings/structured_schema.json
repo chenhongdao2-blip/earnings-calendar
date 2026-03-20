@@ -1,0 +1,52 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Earnings Call Structured Data",
+  "type": "object",
+  "required": ["metadata", "financials"],
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "required": ["ticker", "company_cn", "company_en", "date", "period"],
+      "properties": {
+        "ticker": {"type": "string"},
+        "company_cn": {"type": "string"},
+        "company_en": {"type": "string"},
+        "date": {"type": "string", "format": "date"},
+        "period": {"type": "string"},
+        "event_type": {"type": "string", "enum": ["earnings_call", "results_announcement"]}
+      }
+    },
+    "financials": {
+      "type": "object",
+      "properties": {
+        "revenue": {
+          "type": "object",
+          "properties": {
+            "value": {"type": "number"},
+            "currency": {"type": "string"},
+            "yoy_growth": {"type": "number"},
+            "vs_consensus": {"type": "number"}
+          }
+        }
+      }
+    },
+    "pipeline": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["asset", "target"],
+        "properties": {
+          "asset": {"type": "string"},
+          "asset_en": {"type": "string"},
+          "target": {"type": "string"},
+          "modality": {"type": "string"},
+          "indications": {"type": "array"}
+        }
+      }
+    },
+    "catalysts": {"type": "array"},
+    "qa_themes": {"type": "array"},
+    "key_risks": {"type": "array"},
+    "our_takeaways": {"type": "array"}
+  }
+}

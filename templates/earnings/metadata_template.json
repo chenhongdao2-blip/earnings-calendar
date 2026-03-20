@@ -1,0 +1,30 @@
+{
+  "event": {
+    "date": "{date}",
+    "time": "{time}",
+    "type": "earnings_call",
+    "period": "{period}",
+    "language": "中文"
+  },
+  "participants": {
+    "company": [],
+    "analysts": []
+  },
+  "recording": {
+    "audio_file": null,
+    "duration_minutes": null,
+    "transcript_source": "manual"
+  },
+  "reports_generated": {
+    "flash": {
+      "cn": null,
+      "en": null,
+      "generated_at": null
+    },
+    "formal": {
+      "cn": null,
+      "en": null,
+      "generated_at": null
+    }
+  }
+}
