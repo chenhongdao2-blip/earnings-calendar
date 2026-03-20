@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# -*- coding: utf-8 -*-
 """
 Initialize earnings folder structure for a company.
 
@@ -64,7 +65,7 @@ def init_earnings_folder(
 
     # Ticker folder name: remove dots and add company name if provided
     ticker_clean = ticker.replace(".", "")
-    ticker_folder = f"{ticker_clean}_{company_cn}" if company_cn else f"{ticker_clean}_公司名"
+    ticker_folder = f"{ticker_clean}_{company_cn}" if company_cn else ticker_clean
 
     earnings_folder = base_path / "data" / sector / ticker_folder / "earnings" / f"{date}_{period}"
 

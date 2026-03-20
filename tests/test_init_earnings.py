@@ -31,8 +31,9 @@ def test_init_earnings_creates_structure(tmp_path):
     )
 
     # Check main folder exists
-    expected_path = tmp_path / "data" / sector / f"{ticker.replace('.', '')}_公司名" / "earnings" / f"{date}_{period}"
+    expected_path = tmp_path / "data" / sector / ticker.replace('.', '') / "earnings" / f"{date}_{period}"
     assert result_path.exists()
+    assert result_path == expected_path
 
     # Check required files exist
     assert (result_path / "transcript.md").exists()
