@@ -1,40 +1,46 @@
+#!/usr/bin/env python3
 """
-Chroma vector database manager for earnings documents.
+Chroma vector database manager for earnings data.
 
-This module provides a simple interface to ChromaDB with Zhipu AI embeddings
-for storing and retrieving document chunks.
+Handles:
+- Collection creation (sector-sharded)
+- Chunk vectorization with Zhipu embeddings
+- Querying with metadata filters
 """
+
 import os
 from typing import List, Dict, Any, Optional
+from pathlib import Path
+
 import chromadb
 from chromadb.config import Settings
 from chromadb.utils import embedding_functions
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 class ZhipuEmbeddingFunction:
-    """Custom embedding function using Zhipu AI."""
+    """Embedding function using Zhipu AI, compatible with ChromaDB EmbeddingFunction protocol."""
 
-    def __init__(self, api_key: str):
-        """
-        Initialize Zhipu AI embedding function.
+    def __init__(self, zhipu_client):
+        self._zhipu_client = zhipu_client
 
-        Args:
-            api_key: Zhipu AI API key
-        """
+    def name(self) -> str:
+        return "zhipu-embedding-3"
+
+    def get_config(self) -> Dict[str, Any]:
+        return {"model": "embedding-3"}
+
+    @classmethod
+    def build_from_config(cls, config: Dict[str, Any]):
         from zhipuai import ZhipuAI
-        self.client = ZhipuAI(api_key=api_key)
+        api_key = os.getenv("ZHIPUAI_API_KEY")
+        zhipu_client = ZhipuAI(api_key=api_key)
+        return cls(zhipu_client)
 
     def __call__(self, input: List[str]) -> List[List[float]]:
-        """
-        Generate embeddings for input texts.
-
-        Args:
-            input: List of text strings to embed
-
-        Returns:
-            List of embedding vectors
-        """
-        response = self.client.embeddings.create(
+        response = self._zhipu_client.embeddings.create(
             model="embedding-3",
             input=input
         )
@@ -42,199 +48,116 @@ class ZhipuEmbeddingFunction:
 
 
 class ChromaManager:
-    """Manager for Chroma vector database operations."""
+    """Manager for Chroma vector database operations"""
 
-    def __init__(self, persist_directory: str = "./chroma_db"):
+    def __init__(self, chroma_path: str = None):
         """
-        Initialize ChromaDB client.
+        Initialize Chroma client.
 
         Args:
-            persist_directory: Directory to persist the database
+            chroma_path: Path to Chroma database (default: .chroma from env)
         """
-        self.persist_directory = persist_directory
+        self.chroma_path = chroma_path or os.getenv("CHROMA_PATH", ".chroma")
+        Path(self.chroma_path).mkdir(parents=True, exist_ok=True)
 
-        # Initialize Chroma client with persistence
+        # Initialize Chroma client
         self.client = chromadb.PersistentClient(
-            path=persist_directory,
-            settings=Settings(
-                anonymized_telemetry=False,
-                allow_reset=True
-            )
+            path=self.chroma_path,
+            settings=Settings(anonymized_telemetry=False)
         )
 
-        # Setup embedding function
-        api_key = os.getenv("ZHIPUAI_API_KEY")
-        if api_key:
-            self.embedding_function = ZhipuEmbeddingFunction(api_key=api_key)
-        else:
-            # Fallback to default embedding function
+        # Initialize Zhipu embedding function
+        zhipu_api_key = os.getenv("ZHIPUAI_API_KEY")
+        if not zhipu_api_key:
+            print("Warning: ZHIPUAI_API_KEY not set. Using default embeddings.")
             self.embedding_function = embedding_functions.DefaultEmbeddingFunction()
+        else:
+            from zhipuai import ZhipuAI
+            zhipu_client = ZhipuAI(api_key=zhipu_api_key)
+            self.embedding_function = ZhipuEmbeddingFunction(zhipu_client)
 
-    def get_or_create_collection(self, collection_name: str):
+    def get_or_create_collection(self, collection_name: str) -> chromadb.Collection:
         """
         Get or create a collection.
 
         Args:
-            collection_name: Name of the collection
+            collection_name: Name (e.g., "healthcare_earnings")
 
         Returns:
-            Collection object
+            Chroma collection
         """
-        collection = self.client.get_or_create_collection(
+        return self.client.get_or_create_collection(
             name=collection_name,
-            embedding_function=self.embedding_function
+            embedding_function=self.embedding_function,
+            metadata={"description": f"Earnings calls for {collection_name.replace('_earnings', '')} sector"}
         )
-        return collection
 
-    def add_chunks(
-        self,
-        collection_name: str,
-        chunks: List[Dict[str, Any]]
-    ) -> int:
+    def add_chunks(self, collection_name: str, chunks: List[Dict[str, Any]]):
         """
-        Add document chunks to a collection.
+        Add chunks to collection.
 
         Args:
-            collection_name: Name of the collection
-            chunks: List of chunks, each containing:
-                - id: Unique identifier
-                - text: Text content
-                - metadata: Optional metadata dict
-
-        Returns:
-            Number of chunks added
+            collection_name: Target collection
+            chunks: List of dicts with keys: id, text, metadata
         """
         collection = self.get_or_create_collection(collection_name)
 
         ids = [chunk["id"] for chunk in chunks]
-        documents = [chunk["text"] for chunk in chunks]
-        metadatas = [chunk.get("metadata", {}) for chunk in chunks]
+        texts = [chunk["text"] for chunk in chunks]
+        metadatas = [chunk["metadata"] for chunk in chunks]
 
         collection.add(
             ids=ids,
-            documents=documents,
+            documents=texts,
             metadatas=metadatas
         )
 
-        return len(chunks)
+        print(f"✓ Added {len(chunks)} chunks to {collection_name}")
 
-    def query_similar(
+    def query(
         self,
         collection_name: str,
         query_text: str,
-        n_results: int = 5,
-        where: Optional[Dict[str, Any]] = None
+        filters: Optional[Dict[str, Any]] = None,
+        n_results: int = 10
     ) -> Dict[str, Any]:
         """
-        Query for similar chunks.
+        Query collection with semantic search.
 
         Args:
-            collection_name: Name of the collection
-            query_text: Query text
+            collection_name: Collection to query
+            query_text: Search query
+            filters: Metadata filters (e.g., {"ticker": "1801.HK"})
             n_results: Number of results to return
-            where: Optional metadata filter
 
         Returns:
-            Query results containing ids, documents, metadatas, and distances
+            Query results with ids, documents, metadatas, distances
         """
         collection = self.get_or_create_collection(collection_name)
+
+        where_clause = filters if filters else None
 
         results = collection.query(
             query_texts=[query_text],
             n_results=n_results,
-            where=where
+            where=where_clause
         )
 
-        return results
+        # Flatten results (query_texts returns nested lists)
+        return {
+            "ids": results["ids"][0],
+            "documents": results["documents"][0],
+            "metadatas": results["metadatas"][0],
+            "distances": results["distances"][0]
+        }
 
-    def delete_collection(self, collection_name: str) -> None:
-        """
-        Delete a collection.
-
-        Args:
-            collection_name: Name of the collection to delete
-        """
-        self.client.delete_collection(name=collection_name)
+    def delete_chunks(self, collection_name: str, chunk_ids: List[str]):
+        """Delete chunks by ID"""
+        collection = self.get_or_create_collection(collection_name)
+        collection.delete(ids=chunk_ids)
+        print(f"✓ Deleted {len(chunk_ids)} chunks from {collection_name}")
 
     def list_collections(self) -> List[str]:
-        """
-        List all collections.
-
-        Returns:
-            List of collection names
-        """
+        """List all collections"""
         collections = self.client.list_collections()
-        return [col.name for col in collections]
-
-
-def main():
-    """CLI interface for ChromaManager."""
-    import sys
-    from dotenv import load_dotenv
-
-    load_dotenv()
-
-    if len(sys.argv) < 2:
-        print("Usage: python chroma_manager.py <command> [args]")
-        print("\nCommands:")
-        print("  list                     - List all collections")
-        print("  create <name>            - Create a collection")
-        print("  delete <name>            - Delete a collection")
-        print("  add <collection> <text>  - Add text to collection")
-        print("  query <collection> <text> - Query collection")
-        sys.exit(1)
-
-    manager = ChromaManager()
-    command = sys.argv[1]
-
-    if command == "list":
-        collections = manager.list_collections()
-        print(f"Collections ({len(collections)}):")
-        for col in collections:
-            print(f"  - {col}")
-
-    elif command == "create":
-        if len(sys.argv) < 3:
-            print("Error: collection name required")
-            sys.exit(1)
-        name = sys.argv[2]
-        manager.get_or_create_collection(name)
-        print(f"Created collection: {name}")
-
-    elif command == "delete":
-        if len(sys.argv) < 3:
-            print("Error: collection name required")
-            sys.exit(1)
-        name = sys.argv[2]
-        manager.delete_collection(name)
-        print(f"Deleted collection: {name}")
-
-    elif command == "add":
-        if len(sys.argv) < 4:
-            print("Error: collection name and text required")
-            sys.exit(1)
-        collection = sys.argv[2]
-        text = sys.argv[3]
-        chunk_id = f"chunk_{hash(text)}"
-        manager.add_chunks(collection, [{"id": chunk_id, "text": text, "metadata": {"source": "cli"}}])
-        print(f"Added chunk to {collection}")
-
-    elif command == "query":
-        if len(sys.argv) < 4:
-            print("Error: collection name and query text required")
-            sys.exit(1)
-        collection = sys.argv[2]
-        query = sys.argv[3]
-        results = manager.query_similar(collection, query, n_results=3)
-        print(f"\nTop 3 results from {collection}:")
-        for i, (doc, dist) in enumerate(zip(results["documents"][0], results["distances"][0])):
-            print(f"\n{i+1}. Distance: {dist:.4f}")
-            print(f"   {doc[:200]}...")
-
-    else:
-        print(f"Unknown command: {command}")
-        sys.exit(1)
-
-
-if __name__ == "__main__":
-    main()
+        return [c.name for c in collections]
