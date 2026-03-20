@@ -624,6 +624,24 @@
       "accessCount": 1,
       "lastAccessed": 1773998371107,
       "type": "file"
+    },
+    {
+      "path": "docs/README.md",
+      "accessCount": 1,
+      "lastAccessed": 1773998616969,
+      "type": "file"
+    },
+    {
+      "path": "docs/data_schema.md",
+      "accessCount": 1,
+      "lastAccessed": 1773998687900,
+      "type": "file"
+    },
+    {
+      "path": "docs/workflows/README.md",
+      "accessCount": 1,
+      "lastAccessed": 1773998746887,
+      "type": "file"
     }
   ],
   "userDirectives": []
