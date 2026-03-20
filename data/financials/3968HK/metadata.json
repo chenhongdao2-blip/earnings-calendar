@@ -7,5 +7,8 @@
     "fundamentals": true,
     "kline": false,
     "shareholders": true
-  }
+  },
+  "company_cn": "招商银行",
+  "company_en": "CM Bank",
+  "sector": "financials"
 }

@@ -7,5 +7,8 @@
     "fundamentals": true,
     "kline": false,
     "shareholders": true
-  }
+  },
+  "company_cn": "信义光能",
+  "company_en": "Xinyi Solar",
+  "sector": "industrials"
 }

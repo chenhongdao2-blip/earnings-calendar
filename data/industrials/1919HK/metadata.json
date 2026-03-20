@@ -7,5 +7,8 @@
     "fundamentals": true,
     "kline": false,
     "shareholders": true
-  }
+  },
+  "company_cn": "中远海控",
+  "company_en": "COSCO Ship Hold",
+  "sector": "industrials"
 }
