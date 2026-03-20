@@ -1,7 +1,7 @@
 import json
 import pytest
 from pathlib import Path
-from scripts.vectorize_earnings import vectorize_earnings_call, create_chroma_index_entry
+from scripts.vectorize_earnings import vectorize_earnings_call
 from scripts.chroma_manager import ChromaManager
 
 @pytest.fixture
@@ -74,9 +74,9 @@ def test_vectorize_earnings_call(sample_earnings_folder, tmp_path):
 
     assert len(results["ids"]) >= 1
 
-def test_chroma_index_creation(sample_earnings_folder):
+def test_chroma_index_creation(sample_earnings_folder, tmp_path):
     """Test .chroma_index.json creation"""
-    chroma_manager = ChromaManager()
+    chroma_manager = ChromaManager(chroma_path=str(tmp_path / ".chroma"))
 
     vectorize_earnings_call(
         earnings_folder=str(sample_earnings_folder),

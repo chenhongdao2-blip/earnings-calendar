@@ -3,8 +3,7 @@
 Vectorize earnings call data into Chroma.
 
 Usage:
-    python scripts/vectorize_earnings.py \
-        --earnings-folder data/healthcare/1801HK_信达生物/earnings/2026-03-26_FY2025
+    python scripts/vectorize_earnings.py --earnings-folder data/healthcare/1801HK_信达生物/earnings/2026-03-26_FY2025
 """
 
 import argparse
@@ -60,9 +59,19 @@ def vectorize_earnings_call(
     # Load chunks from JSONL
     chunks = []
     with open(paragraphs_file, "r", encoding="utf-8") as f:
-        for line in f:
+        for line_num, line in enumerate(f, 1):
             if line.strip():
-                chunk_data = json.loads(line)
+                try:
+                    chunk_data = json.loads(line)
+                except json.JSONDecodeError as e:
+                    raise ValueError(
+                        f"Invalid JSON at line {line_num} in {paragraphs_file}: {e}"
+                    ) from e
+                for key in ("id", "text", "metadata"):
+                    if key not in chunk_data:
+                        raise KeyError(
+                            f"Missing required key '{key}' at line {line_num} in {paragraphs_file}"
+                        )
                 chunks.append({
                     "id": chunk_data["id"],
                     "text": chunk_data["text"],
@@ -86,23 +95,6 @@ def vectorize_earnings_call(
         "collection": collection_name
     }
 
-def create_chroma_index_entry(
-    earnings_base_folder: Path,
-    date_period: str,
-    chunk_count: int,
-    collection_name: str
-):
-    """
-    Create/update .chroma_index.json entry (alias for update_chroma_index).
-
-    Args:
-        earnings_base_folder: Path to earnings/ folder (parent of date_period)
-        date_period: Date_period string (e.g., "2026-03-26_FY2025")
-        chunk_count: Number of chunks vectorized
-        collection_name: Chroma collection name
-    """
-    update_chroma_index(earnings_base_folder, date_period, chunk_count, collection_name)
-
 def update_chroma_index(
     earnings_base_folder: Path,
     date_period: str,
@@ -122,7 +114,11 @@ def update_chroma_index(
 
     # Load existing index or create new
     if index_path.exists():
-        index_data = json.loads(index_path.read_text())
+        try:
+            index_data = json.loads(index_path.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, UnicodeDecodeError):
+            print(f"Warning: Corrupted {index_path}, recreating as empty index")
+            index_data = {}
     else:
         index_data = {}
 
