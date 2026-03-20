@@ -31,11 +31,10 @@ data/
 ├── financials/          # Banking and financial services (1 company)
 ├── energy/              # Coal, oil & gas, energy resources (1 company)
 ├── industrials/         # Solar, shipping, manufacturing (2 companies)
-├── real_estate/         # Property management and development (1 company)
-└── others/              # A-share and unclassified stocks (7 companies)
+└── real_estate/         # Property management and development (1 company)
 ```
 
-**Total: 110 companies** across 9 sectors
+**Total: 103 companies** across 8 sectors (duplicates removed)
 
 **Backward compatibility:** Symlinks `data_TICKER/` point to new sector locations.
 
@@ -179,10 +178,6 @@ Solar, shipping, manufacturing
 ### Real Estate (1 company)
 Property management and development
 - **HK**: 1209HK (China Resources Mixc - 华润万象生活)
-
-### Others (7 companies)
-A-share stocks and unclassified companies
-- **A-share**: 0013, 1177, 1801, 2005, 2256, 3692, VEEV1
 
 ---
 

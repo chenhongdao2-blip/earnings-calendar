@@ -401,9 +401,8 @@ Data is organized by sector in `data/{sector}/`:
 - **energy/** - Coal, oil & gas, energy resources (1 company)
 - **industrials/** - Solar, shipping, manufacturing (2 companies)
 - **real_estate/** - Property management and development (1 company)
-- **others/** - A-share stocks and unclassified companies (7 companies)
 
-**Total: 110 companies across 9 sectors**
+**Total: 103 companies across 8 sectors** (duplicates removed)
 
 ---
 

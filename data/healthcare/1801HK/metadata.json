@@ -7,5 +7,7 @@
     "fundamentals": true,
     "kline": true,
     "shareholders": true
-  }
+  },
+  "company_cn": "信达生物",
+  "company_en": "Innovent Biologics"
 }
