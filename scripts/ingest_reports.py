@@ -12,6 +12,7 @@ Usage:
     python -m scripts.ingest_reports --folder ~/Downloads/HC/ --dry-run
 """
 
+import os
 import shutil
 from pathlib import Path
 from typing import Dict, Any, Optional
@@ -26,6 +27,7 @@ def ingest_single(
     project_dir: Path | str = ".",
     skip_vectorize: bool = False,
     overrides: Dict[str, Any] = None,
+    use_symlink: bool = False,
 ) -> Dict[str, Any]:
     """
     Ingest a single research report.
@@ -47,6 +49,14 @@ def ingest_single(
     if not file_path.exists():
         return {"success": False, "error": f"File not found: {file_path}"}
 
+    # 0. Dedup check — skip if filename already in index
+    index = ResearchIndex(index_path=project_dir / "research_index.json")
+    existing = [r for r in index._reports if Path(r["file_path"]).name == file_path.name]
+    if existing:
+        return {"success": True, "skipped": True, "report_id": existing[0]["id"],
+                "report_type": existing[0]["report_type"], "sector": existing[0]["sector"],
+                "dest_path": existing[0]["file_path"], "chunk_count": existing[0].get("chunk_count", 0)}
+
     # 1. Classify
     meta = classify_report(
         file_path.name,
@@ -62,16 +72,18 @@ def ingest_single(
     report_type = meta.get("report_type", "sellside")
     sector = meta["sector"]
 
-    # 2. Copy to canonical path
+    # 2. Link or copy to canonical path
     dest_dir = project_dir / "research" / report_type / sector
     dest_dir.mkdir(parents=True, exist_ok=True)
     dest_path = dest_dir / file_path.name
 
     if not dest_path.exists():
-        shutil.copy2(file_path, dest_path)
+        if use_symlink:
+            os.symlink(file_path.resolve(), dest_path)
+        else:
+            shutil.copy2(file_path, dest_path)
 
-    # 3. Register in index
-    index = ResearchIndex(index_path=project_dir / "research_index.json")
+    # 3. Register in index (already loaded for dedup check)
     report_id = index.add_report({
         "file_path": str(dest_path.relative_to(project_dir)),
         "report_type": report_type,
@@ -133,6 +145,8 @@ def ingest_folder(
     project_dir: Path | str = ".",
     skip_vectorize: bool = False,
     dry_run: bool = False,
+    overrides: Dict[str, Any] = None,
+    use_symlink: bool = False,
 ) -> Dict[str, Any]:
     """
     Ingest all PDFs in a folder.
@@ -142,9 +156,11 @@ def ingest_folder(
         project_dir: Root of earnings-output
         skip_vectorize: Skip Chroma indexing
         dry_run: Print what would happen without doing it
+        overrides: Classification overrides applied to all files
+        use_symlink: Use symlinks instead of copying files
 
     Returns:
-        Dict with total, success, failed, results
+        Dict with total, success, failed, skipped, results
     """
     source_dir = Path(source_dir)
     project_dir = Path(project_dir)
@@ -162,6 +178,7 @@ def ingest_folder(
 
     results = []
     success = 0
+    skipped = 0
     failed = 0
 
     for pdf in pdf_files:
@@ -170,9 +187,13 @@ def ingest_folder(
                 file_path=pdf,
                 project_dir=project_dir,
                 skip_vectorize=skip_vectorize,
+                overrides=overrides,
+                use_symlink=use_symlink,
             )
             results.append(result)
-            if result["success"]:
+            if result.get("skipped"):
+                skipped += 1
+            elif result["success"]:
                 success += 1
                 print(f"  OK {pdf.name} -> {result['report_type']}/{result['sector']}")
             else:
@@ -182,8 +203,8 @@ def ingest_folder(
             failed += 1
             print(f"  FAIL {pdf.name}: {e}")
 
-    print(f"\nDone: {success} success, {failed} failed out of {len(pdf_files)}")
-    return {"total": len(pdf_files), "success": success, "failed": failed, "results": results}
+    print(f"\nDone: {success} new, {skipped} skipped, {failed} failed out of {len(pdf_files)}")
+    return {"total": len(pdf_files), "success": success, "skipped": skipped, "failed": failed, "results": results}
 
 
 def main():
