@@ -1,0 +1,18 @@
+name: Claude Auto-fix
+
+on:
+  pull_request:
+    types: [opened, synchronize]
+  workflow_run:
+    workflows: ["CI"]
+    types: [completed]
+
+jobs:
+  auto-fix:
+    if: failure()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: anthropics/claude-code-action@v1
+        with:
+          mode: auto-fix
+          anthropic-api-key: ${{ secrets.ANTHROPIC_API_KEY }}
